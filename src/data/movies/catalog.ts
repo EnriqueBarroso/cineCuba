@@ -1326,6 +1326,37 @@ const movies1980s: Movie[] = [
     ],
     notes: "País: Cuba. Dirección de Pastor Vega (EcuRed, IMDb, Rotten Tomatoes y criticsir). Producción del ICAIC según EcuRed, que es la única fuente consultada. Año: 1987 según TV Guide, IMDb, EcuRed y criticsir; la ficha de EcuRed también da 1964 como estreno, que es el año en que se ambienta la historia. Duración: 90 min según el archivo de archive.org; 100 min según EcuRed y criticsir, por lo que la copia podría estar recortada. La copia de archive.org tiene una resolución de 640×480 (4:3, con la imagen panorámica y bandas negras) y no muestra créditos de apertura. El reparto procede de TV Guide y EcuRed (que da Ana Lilia Rentería); no se asocian actores a personajes."
   },
+  {
+    id: "tiempo-de-amar-1983",
+    title: "Tiempo de amar",
+    year: 1983,
+    director: "Enrique Pineda Barnet",
+    poster: "/placeholder.svg", // provisional: sin cartel todavía
+    duration: "85 min",
+    genre: ["Drama", "Romance"],
+    synopsis: "Octubre de 1962. El amor de Darío y Elena queda interrumpido cuando la Crisis de los Misiles obliga a la pareja a separarse y él es movilizado. Su historia avanza en paralelo a la de un grupo de milicianos, en un país que se prepara para lo peor.",
+    videoUrl: "https://archive.org/embed/pelicula-cubana-tiempo-de-amar",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Roberto Bertrand", role: "Darío" },
+      { name: "Lili Rentería", role: "Elena" },
+      { name: "Sergio González", role: "Tiburón" },
+      { name: "Orlando Casín", role: "Tapia" },
+      { name: "Javier González Gavilán", role: "Tony" },
+      { name: "Carlos Cruz", role: "Gilberto" },
+      { name: "Héctor Noas", role: "Sergio" },
+      { name: "Alberto Pedro", role: "Chano" },
+      { name: "Sirio Soto", role: "Chucho" },
+      { name: "Mauricio Rentería", role: "Mayito" },
+      { name: "Larisa Vega", role: "Charito" },
+      { name: "Roberto Blanco", role: "Tío Jorge" },
+      { name: "Pedro Rentería", role: "Pancho" },
+      { name: "Raúl Pomares", role: "Julián" },
+      { name: "Pedro Álvarez", role: "Padre" }
+    ],
+    notes: "País: Cuba. Producción del ICAIC (créditos de la copia y ENDAC); productor: Ricardo Ávila. La ficha de EcuRed añade a Antena 3 como productora, dato que no figura en los créditos y no se incluye. Guion: Miguel Cossío Woodward y Enrique Pineda Barnet, inspirado en la novela Brumario de Cossío Woodward. Dramaturgia: Gloria Parrado. Música: Leo Brouwer, con la Orquesta Sinfónica Nacional dirigida por Manuel Duchesne Cuzán. Fotografía: Raúl Rodríguez Cabrera. Edición: Justo Vega (créditos de la copia). Año: 1983 según EcuRed (ficha de la película), ENDAC, Cubacine y La Jiribilla; la biografía del director en EcuRed y Wikipedia dan 1981 y 90 min. Duración: 85 min en el archivo de archive.org, EcuRed y ENDAC. La copia de archive.org tiene una resolución de 704×480. El reparto y los personajes son los de los créditos de la copia, que acreditan como Ana Lilian Rentería a la protagonista (Lili Rentería) y como Héctor Suárez Noas a Héctor Noas."
+  },
 ];
 
 // ══════════════════════════════════════

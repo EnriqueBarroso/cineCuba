@@ -57,6 +57,7 @@ export const movieIds: string[] = [
   "un-hombre-de-exito",
   "polvo-rojo-1982",
   "amor-en-campo-minado-1987",
+  "tiempo-de-amar-1983",
   "pajaros-escopeta",
   "se-permuta",
   "vampiros-habana",
