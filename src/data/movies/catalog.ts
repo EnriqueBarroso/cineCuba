@@ -815,7 +815,7 @@ const movies1980s: Movie[] = [
       { name: "Mirta Ibarra", role: "" },
       { name: "Adolfo Llauradó", role: "" },
       { name: "Elio Mesa", role: "" },
-      { name: "Paula Ali", role: "" },
+      { name: "Paula Alí", role: "" },
       { name: "Raúl Eguren", role: "" }
     ],
     notes: "País: Cuba. Dirección de Tomás Gutiérrez Alea; guion de Gutiérrez Alea y Gabriel García Márquez. Fotografía: Mario García Joya. Candidata de Cuba al Óscar a mejor película de habla no inglesa (61.ª edición), sin llegar a ser nominada."
@@ -3062,11 +3062,28 @@ const movies2010s: Movie[] = [
   synopsis: "Lino, un anciano serio y rutinario, es abordado por Larry, un viejo extravagante que le revela que su difunta esposa, Maruja, tenía una doble vida. Juntos emprenden una búsqueda tragicómica para encontrar a Esther, el amor del pasado de Larry.",
   poster: posterEsther,
   videoUrl: "https://archive.org/embed/fatima-cubana-2014/Esther.mkv",
+  awards: [{ name: "Havana Film Festival Nueva York", year: 2014, category: "Mejor Actor (Reynaldo Miravalles)" }],
   cast: [
     { name: "Reinaldo Miravalles", role: "Lino" },
     { name: "Enrique Molina", role: "Larry" },
-    { name: "Daisy Granados", role: "Maruja" }
-  ]
+    { name: "Daisy Granados", role: "Maruja" },
+    { name: "Luis Alberto García", role: "Teniente Chang" },
+    { name: "Laura de la Uz", role: "Ofelia" },
+    { name: "Héctor Medina", role: "Ismael" },
+    { name: "Danae Hernández", role: "Sofía" },
+    { name: "Eslinda Núñez", role: "Elenita Ruiz" },
+    { name: "Elsa Camp", role: "Rafaela Tomey" },
+    { name: "Paula Alí", role: "Julieta Cañizares" },
+    { name: "Alicia Bustamante", role: "Mercedes (Huesito)" },
+    { name: "Verónica Lynn", role: "Rosa Rosales" },
+    { name: "Raúl Pomares", role: "Genaro" },
+    { name: "Pancho García", role: "Manolo" },
+    { name: "Miriam Learra", role: "Monja" },
+    { name: "Miriel Cejas", role: "Recepcionista" },
+    { name: "Kevin Kovayashi", role: "Totó" },
+    { name: "Gilda Bello", role: "Dra. Esperanza" }
+  ],
+  notes: "País: Cuba y Perú (coproducción del ICAIC y Sontrac, con apoyo de Ibermedia). Guion: Eduardo Eimil, sobre la novela homónima de Eliseo Alberto Diego. Música: José María Vitier. Fotografía: Rafael Solís. Edición: Miriam Talavera. Reparto y personajes según los créditos finales de la copia, contrastados con EcuRed, ENDAC y Wikipedia; los créditos acreditan como Francisco García a Pancho García. Año: 2013 según los créditos (MMXIII), Cubacine y Wikipedia; EcuRed y ENDAC dan 2012. Duración: las fuentes discrepan (84 min según Cubacine y ENDAC; 95 min según Wikipedia y Casa de América) y la copia de archive.org dura 82 min."
 },
 {
   id: "la-pelicula-de-ana",

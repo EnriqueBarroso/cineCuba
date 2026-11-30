@@ -124,6 +124,13 @@ export const actors: Actor[] = [
     ],
   },
   {
+    id: 'alicia-bustamante',
+    name: 'Alicia Bustamante',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'alicia-hechavarria',
     name: 'Alicia Hechavarría',
     nationality: 'Cubana',
@@ -494,6 +501,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'danae-hernandez',
+    name: 'Danae Hernández',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'daniel-amat',
     name: 'Daniel Amat',
     nationality: 'Cubano',
@@ -559,6 +573,13 @@ export const actors: Actor[] = [
     name: 'Elio Mesa',
     nationality: 'Cubano',
     biography: "Elio Mesa fue un actor cubano de teatro y cine, miembro del grupo Teatro Estudio, la compañía fundada por Vicente y Raquel Revuelta. Dirigió además el grupo de teatro aficionado Las Máscaras, en La Habana, donde dio sus primeros pasos, hacia 1959, la actriz Miriam Socarrás, y actuó en montajes como Aire frío, de Virgilio Piñera, en la Sala Hubert de Blanck. En el cine fue un rostro habitual del ICAIC en los años 70, y trabajó con Tomás Gutiérrez Alea en La última cena (1976).",
+    awards: [],
+  },
+  {
+    id: 'elsa-camp',
+    name: 'Elsa Camp',
+    nationality: 'Cubana',
+    biography: '',
     awards: [],
   },
   {
@@ -715,6 +736,13 @@ export const actors: Actor[] = [
     id: 'german-pinelli',
     name: 'Germán Pinelli',
     nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'gilda-bello',
+    name: 'Gilda Bello',
+    nationality: 'Cubana',
     biography: '',
     awards: [],
   },
@@ -968,6 +996,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'kevin-kovayashi',
+    name: 'Kevin Kovayashi',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'larisa-vega',
     name: 'Larisa Vega',
     nationality: 'Cubana',
@@ -1195,6 +1230,13 @@ export const actors: Actor[] = [
     ],
   },
   {
+    id: 'miriam-learra',
+    name: 'Miriam Learra',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'miriam-socarras',
     name: 'Miriam Socarrás',
     birthYear: 1941,
@@ -1321,6 +1363,13 @@ export const actors: Actor[] = [
       'Premio Actuación Caricato — UNEAC (2003)',
       'Premio de la Popularidad — ICRT, Programa Entre tú y yo (2004)',
     ],
+  },
+  {
+    id: 'paula-ali',
+    name: 'Paula Alí',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
   },
   {
     id: 'pedro-julio-diaz-ferran',
