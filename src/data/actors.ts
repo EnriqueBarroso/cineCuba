@@ -130,6 +130,7 @@ export const actors: Actor[] = [
     birthPlace: 'La Habana, Cuba',
     deathYear: 2018,
     nationality: 'Cubana',
+    photo: '/images/actors/alicia-bustamante.jpg',
     biography: "Alicia Bustamante (La Habana, 1935 — La Habana, 15 de marzo de 2018) fue una actriz, directora y pedagoga teatral cubana. Estudió Pedagogía y en 1960 se graduó en arte dramático en la Facultad de Artes y Letras de la Universidad de La Habana; también cursó estudios de posgrado en Valladolid y en la Escuela Internacional de Cine y Televisión de San Antonio de los Baños. Pasó por el Conjunto Dramático Nacional, el grupo La Rueda y Teatro Estudio, y entre 1978 y 1989 integró el Teatro Musical de La Habana, que llegó a dirigir. Desde 1991 trabajó en Francia como actriz y directora artística de la compañía Les Turpials, y en 1994 estrenó en Berlín el espectáculo musical Entre dos mundos, con la actriz alemana Hanna Schygulla. En la televisión protagonizó la serie humorística La rebambaramba (1990). En el cine intervino en una veintena de películas, entre ellas La muerte de un burócrata, Cecilia, Plaff o demasiado miedo a la vida, Adorables mentiras, Esther en alguna parte y Contigo pan y cebolla.",
     awards: [
       'Premio a la Mejor Actuación Femenina — Festival de Teatro de La Habana, por Sábado corto (1996)',
@@ -1377,6 +1378,7 @@ export const actors: Actor[] = [
     birthPlace: 'Candelaria, Artemisa, Cuba',
     deathYear: 2026,
     nationality: 'Cubana',
+    photo: '/images/actors/paula-ali.jpg',
     biography: "Paula Alí (Candelaria, 26 de enero de 1938 — La Habana, 3 de agosto de 2026) fue una actriz cubana de teatro, cine y televisión. Su nombre completo era Paula Andrea Alí Rivera y nació en una localidad que entonces pertenecía a Pinar del Río. Comenzó en 1959 como modelo y extra en programas musicales de televisión. En 1965 se vinculó al Teatro Martí y en 1970 ingresó en Teatro Estudio. En los escenarios participó en montajes como La casa de Bernarda Alba, El premio flaco, Aire frío, Morir del cuento, Santa Camila de La Habana Vieja y el monólogo Una mujer sola, y con Teatro El Público actuó en La Celestina, dirigida por Carlos Díaz. En la televisión intervino en telenovelas como El año que viene, Salir de noche y Los hijos de Pandora, y fue la doctora Rosa Matriz del humorístico Punto G. Entre sus películas figuran Cartas del parque, Papeles secundarios, El elefante y la bicicleta, Guantanamera, Lista de espera, Nada, El cuerno de la abundancia y Esther en alguna parte. En julio de 2026, pocas semanas antes de morir, recibió el Premio Nacional de Televisión.",
     awards: [
       'Premio Segismundo — por el monólogo Una mujer sola (1990)',
