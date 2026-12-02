@@ -2450,6 +2450,7 @@ const movies2000s: Movie[] = [
     awards: [],
     cast: [
       { name: "Jorge Perugorría", role: "El Pintor" },
+      { name: "María Isabel Díaz", role: "" },
       { name: "Mario Limonta", role: "El Político" },
       { name: "Mario Guerra", role: "" },
     ],
