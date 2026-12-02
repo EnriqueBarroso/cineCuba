@@ -1603,9 +1603,15 @@ export const actors: Actor[] = [
   {
     id: 'maria-isabel-diaz',
     name: 'María Isabel Díaz',
+    birthYear: 1964,
+    birthPlace: 'La Habana, Cuba',
     nationality: 'Cubana',
-    biography: '',
-    awards: [],
+    photo: '/images/actors/maria-isabel-diaz.jpg',
+    biography: "María Isabel Díaz (La Habana, 4 de julio de 1964) es una actriz cubana de cine, teatro y televisión. Se graduó en actuación en el Instituto Superior de Arte y debutó en el cine siendo todavía estudiante, con Una novia para David (1985), de Orlando Rojas, en la que interpretó a Ofelia. En Cuba trabajó después en Papeles secundarios, Las noches de Constantinopla y Frutas en el café, en montajes teatrales como la ópera Donde crezca el amor y Galileo Galilei, y en la televisión infantil con La hora de las brujas. En 1996 se trasladó a España, donde ha participado en series como Javier ya no vive solo, Policías, Aída y Vis a vis, en la que dio vida a Sole, y en películas como Cosas que dejé en La Habana, Locos por el sexo, Pudor y Volver, de Pedro Almodóvar, que según varias biografías la convirtió en la primera «chica Almodóvar» cubana. Entre 2010 y 2015 vivió en Miami, donde formó parte del equipo del programa Caso Cerrado, de Telemundo. En 2018 volvió al cine cubano, tras más de quince años sin rodar en la isla, con El viaje extraordinario de Celeste García, de Arturo Infante, por el que recibió en 2019 el Premio Lucía a la mejor actriz en el Festival de Gibara.",
+    awards: [
+      'Premio Ondas al reparto femenino de Vis a vis (2015)',
+      'Premio Lucía a la Mejor Actriz — Festival de Cine de Gibara, por El viaje extraordinario de Celeste García (2019, compartido con Samantha Mugatsia)',
+    ],
   },
   {
     id: 'maria-regla-gutierrez',
