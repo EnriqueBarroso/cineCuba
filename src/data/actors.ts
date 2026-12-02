@@ -257,6 +257,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'anabel-leal',
+    name: 'Anabel Leal',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'andrea-doimeadios',
     name: 'Andrea Doimeadiós',
     birthYear: 1994,
@@ -442,6 +449,13 @@ export const actors: Actor[] = [
     id: 'blanquita-contreras',
     name: 'Blanquita Contreras',
     nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'bolito',
+    name: 'Bolito',
+    nationality: 'Cubano',
     biography: '',
     awards: [],
   },
@@ -980,6 +994,13 @@ export const actors: Actor[] = [
   {
     id: 'german-pinelli',
     name: 'Germán Pinelli',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'gilberto-reyes',
+    name: 'Gilberto Reyes',
     nationality: 'Cubano',
     biography: '',
     awards: [],
@@ -1760,6 +1781,13 @@ export const actors: Actor[] = [
     ],
   },
   {
+    id: 'nancy-gonzalez',
+    name: 'Nancy González',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'natalia-herrera',
     name: 'Natalia Herrera',
     nationality: 'Cubana',
@@ -1802,6 +1830,13 @@ export const actors: Actor[] = [
     ],
   },
   {
+    id: 'nestor-rivero',
+    name: 'Néstor Rivero',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'noel-garcia',
     name: 'Noel García',
     nationality: 'Cubano',
@@ -1837,6 +1872,13 @@ export const actors: Actor[] = [
   {
     id: 'omara-portuondo',
     name: 'Omara Portuondo',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'orlando-casin',
+    name: 'Orlando Casín',
     nationality: 'Cubano',
     biography: '',
     awards: [],
@@ -1954,6 +1996,13 @@ export const actors: Actor[] = [
   {
     id: 'ramon-brito',
     name: 'Ramón Brito',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'ramon-matos',
+    name: 'Ramón Matos',
     nationality: 'Cubano',
     biography: '',
     awards: [],
@@ -2233,6 +2282,13 @@ export const actors: Actor[] = [
     awards: ['Premio Nacional de Danza — Cuba (2006)'],
   },
   {
+    id: 'sara-rodriguez-lara',
+    name: 'Sara Rodríguez Lara',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'saskia-guanche',
     name: 'Saskia Guanche',
     nationality: 'Cubana',
@@ -2358,6 +2414,13 @@ export const actors: Actor[] = [
       'Premio Caricato a la Mejor Actuación Femenina de Televisión — por el teleplay El ojo de la noche',
       'Mención Premio a la Mejor Actuación Femenina — Festival de Cine y Video Joven, por El ojo de la noche',
     ],
+  },
+  {
+    id: 'tania-perez-james',
+    name: 'Tania Pérez James',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
   },
   {
     id: 'thais-valdes',

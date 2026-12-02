@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -1389,6 +1389,41 @@ const movies1980s: Movie[] = [
       { name: "Pedro Álvarez", role: "Padre" }
     ],
     notes: "País: Cuba. Producción del ICAIC (créditos de la copia y ENDAC); productor: Ricardo Ávila. La ficha de EcuRed añade a Antena 3 como productora, dato que no figura en los créditos y no se incluye. Guion: Miguel Cossío Woodward y Enrique Pineda Barnet, inspirado en la novela Brumario de Cossío Woodward. Dramaturgia: Gloria Parrado. Música: Leo Brouwer, con la Orquesta Sinfónica Nacional dirigida por Manuel Duchesne Cuzán. Fotografía: Raúl Rodríguez Cabrera. Edición: Justo Vega (créditos de la copia). Año: 1983 según EcuRed (ficha de la película), ENDAC, Cubacine y La Jiribilla; la biografía del director en EcuRed y Wikipedia dan 1981 y 90 min. Duración: 85 min en el archivo de archive.org, EcuRed y ENDAC. La copia de archive.org tiene una resolución de 704×480. El reparto y los personajes son los de los créditos de la copia, que acreditan como Ana Lilian Rentería a la protagonista (Lili Rentería) y como Héctor Suárez Noas a Héctor Noas."
+  },
+  {
+    id: "de-tal-pedro-tal-astilla-1985",
+    title: "De tal Pedro, tal astilla",
+    year: 1985,
+    director: "Luis Felipe Bernaza",
+    poster: posterDeTalPedroTalAstilla,
+    duration: "85 min",
+    genre: ["Comedia", "Romance"],
+    synopsis: "En las montañas del Escambray, el ganadero Pedro Quijano compite con otro criador por los mejores resultados de su rebaño. La rivalidad desemboca en una comedia de enredos cuando los hijos de ambos se enamoran.",
+    videoUrl: "https://archive.org/embed/de-tal-pedro-tal-astilla",
+    trailerUrl: "",
+    awards: [
+      { name: "Premios Caracol (UNEAC)", year: 1986, category: "Mejor Dirección" },
+      { name: "Premios Caracol (UNEAC)", year: 1986, category: "Mejor Fotografía" },
+      { name: "Revista Opina", year: 1986, category: "Premio Girasol de la Popularidad" },
+      { name: "Festival de Cine de Cádiz", year: 1987, category: "Mejor Banda Sonora (Tony y Aneiro Taño)" }
+    ],
+    cast: [
+      { name: "Reinaldo Miravalles", role: "Pedro Quijano" },
+      { name: "Ana Viña", role: "" },
+      { name: "Nancy González", role: "" },
+      { name: "Gilberto Reyes", role: "" },
+      { name: "Thais Valdés", role: "" },
+      { name: "Néstor Rivero", role: "" },
+      { name: "Anabel Leal", role: "" },
+      { name: "Hilario Peña", role: "" },
+      { name: "Orlando Casín", role: "" },
+      { name: "Tito Junco", role: "" },
+      { name: "Tania Pérez James", role: "" },
+      { name: "Ramón Matos", role: "" },
+      { name: "Sara Rodríguez Lara", role: "" },
+      { name: "Bolito", role: "" }
+    ],
+    notes: "País: Cuba. Producción del ICAIC; productor: Ricardo Ávila. Según la comedia musical de Luis F. Bernaza, que parte de su documental Pedro Cero por ciento (1980). Argumento y guion: Luis F. Bernaza y Nelson Dorr, con la colaboración de Ana Viña y Raúl Rivero. Música: Toni Taño y Aneiro Taño; canciones de Alejandro García (Virulo) y Ángel Quintero. Fotografía: Jorge Haydú. Sonido: Ricardo Istueta. Edición: Mirita Lores (todo según los créditos de la copia). Año: 1985 según los créditos (MCMLXXXV), el cartel y ENDAC; EcuRed da 1986 como estreno, y FilmAffinity, TV Guide y Vértigo dan 1987. Duración: 85 min en la copia de archive.org; 90 min según EcuRed y ENDAC y 82 min según FilmAffinity, TV Guide y Vértigo. La copia de archive.org tiene una resolución de 640×480. Los créditos escriben Reynaldo Miravalles."
   },
 ];
 

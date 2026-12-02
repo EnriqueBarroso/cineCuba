@@ -679,7 +679,7 @@ export const directors: Director[] = [
     birthYear: 1940,
     deathYear: 2001,
     nationality: "Cubano",
-    biography: "Documentalista y director conocido por su agudo sentido del humor y la sátira social. Su obra 'El maní es así' y 'De tal Pedro tal astilla' son referentes del documental costumbrista cubano.",
+    biography: "Documentalista y director conocido por su agudo sentido del humor y la sátira social. Su obra 'El maní es así' es un referente del documental costumbrista cubano, y 'De tal Pedro tal astilla' (1985) es su comedia de ficción, basada en su comedia musical.",
     activeYears: "1960-2001",
     awards: ["Premios en Festival de La Habana"]
   },
