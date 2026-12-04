@@ -104,12 +104,21 @@ export const Navbar = () => {
 
           {/* LOGO + CONTADOR */}
           <div className="flex items-center gap-3 xl:gap-4 shrink-0 z-50">
-            <Link to="/" className="flex items-center rounded-md" aria-label="CineCuba, ir al inicio">
+            {/* Logo en dos piezas: el símbolo gira al pasar el ratón (efecto del diseño anterior),
+                el texto queda fijo. motion-safe: sin giro si el usuario pide menos movimiento. */}
+            <Link to="/" className="group flex items-center gap-1.5 rounded-md" aria-label="CineCuba, ir al inicio">
               <img
-                src="/brand/cinecuba-logo-dark.svg"
+                src="/brand/cinecuba-symbol.svg"
                 alt=""
-                width={136}
-                height={32}
+                width={36}
+                height={36}
+                className="h-7 w-7 sm:h-8 sm:w-8 lg:h-9 lg:w-9 transition-transform duration-700 ease-in-out motion-safe:group-hover:rotate-[360deg] motion-safe:group-hover:scale-110"
+              />
+              <img
+                src="/brand/cinecuba-wordmark-dark.svg"
+                alt=""
+                width={113}
+                height={36}
                 className="h-7 w-auto sm:h-8 lg:h-9"
               />
             </Link>
