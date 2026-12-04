@@ -2243,6 +2243,40 @@ const movies2000s: Movie[] = [
     ],
   },
   {
+    id: "las-noches-de-constantinopla-2001",
+    title: "Las noches de Constantinopla",
+    year: 2001,
+    director: "Orlando Rojas",
+    poster: "/placeholder.svg", // provisional: sin póster todavía
+    duration: "111 min",
+    genre: ["Comedia"],
+    synopsis: "Hernán, un joven escritor, oculta a su culta y conservadora abuela su afición a la literatura erótica. Cuando ella descubre su secreto, lo castiga dejándolo al frente de la mansión familiar de Villa Florida, que pronto se llena de los personajes de sus novelas.",
+    videoUrl: "https://archive.org/embed/las-noches-de-constantinopla..cine-cubano..-2001_202612",
+    trailerUrl: "",
+    awards: [
+      { name: "Premios Caracol (UNEAC)", year: 2002, category: "Mejor Escenografía" },
+      { name: "Premios Caracol (UNEAC)", year: 2002, category: "Mejor Diseño de Vestuario" },
+      { name: "Havana Film Festival New York", year: 2003, category: "Premio del Público" }
+    ],
+    cast: [
+      { name: "Liberto Rabal", role: "" },
+      { name: "Verónica Lynn", role: "" },
+      { name: "María Isabel Díaz", role: "" },
+      { name: "Francisco Rabal", role: "" },
+      { name: "Zulema Clares", role: "" },
+      { name: "Vladimir Villar", role: "" },
+      { name: "Rosita Fornés", role: "" },
+      { name: "Verónica López", role: "" },
+      { name: "Natasha Díaz", role: "" },
+      { name: "Jorge Alí", role: "" },
+      { name: "Hilario Peña", role: "" },
+      { name: "Rubén Breñas", role: "" },
+      { name: "Paul Menéndez", role: "" },
+      { name: "Omar Irigoyen", role: "" }
+    ],
+    notes: "País: Cuba y España. Producción: ICAIC y El Paso Producciones (ENDAC y créditos de la copia); Cineuropa añade RTVE y Canal+ España. Productores: Camilo Vives y Félix Rodríguez; producción general: Mayra Segura. Argumento de Orlando Rojas; guion: Manuel Rodríguez y Orlando Rojas. Música: Pável Urkiza. Fotografía: Ángel Alderete. Montaje: Lina Baniela (ENDAC y EcuRed; Cineuropa cita a Miguel Ángel Santamaría). Escenografía: Carlos Urdanivia; consultor de arte: Flavio Garciandía. Año: 2001 según ENDAC, EcuRed e IMDb; Cineuropa y el catálogo del ICAA dan 2002. Duración: 111 min en la copia de archive.org; 114 min según ENDAC, EcuRed y Cineuropa y 119 min según IMDb. La copia tiene una resolución de 320×240 (4:3), con un logotipo amarillo de canal en la esquina superior izquierda al inicio. Los créditos finales escriben Rosa Fornés; ENDAC la acredita como actuación especial. Premios Caracol: ENDAC los sitúa en 2002 (escenografía y vestuario); IMDb los fecha en 2001."
+  },
+  {
     id: "entre-ciclones",
     title: "Entre ciclones",
     year: 2003,

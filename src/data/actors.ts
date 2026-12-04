@@ -933,6 +933,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'francisco-rabal',
+    name: 'Francisco Rabal',
+    nationality: 'Español',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'frank-gonzalez',
     name: 'Frank González',
     birthYear: 1946,
@@ -1497,6 +1504,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'liberto-rabal',
+    name: 'Liberto Rabal',
+    nationality: 'Español',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'lilliam-vega',
     name: 'Lilliam Vega',
     nationality: 'Cubana',
@@ -1868,6 +1882,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'omar-irigoyen',
+    name: 'Omar Irigoyen',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'omar-valdes',
     name: 'Omar Valdés',
     nationality: 'Cubano',
@@ -1936,6 +1957,13 @@ export const actors: Actor[] = [
       'Premio Actuación Caricato — UNEAC (2003)',
       'Premio de la Popularidad — ICRT, Programa Entre tú y yo (2004)',
     ],
+  },
+  {
+    id: 'paul-menendez',
+    name: 'Paul Menéndez',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
   },
   {
     id: 'paula-ali',
@@ -2487,6 +2515,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'veronica-lopez',
+    name: 'Verónica López',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'veronica-lynn',
     name: 'Verónica Lynn',
     birthYear: 1931,
@@ -2541,6 +2576,13 @@ export const actors: Actor[] = [
       'Premio Especial del Jurado — Festival de Cine de Mar del Plata (2009)',
       'Biznaga de Plata al Mejor Actor de Reparto — Festival de Cine de Málaga (2018)',
     ],
+  },
+  {
+    id: 'vladimir-villar',
+    name: 'Vladimir Villar',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
   },
   {
     id: 'yailene-sierra',
@@ -2611,6 +2653,13 @@ export const actors: Actor[] = [
   {
     id: 'zaida-castellanos',
     name: 'Zaida Castellanos',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'zulema-clares',
+    name: 'Zulema Clares',
     nationality: 'Cubana',
     biography: '',
     awards: [],
