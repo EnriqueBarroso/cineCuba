@@ -54,7 +54,7 @@ const SerialDetail = () => {
                   <div className="w-20 h-20 rounded-full bg-turquesa/10 border border-turquesa/30 flex items-center justify-center mb-4 backdrop-blur-md">
                     <Tv className="w-8 h-8 text-turquesa" />
                   </div>
-                  <p className="text-turquesa font-serif text-2xl font-medium">Próximamente en CineCuba</p>
+                  <p className="text-turquesa font-serif text-2xl font-semibold">Próximamente en CineCuba</p>
                   <p className="text-muted-foreground text-sm mt-2">Esta serie estará disponible muy pronto.</p>
                 </div>
               </div>
@@ -97,7 +97,7 @@ const SerialDetail = () => {
           <div className="grid lg:grid-cols-[300px_1fr] gap-12">
             {/* POSTER */}
             <div className="hidden lg:block">
-              <div className="aspect-[2/3] overflow-hidden bg-secondary sticky top-24 rounded-sm shadow-lg flex items-center justify-center">
+              <div className="aspect-[2/3] overflow-hidden bg-secondary sticky top-24 shadow-lg flex items-center justify-center rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
                 {serial.poster ? (
                   <img src={serial.poster} alt={`Poster de ${serial.title}`} className="w-full h-full object-cover" />
                 ) : (
@@ -116,7 +116,7 @@ const SerialDetail = () => {
                     </span>
                   ))}
                 </div>
-                <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium text-white">
+                <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold text-white">
                   {serial.title}
                 </h1>
                 <div className="flex flex-wrap items-center gap-4 text-muted-foreground">
@@ -144,7 +144,7 @@ const SerialDetail = () => {
               {/* BOTONES */}
               <div className="flex flex-wrap gap-4">
                 {serial.disponible !== false && serial.videoUrl ? (
-                  <Button size="lg" className="bg-turquesa text-black hover:bg-turquesa/90 font-bold px-8 h-12 gap-2 text-base shadow-lg">
+                  <Button size="lg" variant="cta" className="px-8 h-12 gap-2 text-base">
                     <Play className="w-5 h-5 fill-current" /> Ver Serial
                   </Button>
                 ) : (
@@ -177,20 +177,20 @@ const SerialDetail = () => {
                 </div>
                 <div className="grid sm:grid-cols-3 gap-4">
                   {serial.temporadas && (
-                    <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                      <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Temporadas</p>
-                      <p className="text-white font-medium text-2xl font-serif">{serial.temporadas}</p>
+                    <div className="p-4 bg-petroleo/50 border border-white/10 rounded-xl">
+                      <p className="section-label mb-1">Temporadas</p>
+                      <p className="text-white font-semibold text-2xl font-serif">{serial.temporadas}</p>
                     </div>
                   )}
                   {serial.episodios && (
-                    <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                      <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Episodios</p>
-                      <p className="text-white font-medium text-2xl font-serif">{serial.episodios}</p>
+                    <div className="p-4 bg-petroleo/50 border border-white/10 rounded-xl">
+                      <p className="section-label mb-1">Episodios</p>
+                      <p className="text-white font-semibold text-2xl font-serif">{serial.episodios}</p>
                     </div>
                   )}
                   {serial.estado && (
-                    <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                      <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Estado</p>
+                    <div className="p-4 bg-petroleo/50 border border-white/10 rounded-xl">
+                      <p className="section-label mb-1">Estado</p>
                       <div className="flex items-center gap-2 mt-1">
                         <CheckCircle className={`w-4 h-4 ${serial.estado === 'completo' ? 'text-turquesa' : 'text-foreground/85'}`} />
                         <span className={`font-medium capitalize ${serial.estado === 'completo' ? 'text-turquesa' : 'text-foreground/85'}`}>
@@ -205,7 +205,7 @@ const SerialDetail = () => {
               {/* FICHA TÉCNICA */}
               <div className="grid sm:grid-cols-2 gap-6 border-t border-white/10 pt-8">
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Director</span>
+                  <span className="section-label">Director</span>
                   <p className="text-white font-medium">
                     {directorObj ? (
                       <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/serial/${serial.id}`, label: serial.title } }} className="hover:text-turquesa transition-colors">
@@ -215,7 +215,7 @@ const SerialDetail = () => {
                   </p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Año</span>
+                  <span className="section-label">Año</span>
                   <p className="text-white font-medium">{serial.year}</p>
                 </div>
               </div>
@@ -229,7 +229,7 @@ const SerialDetail = () => {
                   </div>
                   <div className="grid gap-3">
                     {serial.awards.map((award, i) => (
-                      <div key={i} className="flex items-start gap-4 p-4 bg-white/5 border border-white/5 rounded-sm hover:border-turquesa/30 transition-colors">
+                      <div key={i} className="flex items-start gap-4 p-4 bg-petroleo/50 border border-white/10 rounded-xl hover:border-turquesa/60 transition-colors">
                         <Award className="w-5 h-5 text-turquesa mt-0.5 shrink-0" />
                         <div>
                           <p className="font-medium text-white">{award.name}</p>
@@ -250,7 +250,7 @@ const SerialDetail = () => {
                   </div>
                   <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
                     {serial.cast.map((member, i) => (
-                      <div key={i} className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-sm">
+                      <div key={i} className="flex items-center gap-3 p-3 bg-petroleo/50 border border-white/10 rounded-xl">
                         <div className="w-10 h-10 bg-turquesa/20 rounded-full flex items-center justify-center shrink-0 text-turquesa font-serif font-bold">
                           {member.name.charAt(0)}
                         </div>

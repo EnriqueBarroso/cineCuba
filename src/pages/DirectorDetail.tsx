@@ -36,11 +36,11 @@ const DirectorFilmCard = ({
 }) => (
   <Link to={`/pelicula/${movie.id}`} className="group block">
     <article>
-      <div className="relative aspect-[2/3] overflow-hidden bg-secondary rounded-sm">
+      <div className="relative aspect-[2/3] overflow-hidden bg-secondary rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
         <img
           src={movie.poster}
           alt={`Poster de ${movie.title} (${movie.year}) - Dir. ${directorLabel(movie.director)}`}
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-background/0 group-hover:bg-background/20 transition-colors duration-300" />
         
@@ -65,7 +65,7 @@ const DirectorFilmCard = ({
       </div>
       
       <div className="mt-4 space-y-1">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
+        <h3 className="font-serif text-lg font-semibold text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
           {movie.title}
         </h3>
         <p className="text-sm text-muted-foreground">
@@ -79,12 +79,12 @@ const DirectorFilmCard = ({
 const DirectorSagaCard = ({ saga }: { saga: Saga }) => (
   <Link to={`/saga/${saga.id}`} className="group block">
     <article>
-      <div className="relative aspect-[2/3] overflow-hidden bg-secondary rounded-sm">
+      <div className="relative aspect-[2/3] overflow-hidden bg-secondary rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
         {saga.poster ? (
           <img
             src={saga.poster}
             alt={`Poster de ${saga.title} - ${saga.director}`}
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="w-full h-full object-cover"
           />
         ) : (
           <SagaPosterPlaceholder title={saga.title} episodios={saga.episodios.length} />
@@ -99,7 +99,7 @@ const DirectorSagaCard = ({ saga }: { saga: Saga }) => (
       </div>
 
       <div className="mt-4 space-y-1">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
+        <h3 className="font-serif text-lg font-semibold text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
           {saga.title}
         </h3>
         <p className="text-sm text-muted-foreground">{saga.anioInicio}–{saga.anioFin}</p>
@@ -174,7 +174,7 @@ const DirectorDetail = () => {
             
             {/* Foto Sticky */}
             <div className="mx-auto lg:mx-0 w-full max-w-[320px] lg:sticky lg:top-32 self-start">
-              <div className="aspect-[3/4] overflow-hidden bg-secondary border border-hairline shadow-xl">
+              <div className="aspect-[3/4] overflow-hidden bg-secondary shadow-xl rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
                 {director.photo ? (
                   <img
                     src={director.photo}
@@ -189,10 +189,10 @@ const DirectorDetail = () => {
 
             <div className="space-y-8">
               <div className="space-y-4">
-                <span className="text-xs uppercase tracking-[0.2em] text-turquesa">
+                <span className="section-label">
                   Director
                 </span>
-                <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium">
+                <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold">
                   {director.name}
                 </h1>
 
@@ -268,10 +268,10 @@ const DirectorDetail = () => {
         <section className="py-16 lg:py-24 border-t border-hairline bg-secondary/5">
           <div className="container mx-auto px-6 lg:px-12">
             <div className="space-y-2 mb-12">
-              <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">
+              <span className="section-label">
                 En nuestro catálogo
               </span>
-              <h2 className="font-serif text-3xl md:text-4xl font-medium">
+              <h2 className="font-serif text-3xl md:text-4xl font-semibold">
                 Filmografía Disponible
               </h2>
             </div>
@@ -294,10 +294,10 @@ const DirectorDetail = () => {
         <section className="py-16 lg:py-24 border-t border-hairline">
           <div className="container mx-auto px-6 lg:px-12">
             <div className="space-y-2 mb-12">
-              <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">
+              <span className="section-label">
                 Series de cortometrajes
               </span>
-              <h2 className="font-serif text-3xl md:text-4xl font-medium">
+              <h2 className="font-serif text-3xl md:text-4xl font-semibold">
                 Sagas en CineCuba
               </h2>
             </div>

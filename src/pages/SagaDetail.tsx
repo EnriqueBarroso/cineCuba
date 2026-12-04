@@ -140,7 +140,7 @@ const SagaDetail = () => {
             <div className="hidden lg:block">
               <div className="sticky top-24">
                 {saga.poster ? (
-                  <div className="aspect-[2/3] overflow-hidden rounded-sm shadow-lg">
+                  <div className="aspect-[2/3] overflow-hidden shadow-lg rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
                     <img
                       src={saga.poster}
                       alt={`Poster de ${saga.title} - ${saga.director}`}
@@ -148,7 +148,7 @@ const SagaDetail = () => {
                     />
                   </div>
                 ) : (
-                  <div className="rounded-sm overflow-hidden shadow-lg">
+                  <div className="rounded-lg overflow-hidden shadow-lg">
                     <SagaPosterPlaceholder
                       title={saga.title}
                       episodios={saga.episodios.length}
@@ -175,7 +175,7 @@ const SagaDetail = () => {
                   </span>
                 </div>
 
-                <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium text-white">
+                <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold text-white">
                   {saga.title}
                 </h1>
 
@@ -227,7 +227,8 @@ const SagaDetail = () => {
                   <Button
                     size="lg"
                     onClick={() => handleSelectEpisode(firstWithVideo)}
-                    className="bg-turquesa text-black hover:bg-turquesa/90 font-bold px-8 h-12 gap-2 text-base shadow-lg"
+                    variant="cta"
+                    className="px-8 h-12 gap-2 text-base"
                   >
                     <Play className="w-5 h-5 fill-current" /> Ver primer episodio
                   </Button>
@@ -263,18 +264,18 @@ const SagaDetail = () => {
 
               {/* MÉTRICAS */}
               <div className="grid sm:grid-cols-3 gap-4 border-t border-white/10 pt-8">
-                <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                  <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Episodios</p>
-                  <p className="text-white font-medium text-2xl font-serif">{saga.episodios.length}</p>
+                <div className="p-4 bg-petroleo/50 border border-white/10 rounded-xl">
+                  <p className="section-label mb-1">Episodios</p>
+                  <p className="text-white font-semibold text-2xl font-serif">{saga.episodios.length}</p>
                 </div>
-                <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                  <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Período</p>
-                  <p className="text-white font-medium text-2xl font-serif">
+                <div className="p-4 bg-petroleo/50 border border-white/10 rounded-xl">
+                  <p className="section-label mb-1">Período</p>
+                  <p className="text-white font-semibold text-2xl font-serif">
                     {saga.anioFin - saga.anioInicio + 1} <span className="text-base font-sans text-muted-foreground">años</span>
                   </p>
                 </div>
-                <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                  <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Estado</p>
+                <div className="p-4 bg-petroleo/50 border border-white/10 rounded-xl">
+                  <p className="section-label mb-1">Estado</p>
                   <div className="flex items-center gap-2 mt-1">
                     <CheckCircle className={`w-4 h-4 ${saga.estado === "completo" ? "text-turquesa" : "text-foreground/85"}`} />
                     <span className={`font-medium capitalize ${saga.estado === "completo" ? "text-turquesa" : "text-foreground/85"}`}>
@@ -357,7 +358,7 @@ const SagaDetail = () => {
                               {isActive ? "Viendo" : "Ver"}
                             </button>
                           ) : (
-                            <span className="flex items-center gap-1.5 px-3 py-1.5 rounded-sm text-xs font-medium border border-white/5 text-muted-foreground/40 cursor-not-allowed">
+                            <span className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border border-white/5 text-muted-foreground/40 cursor-not-allowed">
                               <Film className="w-3 h-3" />
                               Pronto
                             </span>
@@ -372,7 +373,7 @@ const SagaDetail = () => {
               {/* FICHA TÉCNICA */}
               <div className="grid sm:grid-cols-2 gap-6 border-t border-white/10 pt-8">
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Director</span>
+                  <span className="section-label">Director</span>
                   <p className="text-white font-medium">
                     {directorObj ? (
                       <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/saga/${saga.id}`, label: saga.title } }} className="hover:text-turquesa transition-colors">
@@ -384,15 +385,15 @@ const SagaDetail = () => {
                   </p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Años</span>
+                  <span className="section-label">Años</span>
                   <p className="text-white font-medium">{saga.anioInicio}–{saga.anioFin}</p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Género</span>
+                  <span className="section-label">Género</span>
                   <p className="text-white font-medium">{saga.genre.join(", ")}</p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Formato</span>
+                  <span className="section-label">Formato</span>
                   <p className="text-white font-medium">Saga de cortometrajes</p>
                 </div>
               </div>
@@ -423,12 +424,12 @@ const SagaDetail = () => {
                           key={i}
                           to={`/actor/${actorObj.id}`}
                           state={{ from: { path: `/saga/${saga.id}`, label: saga.title } }}
-                          className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-sm hover:border-turquesa/30 transition-colors"
+                          className="flex items-center gap-3 p-3 bg-petroleo/50 border border-white/10 rounded-xl hover:border-turquesa/60 transition-colors"
                         >
                           {inner}
                         </Link>
                       ) : (
-                        <div key={i} className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-sm">
+                        <div key={i} className="flex items-center gap-3 p-3 bg-petroleo/50 border border-white/10 rounded-xl">
                           {inner}
                         </div>
                       );
@@ -448,7 +449,7 @@ const SagaDetail = () => {
                     {saga.awards.map((award, i) => (
                       <div
                         key={i}
-                        className="flex items-start gap-4 p-4 bg-white/5 border border-white/5 rounded-sm hover:border-turquesa/30 transition-colors"
+                        className="flex items-start gap-4 p-4 bg-petroleo/50 border border-white/10 rounded-xl hover:border-turquesa/60 transition-colors"
                       >
                         <Award className="w-5 h-5 text-turquesa mt-0.5 shrink-0" />
                         <div>

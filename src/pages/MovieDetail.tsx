@@ -26,11 +26,11 @@ const RelatedMovieCard = ({
   return (
     <Link to={`/pelicula/${movie.id}`} className="group block">
       <article>
-        <div className="relative aspect-[2/3] overflow-hidden bg-secondary">
+        <div className="relative aspect-[2/3] overflow-hidden bg-secondary rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
           <img
             src={movie.poster} loading="lazy" decoding="async" width={400} height={600}
             alt={`Poster de ${movie.title} (${movie.year}) - Dir. ${directorLabel(movie.director)}`}
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-background/0 group-hover:bg-background/20 transition-colors duration-300" />
           <button
@@ -51,12 +51,12 @@ const RelatedMovieCard = ({
           </button>
         </div>
         <div className="mt-4 space-y-1">
-          <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300">
+          <h3 className="font-serif text-lg font-semibold text-foreground group-hover:text-turquesa transition-colors duration-300">
             {movie.title}
           </h3>
           <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
             <span>{movie.year}</span>
-            <span className="text-hairline">•</span>
+            <span aria-hidden="true" className="text-white/30">•</span>
             <span>{directorLabel(movie.director)}</span>
           </div>
         </div>
@@ -153,9 +153,9 @@ const MovieDetail = () => {
       )}
 
       {/* === SECCIÓN DEL REPRODUCTOR === */}
-      <section ref={playerRef} className="relative pt-24 pb-10 bg-black/50">
+      <section ref={playerRef} className="relative pt-24 pb-10 bg-petroleo/25 border-b border-white/10">
         <div className="container mx-auto px-6">
-          <div className="max-w-5xl mx-auto aspect-video bg-black relative rounded-xl overflow-hidden shadow-2xl border border-white/10 group">
+          <div className="max-w-5xl mx-auto aspect-video bg-black relative rounded-2xl overflow-hidden shadow-2xl shadow-black/60 border border-white/10 group">
             {showIframe ? (
               <iframe
                 src={movie.videoUrl}
@@ -189,14 +189,14 @@ const MovieDetail = () => {
           {/* Botón de volver con historial */}
           <button 
             onClick={goBack}
-            className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors mb-8 cursor-pointer"
+            className="inline-flex items-center gap-2 rounded-md text-muted-foreground hover:text-turquesa transition-colors mb-8 cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" /> <span className="text-sm">Volver al catálogo</span>
           </button>
 
           <div className="grid lg:grid-cols-[300px_1fr] gap-12">
             <div className="hidden lg:block">
-              <div className="aspect-[2/3] overflow-hidden bg-secondary sticky top-24 rounded-sm shadow-lg">
+              <div className="aspect-[2/3] overflow-hidden bg-secondary sticky top-24 shadow-lg shadow-black/40 rounded-2xl border border-white/10">
                 <img src={movie.poster} alt={`Poster de ${movie.title} (${movie.year}) - Dir. ${directorLabel(movie.director)}`} className="w-full h-full object-cover" />
               </div>
             </div>
@@ -209,22 +209,22 @@ const MovieDetail = () => {
                       key={g}
                       to={`/genero/${genreSlug(g)}`}
                       aria-label={`Ver películas de ${g}`}
-                      className="text-xs uppercase tracking-wider px-3 py-1 border border-white/10 text-muted-foreground rounded-full transition-colors hover:text-turquesa hover:border-turquesa/50 focus-visible:outline-none focus-visible:text-turquesa focus-visible:border-turquesa"
+                      className="text-xs font-semibold uppercase tracking-wider px-3 py-1 border border-turquesa/50 text-turquesa rounded-full transition-colors hover:bg-turquesa hover:text-noche"
                     >
                       {g}
                     </Link>
                   ))}
                 </div>
-                <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium text-white">
+                <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tight text-foreground">
                   {movie.title}
                 </h1>
                 
                 {/* 2. CAMBIO AQUÍ: Cabecera con enlace al director */}
                 <div className="flex flex-wrap items-center gap-4 text-muted-foreground">
                   <div className="flex items-center gap-2"><Calendar className="w-4 h-4" /><span>{movie.year}</span></div>
-                  <span className="text-hairline">•</span>
+                  <span aria-hidden="true" className="text-white/30">•</span>
                   <div className="flex items-center gap-2"><Clock className="w-4 h-4" /><span>{movie.duration}</span></div>
-                  <span className="text-hairline">•</span>
+                  <span aria-hidden="true" className="text-white/30">•</span>
                   
                   {/* Bloque del Director Linkeado */}
                   <div className="flex items-center gap-2">
@@ -243,15 +243,15 @@ const MovieDetail = () => {
               {/* BOTONES */}
               <div className="flex flex-wrap gap-4">
                 {movie.videoUrl ? (
-                  <Button size="lg" className="font-bold px-8 h-12 gap-2 text-base shadow-lg bg-turquesa text-black hover:bg-turquesa/90" onClick={scrollToPlayer}>
+                  <Button size="lg" variant="cta" className="px-8 h-12 gap-2 text-base" onClick={scrollToPlayer}>
                     <Play className="w-5 h-5 fill-current" /> Ver Película
                   </Button>
                 ) : (
-                  <Button disabled size="lg" className="bg-white/10 text-white/50 h-12 px-8 gap-2">
+                  <Button disabled variant="secondary" size="lg" className="h-12 px-8 gap-2">
                     <Film className="w-5 h-5" /> Próximamente
                   </Button>
                 )}
-                <Button variant="outline" size="lg" className={`h-12 px-4 gap-2 text-base border-white/20 hover:bg-white/10 ${favorite ? 'text-turquesa border-turquesa/50 bg-turquesa/10' : 'text-white'}`} aria-label={favorite ? `Quitar «${movie.title}» de favoritos` : `Añadir «${movie.title}» a favoritos`} onClick={() => toggleFavorite(movie.id)}>
+                <Button variant="outlineLight" size="lg" aria-pressed={favorite} className={`h-12 px-4 gap-2 text-base ${favorite ? 'text-turquesa border-turquesa bg-turquesa/10 hover:border-turquesa' : ''}`} aria-label={favorite ? `Quitar «${movie.title}» de favoritos` : `Añadir «${movie.title}» a favoritos`} onClick={() => toggleFavorite(movie.id)}>
                   <Heart className={`w-5 h-5 ${favorite ? 'fill-turquesa' : ''}`} />
                 </Button>
               </div>
@@ -259,13 +259,13 @@ const MovieDetail = () => {
               {/* SINOPSIS */}
               <div className="space-y-4 border-t border-white/10 pt-8">
                 <h2 className="font-serif text-2xl text-white">Sinopsis</h2>
-                <p className="text-foreground/85 leading-relaxed text-lg font-light">{movie.synopsis}</p>
+                <p className="text-foreground/90 leading-relaxed text-lg">{movie.synopsis}</p>
               </div>
               
               {/* 3. CAMBIO AQUÍ: Ficha Técnica con enlace al director */}
               <div className="grid sm:grid-cols-2 gap-6 border-t border-white/10 pt-8">
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Director</span>
+                  <span className="section-label">Director</span>
                   <p className="text-white font-medium">
                     <DirectorNames
                       director={movie.director}
@@ -275,7 +275,7 @@ const MovieDetail = () => {
                   </p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Año</span>
+                  <span className="section-label">Año</span>
                   <p className="text-white font-medium">{movie.year}</p>
                 </div>
               </div>
@@ -291,7 +291,7 @@ const MovieDetail = () => {
                     {movie.awards.map((award, index) => (
                       <div 
                         key={index}
-                        className="flex items-start gap-4 p-4 bg-white/5 border border-white/5 rounded-sm hover:border-turquesa/30 transition-colors"
+                        className="flex items-start gap-4 p-4 bg-petroleo/50 border border-white/10 rounded-xl hover:border-turquesa/60 transition-colors"
                       >
                         <Award className="w-5 h-5 text-turquesa mt-0.5 shrink-0" />
                         <div>
@@ -330,12 +330,12 @@ const MovieDetail = () => {
                           key={index}
                           to={`/actor/${actorObj.id}`}
                           state={{ from: { path: `/pelicula/${movie.id}`, label: movie.title } }}
-                          className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-sm hover:border-turquesa/30 transition-colors"
+                          className="flex items-center gap-3 p-3 bg-petroleo/50 border border-white/10 rounded-xl hover:border-turquesa/60 transition-colors"
                         >
                           {inner}
                         </Link>
                       ) : (
-                        <div key={index} className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-sm">
+                        <div key={index} className="flex items-center gap-3 p-3 bg-petroleo/50 border border-white/10 rounded-xl">
                           {inner}
                         </div>
                       );
@@ -350,7 +350,7 @@ const MovieDetail = () => {
            {/* RELACIONADOS */}
             <section className="py-16 lg:py-24 border-t border-white/10 mt-12">
               <div className="mb-8">
-                <h2 className="font-serif text-3xl md:text-4xl font-medium text-white">Películas Relacionadas</h2>
+                <h2 className="font-serif text-3xl md:text-4xl font-semibold text-white">Películas Relacionadas</h2>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8">
                 {relatedMovies.map((rm) => (
