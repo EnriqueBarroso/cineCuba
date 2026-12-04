@@ -1,4 +1,4 @@
-import { Search, Menu, X, Coffee, Film, LogOut, Heart, Lightbulb, ShieldCheck } from "lucide-react";
+import { Search, Menu, X, LogOut, Heart, Lightbulb, ShieldCheck } from "lucide-react";
 import { useState, useEffect, FormEvent } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import { useAuth } from "@/hooks/useAuth";
@@ -99,33 +99,33 @@ export const Navbar = () => {
 
   return (
     <>
-      <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-white/5">
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-background/85 backdrop-blur-md border-b border-white/10">
         <div className="container mx-auto px-6 h-16 flex items-center justify-between gap-4">
 
-          {/* LOGO */}
-          <Link to="/" className="flex items-center gap-2 group z-50 shrink-0">
-            <div className="relative flex items-center justify-center w-10 h-10 rounded-xl bg-turquesa/10 overflow-hidden transition-transform duration-500 group-hover:scale-110">
-              <Film className="w-5 h-5 text-turquesa relative z-10 transition-transform duration-700 ease-in-out group-hover:rotate-[360deg]" />
-              <div className="absolute inset-0 bg-turquesa/20 blur-xl group-hover:bg-turquesa/40 transition-all duration-500" />
-            </div>
-            <span className="text-2xl font-serif font-bold text-white tracking-tight hidden sm:block">
-              Cine<span className="text-turquesa">Cuba</span>
-            </span>
-            <span className="text-xl font-serif font-bold text-white tracking-tight sm:hidden">
-              <span className="text-turquesa">CC</span>
-            </span>
+          {/* LOGO + CONTADOR */}
+          <div className="flex items-center gap-3 xl:gap-4 shrink-0 z-50">
+            <Link to="/" className="flex items-center rounded-md" aria-label="CineCuba, ir al inicio">
+              <img
+                src="/brand/cinecuba-logo-dark.svg"
+                alt=""
+                width={136}
+                height={32}
+                className="h-7 w-auto sm:h-8 lg:h-9"
+              />
+            </Link>
+            <span aria-hidden="true" className="hidden sm:block h-7 w-px bg-white/20" />
             <span
-              className="ml-1 inline-flex items-baseline gap-1 px-2.5 xl:px-3 py-1 rounded-full border border-white/15 text-sm whitespace-nowrap"
+              className="hidden sm:inline-flex items-baseline gap-1 px-3 py-1 rounded-full border border-turquesa/40 text-sm whitespace-nowrap"
               aria-label={movieCountLabel}
             >
               <span className="font-bold text-turquesa">{movieCount}</span>
-              <span className="hidden xl:inline text-white/80">{movieCountWord}</span>
+              <span className="hidden xl:inline text-foreground/85">{movieCountWord}</span>
             </span>
-          </Link>
+          </div>
 
           {/* ESCRITORIO: enlaces centrales */}
           <div
-            className="hidden md:flex items-center gap-1 bg-white/5 rounded-full px-2 py-1 border border-white/5"
+            className="hidden md:flex items-center gap-0.5 lg:gap-1"
             style={{
               transform: `translateY(-${scrollOffset}px)`,
               transition: "transform 0.1s ease-out",
@@ -135,11 +135,12 @@ export const Navbar = () => {
               <Link
                 key={link.label}
                 to={link.href}
+                aria-current={isActive(link.href) ? "page" : undefined}
                 className={`
-                  px-4 py-1.5 text-sm font-medium rounded-full transition-all duration-300
+                  px-3 lg:px-4 py-1.5 text-sm rounded-full transition-colors duration-200
                   ${isActive(link.href)
-                    ? "bg-turquesa/20 text-turquesa"
-                    : "text-muted-foreground hover:text-white hover:bg-white/5"
+                    ? "bg-turquesa text-noche font-semibold"
+                    : "text-foreground/80 hover:text-foreground hover:bg-white/10"
                   }
                 `}
               >
@@ -156,9 +157,10 @@ export const Navbar = () => {
               onClick={() => setIsSearchOpen(!isSearchOpen)}
               className={`
                 p-2 rounded-full transition-colors
-                ${isSearchOpen ? "text-turquesa bg-turquesa/10" : "text-muted-foreground hover:text-white hover:bg-white/10"}
+                ${isSearchOpen ? "text-turquesa bg-turquesa/10" : "text-foreground/80 hover:text-foreground hover:bg-white/10"}
               `}
               aria-label="Buscar"
+              aria-expanded={isSearchOpen}
             >
               <Search className="w-5 h-5" />
             </button>
@@ -168,9 +170,9 @@ export const Navbar = () => {
               href={SUPPORT_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden md:flex items-center gap-2 px-4 py-2 bg-turquesa text-black rounded-full text-xs font-bold hover:bg-turquesa/90 transition-transform hover:scale-105"
+              className="hidden md:inline-flex items-center gap-1.5 px-4 py-2 bg-coral text-noche rounded-full text-sm font-bold hover:bg-coral/90 transition-colors"
             >
-              <Coffee className="w-4 h-4" />
+              <Heart className="w-4 h-4 fill-current" aria-hidden="true" />
               <span>Apoyar</span>
             </a>
 
@@ -179,7 +181,7 @@ export const Navbar = () => {
               user ? (
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
-                    <button className="outline-none focus:ring-1 focus:ring-turquesa/50 rounded-full">
+                    <button className="rounded-full" aria-label={`Cuenta de ${displayName}`}>
                       <UserAvatar avatarUrl={avatarUrl} name={displayName} />
                     </button>
                   </DropdownMenuTrigger>
@@ -227,7 +229,7 @@ export const Navbar = () => {
               ) : (
                 <button
                   onClick={() => setIsAuthModalOpen(true)}
-                  className="hidden md:flex items-center px-4 py-2 text-xs font-medium text-muted-foreground border border-hairline hover:border-turquesa/40 hover:text-foreground transition-all duration-200"
+                  className="hidden md:inline-flex items-center px-4 py-2 text-sm font-semibold text-foreground border border-white/50 rounded-lg hover:border-white hover:bg-white/10 transition-colors duration-200"
                 >
                   Entrar
                 </button>
@@ -237,7 +239,9 @@ export const Navbar = () => {
             {/* Menú móvil */}
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="md:hidden p-2 text-muted-foreground hover:text-white transition-colors"
+              className="md:hidden p-2 rounded-full text-foreground/80 hover:text-foreground transition-colors"
+              aria-label={isMenuOpen ? "Cerrar menú" : "Abrir menú"}
+              aria-expanded={isMenuOpen}
             >
               {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
@@ -247,7 +251,7 @@ export const Navbar = () => {
         {/* BUSCADOR DESPLEGABLE */}
         <div
           className={`
-            overflow-hidden transition-all duration-300 ease-in-out border-b border-white/5 bg-black/50
+            overflow-hidden transition-all duration-300 ease-in-out border-b border-white/10 bg-background/95
             ${isSearchOpen ? "max-h-20 opacity-100" : "max-h-0 opacity-0"}
           `}
         >
@@ -260,7 +264,8 @@ export const Navbar = () => {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 autoFocus={isSearchOpen}
-                className="w-full bg-white/5 border border-white/10 rounded-full py-2.5 pl-10 pr-4 text-sm text-white placeholder:text-muted-foreground focus:outline-none focus:border-turquesa/50 focus:ring-1 focus:ring-turquesa/50 transition-all"
+                aria-label="Buscar en el catálogo"
+                className="w-full bg-petroleo/60 border border-white/15 rounded-full py-2.5 pl-10 pr-4 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus-visible:outline-none focus:border-turquesa focus:ring-1 focus:ring-turquesa transition-colors"
               />
             </form>
           </div>
@@ -269,15 +274,16 @@ export const Navbar = () => {
 
       {/* MENÚ MÓVIL */}
       {isMenuOpen && (
-        <div className="fixed inset-0 z-40 bg-black/95 backdrop-blur-xl md:hidden pt-24 px-6 animate-in fade-in slide-in-from-top-10 duration-200">
+        <div className="fixed inset-0 z-40 bg-background/[0.97] backdrop-blur-xl md:hidden pt-24 px-6 overflow-y-auto animate-in fade-in slide-in-from-top-10 duration-200">
           <div className="flex flex-col gap-2">
             {navLinks.map((link) => (
               <Link
                 key={link.label}
                 to={link.href}
+                aria-current={isActive(link.href) ? "page" : undefined}
                 className={`
-                  py-4 px-4 text-lg font-medium border-b border-white/5 transition-colors
-                  ${isActive(link.href) ? "text-turquesa" : "text-white/80"}
+                  py-4 px-4 text-lg border-b border-white/10 transition-colors
+                  ${isActive(link.href) ? "text-turquesa font-semibold" : "text-foreground/85"}
                 `}
                 onClick={() => setIsMenuOpen(false)}
               >
@@ -292,7 +298,7 @@ export const Navbar = () => {
                   <Link
                     to="/favoritos"
                     onClick={() => setIsMenuOpen(false)}
-                    className="mt-2 py-4 px-4 flex items-center gap-3 text-lg font-medium text-white/80 border-b border-white/5 transition-colors hover:text-turquesa"
+                    className="mt-2 py-4 px-4 flex items-center gap-3 text-lg font-medium text-white/80 border-b border-white/10 transition-colors hover:text-turquesa"
                   >
                     <Heart className="w-5 h-5" />
                     Mis favoritos
@@ -300,7 +306,7 @@ export const Navbar = () => {
                   <Link
                     to="/sugerir"
                     onClick={() => setIsMenuOpen(false)}
-                    className="py-4 px-4 flex items-center gap-3 text-lg font-medium text-white/80 border-b border-white/5 transition-colors hover:text-turquesa"
+                    className="py-4 px-4 flex items-center gap-3 text-lg font-medium text-white/80 border-b border-white/10 transition-colors hover:text-turquesa"
                   >
                     <Lightbulb className="w-5 h-5" />
                     Sugerir título
@@ -309,7 +315,7 @@ export const Navbar = () => {
                     <Link
                       to="/admin"
                       onClick={() => setIsMenuOpen(false)}
-                      className="py-4 px-4 flex items-center gap-3 text-lg font-medium text-turquesa border-b border-white/5 transition-colors"
+                      className="py-4 px-4 flex items-center gap-3 text-lg font-medium text-turquesa border-b border-white/10 transition-colors"
                     >
                       <ShieldCheck className="w-5 h-5" />
                       Panel admin
@@ -317,7 +323,7 @@ export const Navbar = () => {
                   )}
                   <button
                     onClick={() => { handleSignOut(); setIsMenuOpen(false); }}
-                    className="py-4 px-4 flex items-center gap-3 text-lg font-medium text-muted-foreground border-b border-white/5 transition-colors hover:text-white"
+                    className="py-4 px-4 flex items-center gap-3 text-lg font-medium text-muted-foreground border-b border-white/10 transition-colors hover:text-white"
                   >
                     <UserAvatar avatarUrl={avatarUrl} name={displayName} />
                     <span>Cerrar sesión</span>
@@ -326,7 +332,7 @@ export const Navbar = () => {
               ) : (
                 <button
                   onClick={() => { setIsMenuOpen(false); setIsAuthModalOpen(true); }}
-                  className="mt-2 py-4 px-4 text-lg font-medium text-muted-foreground border-b border-white/5 text-left transition-colors hover:text-white"
+                  className="mt-2 py-4 px-4 text-lg font-medium text-muted-foreground border-b border-white/10 text-left transition-colors hover:text-white"
                 >
                   Entrar
                 </button>
@@ -339,9 +345,9 @@ export const Navbar = () => {
               href={SUPPORT_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 py-3 px-4 flex items-center justify-center gap-2 bg-turquesa/10 text-turquesa rounded-lg font-bold border border-turquesa/20 hover:bg-turquesa/20 transition-colors"
+              className="mt-3 mb-8 py-3 px-4 flex items-center justify-center gap-2 bg-coral text-noche rounded-lg font-bold hover:bg-coral/90 transition-colors"
             >
-              <Coffee className="w-5 h-5" />
+              <Heart className="w-5 h-5 fill-current" aria-hidden="true" />
               Invítanos a un café
             </a>
           </div>
