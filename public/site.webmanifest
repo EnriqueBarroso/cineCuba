@@ -1,21 +1,27 @@
 {
-  "name": "Cinemateca de Cuba",
+  "id": "/",
+  "name": "CineCuba",
   "short_name": "CineCuba",
-  "icons": [
-    {
-      "src": "/web-app-manifest-192x192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "/web-app-manifest-512x512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
-  ],
+  "description": "Archivo gratuito de cine cubano: películas, series y cortos.",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
   "theme_color": "#071827",
   "background_color": "#071827",
-  "display": "standalone"
+  "categories": ["entertainment", "education"],
+  "icons": [
+    { "src": "/icon-192.png?v=2", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/web-app-manifest-192x192.png?v=2", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/web-app-manifest-512x512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/favicon.svg?v=2", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Películas", "url": "/peliculas", "icons": [{ "src": "/icon-192.png?v=2", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Directores", "url": "/directores", "icons": [{ "src": "/icon-192.png?v=2", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Seriales", "url": "/seriales", "icons": [{ "src": "/icon-192.png?v=2", "sizes": "192x192", "type": "image/png" }] }
+  ]
 }
