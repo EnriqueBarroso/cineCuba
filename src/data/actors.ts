@@ -481,6 +481,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'caridad-herrera',
+    name: 'Caridad Herrera',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'carlos-acosta',
     name: 'Carlos Acosta',
     birthYear: 1973,
@@ -1020,6 +1027,20 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'guillermo-arias',
+    name: 'Guillermo Arias',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'havey-echevarria',
+    name: 'Havey Echevarria',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'hector-echemendia',
     name: 'Héctor Echemendía',
     nationality: 'Cubano',
@@ -1059,6 +1080,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'heron-vega',
+    name: 'Herón Vega',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'hilario-pena',
     name: 'Hilario Peña',
     nationality: 'Cubano',
@@ -1082,6 +1110,13 @@ export const actors: Actor[] = [
   {
     id: 'hiran-vega',
     name: 'Hirán Vega',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'hugo-baro',
+    name: 'Hugo Baró',
     nationality: 'Cubano',
     biography: '',
     awards: [],
@@ -1168,6 +1203,13 @@ export const actors: Actor[] = [
     awards: ['Premio Caricato — UNEAC'],
   },
   {
+    id: 'irina-jova',
+    name: 'Irina Jova',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'isabel-santos',
     name: 'Isabel Santos',
     birthYear: 1961,
@@ -1192,6 +1234,13 @@ export const actors: Actor[] = [
     id: 'isaura-mendoza',
     name: 'Isaura Mendoza',
     nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'ivan-colas',
+    name: 'Iván Colás',
+    nationality: 'Cubano',
     biography: '',
     awards: [],
   },
@@ -1822,6 +1871,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'neibys-gonzales',
+    name: 'Neibys Gonzáles',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'nelson-villagra',
     name: 'Nelson Villagra',
     birthYear: 1937,
@@ -2435,6 +2491,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'susana-pous',
+    name: 'Susana Pous',
+    nationality: 'Española',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'suset-perez-malberti',
     name: 'Suset Pérez Malberti',
     nationality: 'Cubana',
@@ -2598,6 +2661,13 @@ export const actors: Actor[] = [
     nationality: 'Cubana',
     photo: '/images/actors/yailene-sierra.jpg',
     biography: "Actriz cubana nacida en 1974 y graduada en 1995 en la Escuela Nacional de Teatro de La Habana. Ha trabajado en teatro y cine, con títulos como Habana Blues (2005), Madrigal (2007) y Últimos días en La Habana (2016), y ha desarrollado también parte de su carrera en España, donde participó en Sin instrucciones (2024).",
+    awards: [],
+  },
+  {
+    id: 'yanet-caraballo',
+    name: 'Yanet Caraballo',
+    nationality: 'Cubana',
+    biography: '',
     awards: [],
   },
   {
