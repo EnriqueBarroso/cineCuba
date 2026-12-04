@@ -19,6 +19,8 @@ export interface Saga {
   genre: Genre[];
   synopsis: string;
   estado: "completo" | "parcial";
+  /** Fecha de alta en el sitio (YYYY-MM-DD). Los episodios con vídeo la usan como uploadDate. */
+  addedAt?: string;
   tipo?: "corto" | "serial"; // omitir = "corto"
   episodios: Episodio[];
   cast?: { name: string; role: string }[];
@@ -30,6 +32,7 @@ export interface Saga {
 export const sagas: Saga[] = [
   {
     id: "nicanor-odonnell",
+    addedAt: "2026-06-01",
     title: "Los cuentos de Nicanor",
     director: "Eduardo del Llano",
     anioInicio: 2004,
@@ -144,6 +147,7 @@ export const sagas: Saga[] = [
   },
   {
     id: "algo-mas-que-sonar",
+    addedAt: "2026-06-05",
     title: "Algo más que soñar",
     director: "Eduardo Moya",
     anioInicio: 1985,
@@ -224,6 +228,7 @@ export const sagas: Saga[] = [
   },
   {
     id: "su-propia-guerra",
+    addedAt: "2026-07-24",
     title: "Su propia guerra",
     director: "Abel Ponce y José Andrés Torres",
     anioInicio: 1990,
@@ -309,6 +314,7 @@ export const sagas: Saga[] = [
   },
   {
     id: "su-propia-guerra-2",
+    addedAt: "2026-07-24",
     title: "Su propia guerra 2",
     director: "Abel Ponce y José Andrés Torres",
     anioInicio: 1991,
@@ -444,6 +450,7 @@ export const sagas: Saga[] = [
     relatedSeasons: [{ id: "su-propia-guerra", label: "Temporada 1" }],
   },  {
     id: "en-silencio-ha-tenido-que-ser",
+    addedAt: "2026-11-18",
     title: "En Silencio Ha Tenido que Ser",
     director: "José Massip",
     anioInicio: 1979,
@@ -544,6 +551,7 @@ export const sagas: Saga[] = [
   },
   {
     id: "en-silencio-ha-tenido-que-ser-2",
+    addedAt: "2026-11-26",
     title: "En Silencio Ha Tenido que Ser (segunda temporada)",
     director: "José Massip",
     // PROVISIONAL: ninguna fuente consultada da el año de emisión de esta temporada; se usa 1979 como la primera.

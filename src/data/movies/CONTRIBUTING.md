@@ -30,6 +30,7 @@ Abre `src/data/movies/catalog.ts`:
 ```typescript
 {
   id: "nombre-pelicula-año", // Formato: titulo-año, todo minúsculas, sin espacios
+  addedAt: "2026-12-04", // Fecha de alta en el sitio (YYYY-MM-DD, la de hoy). Obligatoria si hay videoUrl
   title: "Nombre de la Película",
   year: 2024,
   director: "Nombre del Director",
@@ -38,6 +39,8 @@ Abre `src/data/movies/catalog.ts`:
   genre: ["Drama", "Comedia"], // Solo géneros de GENRES (ver "Géneros" más abajo)
   synopsis: "Una descripción de la película de al menos 50 caracteres...",
   
+  videoUrl: "https://archive.org/embed/ID", // Si hay vídeo, addedAt es obligatorio (es el uploadDate del JSON-LD de vídeo)
+
   // Campos opcionales:
   trailerUrl: "https://www.youtube.com/embed/VIDEO_ID", // URL de embed de YouTube
   awards: [
@@ -114,6 +117,9 @@ Antes de confirmar los cambios:
 3. ✅ La película está añadida en la sección correcta de `catalog.ts`
 4. ✅ El ID es único y sigue el formato correcto
 5. ✅ Todos los campos obligatorios están completos
+   - Toda película con `videoUrl` lleva `addedAt` ("YYYY-MM-DD", la fecha de alta, nunca futura). Lo mismo para
+     las sagas y seriales de `sagas.ts` con episodios con vídeo (`addedAt` a nivel de saga: los episodios la
+     heredan). Sin `addedAt` el JSON-LD de vídeo no se emite y `validateCatalog` da error.
 6. ✅ La validación no muestra errores
 
 ## Contacto

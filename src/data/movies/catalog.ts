@@ -77,6 +77,7 @@ import { shareDirector } from "@/lib/directors";
 const movies1960s: Movie[] = [
   {
     id: "el-bautizo-1968",
+    addedAt: "2026-11-03",
     title: "El bautizo",
     year: 1968,
     director: "Roberto Fandiño",
@@ -96,6 +97,7 @@ const movies1960s: Movie[] = [
   },
   {
     id: "el-huesped",
+    addedAt: "2026-10-31",
     title: "El huésped",
     year: 1966, // Wikipedia/ENDAC la sitúan en 1967
     director: "Eduardo Manet",
@@ -115,6 +117,7 @@ const movies1960s: Movie[] = [
   },
   {
     id: "historias-de-la-revolucion",
+    addedAt: "2026-10-29",
     title: "Historias de la Revolución",
     year: 1960,
     director: "Tomás Gutiérrez Alea",
@@ -146,6 +149,7 @@ const movies1960s: Movie[] = [
   },
   {
     id: "doce-sillas",
+    addedAt: "2025-12-28",
     title: "Las doce sillas",
     year: 1962,
     director: "Tomás Gutiérrez Alea",
@@ -177,6 +181,7 @@ const movies1960s: Movie[] = [
   },
   {
     id: 'soy-cuba',
+    addedAt: "2025-12-28",
     title: 'Soy Cuba',
     year: 1964,
     director: 'Mijaíl Kalatózov',
@@ -209,6 +214,7 @@ const movies1960s: Movie[] = [
   },
   {
     id: "muerte-burocrata",
+    addedAt: "2025-12-28",
     title: "La muerte de un burócrata",
     year: 1966,
     director: "Tomás Gutiérrez Alea",
@@ -236,6 +242,7 @@ const movies1960s: Movie[] = [
   },
   {
     id: "aventuras-juan-quin-quin",
+    addedAt: "2025-12-28",
     title: "Las aventuras de Juan Quin Quín",
     year: 1967,
     director: "Julio García Espinosa",
@@ -260,6 +267,7 @@ const movies1960s: Movie[] = [
   },
   {
     id: "lucia-1968",
+    addedAt: "2025-12-28",
     title: "Lucía",
     year: 1968,
     director: "Humberto Solás",
@@ -290,6 +298,7 @@ const movies1960s: Movie[] = [
   },
   {
     id: "memorias-subdesarrollo",
+    addedAt: "2025-12-28",
     title: "Memorias del subdesarrollo",
     year: 1968,
     director: "Tomás Gutiérrez Alea",
@@ -319,6 +328,7 @@ const movies1960s: Movie[] = [
   },
   {
     id: "primera-carga-al-machete",
+    addedAt: "2026-10-30",
     title: "La primera carga al machete",
     year: 1969,
     director: "Manuel Octavio Gómez",
@@ -347,6 +357,7 @@ const movies1960s: Movie[] = [
 const movies1970s: Movie[] = [
   {
     id: "dias-del-agua",
+    addedAt: "2026-08-08",
     title: "Los días del agua",
     year: 1971,
     director: "Manuel Octavio Gómez",
@@ -375,6 +386,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "pelea-cubana-contra-demonios",
+    addedAt: "2026-08-08",
     title: "Una pelea cubana contra los demonios",
     year: 1971,
     director: "Tomás Gutiérrez Alea",
@@ -403,6 +415,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "hombre-maisinicu",
+    addedAt: "2025-12-28",
     title: "El hombre de Maisinicú",
     year: 1973,
     director: "Manuel Pérez Paredes",
@@ -433,6 +446,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "de-cierta-manera",
+    addedAt: "2025-12-28",
     title: "De cierta manera",
     year: 1974,
     director: "Sara Gómez",
@@ -457,6 +471,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "la-ultima-cena",
+    addedAt: "2025-12-28",
     title: "La última cena",
     year: 1976,
     director: "Tomás Gutiérrez Alea",
@@ -487,6 +502,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "el-brigadista",
+    addedAt: "2025-12-28",
     title: "El Brigadista",
     year: 1977,
     director: "Octavio Cortázar",
@@ -516,6 +532,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "elpidio-valdes-film",
+    addedAt: "2025-12-28",
     title: "Elpidio Valdés",
     year: 1979,
     director: "Juan Padrón",
@@ -542,6 +559,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "sobrevivientes",
+    addedAt: "2025-12-28",
     title: "Los sobrevivientes",
     year: 1979,
     director: "Tomás Gutiérrez Alea",
@@ -567,6 +585,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "retrato-de-teresa",
+    addedAt: "2025-12-28",
     title: "Retrato de Teresa",
     year: 1979,
     director: "Pastor Vega",
@@ -598,6 +617,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "no-hay-sabado-sin-sol",
+    addedAt: "2026-08-07",
     title: "No hay sábado sin sol",
     year: 1979,
     director: "Manuel Herrera",
@@ -628,6 +648,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "maluala",
+    addedAt: "2026-08-08",
     title: "Maluala",
     year: 1979,
     director: "Sergio Giral",
@@ -655,6 +676,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "patty-candela",
+    addedAt: "2026-08-08",
     title: "Patty Candela",
     year: 1976,
     director: "Rogelio París",
@@ -675,6 +697,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "rancheador",
+    addedAt: "2026-08-08",
     title: "Rancheador",
     year: 1976,
     director: "Sergio Giral",
@@ -703,6 +726,7 @@ const movies1970s: Movie[] = [
   },
   {
     id: "mella",
+    addedAt: "2026-08-08",
     title: "Mella",
     year: 1975,
     director: "Enrique Pineda Barnet",
@@ -737,6 +761,7 @@ const movies1970s: Movie[] = [
 const movies1980s: Movie[] = [
   {
     id: "guardafronteras-1980",
+    addedAt: "2026-11-02",
     title: "Guardafronteras",
     year: 1980, // provisional: TMDB, IMDb y la Filmoteca checa dan 1980; Wikipedia y AllMovie dan 1981
     director: "Octavio Cortázar",
@@ -756,6 +781,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "la-vida-en-rosa",
+    addedAt: "2026-11-01",
     title: "La vida en rosa",
     year: 1989,
     director: "Rolando Díaz",
@@ -776,6 +802,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "una-casa-colonial",
+    addedAt: "2026-11-01",
     title: "Una casa colonial",
     year: 1984,
     director: "Miguel Torres",
@@ -798,6 +825,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "cartas-del-parque",
+    addedAt: "2026-11-01",
     title: "Cartas del parque",
     year: 1988,
     director: "Tomás Gutiérrez Alea",
@@ -822,6 +850,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "inutil-muerte-socio-manolo",
+    addedAt: "2026-10-31",
     title: "La inútil muerte de mi socio Manolo",
     year: 1989,
     director: "Julio García Espinosa",
@@ -841,6 +870,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "gallego",
+    addedAt: "2026-10-30",
     title: "Gallego",
     year: 1988,
     director: "Manuel Octavio Gómez",
@@ -871,6 +901,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "patakin",
+    addedAt: "2026-10-30",
     title: "¡Patakín! quiere decir ¡fábula!",
     year: 1982, // año por verificar: fuentes dan 1981-1985
     director: "Manuel Octavio Gómez",
@@ -890,6 +921,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "cecilia",
+    addedAt: "2025-12-28",
     title: "Cecilia",
     year: 1982,
     director: "Humberto Solás",
@@ -932,6 +964,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "amada",
+    addedAt: "2026-10-21",
     title: "Amada",
     year: 1983,
     director: "Humberto Solás",
@@ -960,6 +993,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "pajaros-escopeta",
+    addedAt: "2025-12-28",
     title: "Los pájaros tirándole a la escopeta",
     year: 1984,
     director: "Rolando Díaz",
@@ -987,6 +1021,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "se-permuta",
+    addedAt: "2025-12-28",
     title: "Se permuta",
     year: 1984,
     director: "Juan Carlos Tabío",
@@ -1013,6 +1048,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "en-tres-y-dos",
+    addedAt: "2025-12-28",
     title: "En tres y dos",
     year: 1985,
     director: "Rolando Díaz",
@@ -1038,6 +1074,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "una-novia-para-david",
+    addedAt: "2025-12-29",
     title: "Una novia para David",
     year: 1985,
     director: "Orlando Rojas",
@@ -1061,6 +1098,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "vampiros-habana",
+    addedAt: "2025-12-28",
     title: "¡Vampiros en La Habana!",
     year: 1985,
     director: "Juan Padrón",
@@ -1093,6 +1131,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "un-hombre-de-exito",
+    addedAt: "2025-12-28",
     title: "Un hombre de éxito",
     year: 1986,
     director: "Humberto Solás",
@@ -1120,6 +1159,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "clandestinos",
+    addedAt: "2025-12-28",
     title: "Clandestinos",
     year: 1987,
     director: "Fernando Pérez",
@@ -1151,6 +1191,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "plaff",
+    addedAt: "2025-12-28",
     title: "Plaff o Demasiado miedo a la vida",
     year: 1988,
     director: "Juan Carlos Tabío",
@@ -1183,6 +1224,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "bella-alhambra",
+    addedAt: "2025-12-28",
     title: "La bella del Alhambra",
     year: 1989,
     director: "Enrique Pineda Barnet",
@@ -1210,6 +1252,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "papeles-secundarios",
+    addedAt: "2025-12-28",
     title: "Papeles secundarios",
     year: 1989,
     director: "Orlando Rojas",
@@ -1249,6 +1292,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "habanera-1984",
+    addedAt: "2026-11-17",
     title: "Habanera",
     year: 1984,
     director: "Pastor Vega",
@@ -1271,6 +1315,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "capablanca-1986",
+    addedAt: "2026-11-17",
     title: "Capablanca",
     year: 1986, // provisional: AllMovie y el item de archive.org dan 1986; TMDB y Liberfilm dan 1987 (probablemente el estreno)
     director: "Manuel Herrera",
@@ -1295,6 +1340,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "hasta-cierto-punto-1983",
+    addedAt: "2026-11-17",
     title: "Hasta cierto punto",
     year: 1983,
     director: "Tomás Gutiérrez Alea",
@@ -1317,6 +1363,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "polvo-rojo-1982",
+    addedAt: "2026-11-27",
     title: "Polvo rojo",
     year: 1982,
     director: "Jesús Díaz",
@@ -1341,6 +1388,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "amor-en-campo-minado-1987",
+    addedAt: "2026-11-27",
     title: "Amor en campo minado",
     year: 1987,
     director: "Pastor Vega",
@@ -1361,6 +1409,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "tiempo-de-amar-1983",
+    addedAt: "2026-11-30",
     title: "Tiempo de amar",
     year: 1983,
     director: "Enrique Pineda Barnet",
@@ -1392,6 +1441,7 @@ const movies1980s: Movie[] = [
   },
   {
     id: "de-tal-pedro-tal-astilla-1985",
+    addedAt: "2026-12-02",
     title: "De tal Pedro, tal astilla",
     year: 1985,
     director: "Luis Felipe Bernaza",
@@ -1434,6 +1484,7 @@ const movies1980s: Movie[] = [
 const movies1990s: Movie[] = [
   {
     id: "quiereme-y-veras-1994",
+    addedAt: "2026-11-02",
     title: "Quiéreme y verás",
     year: 1994,
     director: "Daniel Díaz Torres",
@@ -1456,6 +1507,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "derecho-de-asilo",
+    addedAt: "2026-10-31",
     title: "Derecho de asilo",
     year: 1993, // Wikipedia da 1994; IMDb/FilmAffinity/TheTVDB dan 1993
     director: "Octavio Cortázar",
@@ -1482,6 +1534,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "reina-y-rey",
+    addedAt: "2026-10-31",
     title: "Reina y Rey",
     year: 1994,
     director: "Julio García Espinosa",
@@ -1506,6 +1559,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "mambi",
+    addedAt: "2026-10-30",
     title: "Mambí",
     year: 1998,
     director: "Hermanos Ríos",
@@ -1531,6 +1585,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "caravana",
+    addedAt: "2025-12-31",
     title: "Caravana",
     year: 1990,
     director: "Rogelio París",
@@ -1553,6 +1608,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "hello-hemingway",
+    addedAt: "2025-12-28",
     title: "Hello Hemingway",
     year: 1990,
     director: "Fernando Pérez",
@@ -1576,6 +1632,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "maria-antonia",
+    addedAt: "2025-12-31",
     title: "María Antonia",
     year: 1990,
     director: "Sergio Giral",
@@ -1600,6 +1657,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "adorables-mentiras",
+    addedAt: "2025-12-28",
     title: "Adorables mentiras",
     year: 1991,
     director: "Gerardo Chijona",
@@ -1626,6 +1684,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "alicia-en-el-pueblo-de-maravillas",
+    addedAt: "2025-12-31",
     title: "Alicia en el pueblo de Maravillas",
     year: 1991,
     director: "Daniel Díaz Torres",
@@ -1646,6 +1705,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "fresa-chocolate-1993",
+    addedAt: "2025-12-28",
     title: "Fresa y Chocolate",
     year: 1993,
     director: ["Tomás Gutiérrez Alea", "Juan Carlos Tabío"],
@@ -1672,6 +1732,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "elefante-bicicleta",
+    addedAt: "2025-12-28",
     title: "El elefante y la bicicleta",
     year: 1994,
     director: "Juan Carlos Tabío",
@@ -1692,6 +1753,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "madagascar",
+    addedAt: "2025-12-28",
     title: "Madagascar",
     year: 1994,
     director: "Fernando Pérez",
@@ -1715,6 +1777,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "guantanamera",
+    addedAt: "2025-12-28",
     title: "Guantanamera",
     year: 1995,
     director: ["Tomás Gutiérrez Alea", "Juan Carlos Tabío"],
@@ -1758,6 +1821,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "azucar-amarga",
+    addedAt: "2026-01-04",
     title: "Azúcar amarga",
     year: 1996,
     director: "Leon Ichaso",
@@ -1776,6 +1840,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "bambola",
+    addedAt: "2026-01-04",
     title: "Bámbola",
     year: 1996,
     director: "Bigas Luna",
@@ -1793,6 +1858,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "amor-vertical",
+    addedAt: "2025-12-29",
     title: "Amor vertical",
     year: 1997,
     director: "Arturo Sotto",
@@ -1829,6 +1895,7 @@ const movies1990s: Movie[] = [
   },
   {
   id: "quien-diablos-es-juliette",
+  addedAt: "2026-01-10",
   title: "¿Quién diablos es Juliette?",
   director: "Carlos Marcovich",
   year: 1997,
@@ -1845,6 +1912,7 @@ const movies1990s: Movie[] = [
 },
   {
     id: "zafiros-locura-azul",
+    addedAt: "2025-12-29",
     title: "Zafiros, locura azul",
     year: 1997,
     director: "Manuel Herrera",
@@ -1866,6 +1934,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "la-vida-es-silbar",
+    addedAt: "2025-12-28",
     title: "La vida es silbar",
     year: 1998,
     director: "Fernando Pérez",
@@ -1895,6 +1964,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "kleines-tropicana",
+    addedAt: "2025-12-29",
     title: "Kleines Tropicana",
     year: 1999,
     director: "Daniel Díaz Torres",
@@ -1913,6 +1983,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "las-profecias-de-amanda",
+    addedAt: "2025-12-31",
     title: "Las profecías de Amanda",
     year: 1999,
     director: "Pastor Vega",
@@ -1932,6 +2003,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "un-paraiso-bajo-estrellas",
+    addedAt: "2025-12-28",
     title: "Un paraíso bajo las estrellas",
     year: 1999,
     director: "Gerardo Chijona",
@@ -1957,6 +2029,7 @@ const movies1990s: Movie[] = [
   },
   {
     id: "el-siglo-de-las-luces-1992",
+    addedAt: "2026-11-26",
     title: "El siglo de las luces",
     year: 1992,
     director: "Humberto Solás",
@@ -1989,6 +2062,7 @@ const movies1990s: Movie[] = [
 const movies2000s: Movie[] = [
   {
     id: "el-sonador",
+    addedAt: "2026-08-10",
     title: "El soñador",
     year: 2004,
     director: "Angelo Rizzi",
@@ -2013,6 +2087,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "kangamba",
+    addedAt: "2026-08-09",
     title: "Kangamba",
     year: 2008,
     director: "Rogelio París",
@@ -2037,6 +2112,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "lista-espera",
+    addedAt: "2025-12-28",
     title: "Lista de espera",
     year: 2000,
     director: "Juan Carlos Tabío",
@@ -2077,6 +2153,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "antes-que-anochezca",
+    addedAt: "2026-01-04",
     title: "Antes de que anochezca",
     year: 2000,
     director: "Julian Schnabel",
@@ -2112,6 +2189,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "pata-negra",
+    addedAt: "2026-01-04",
     title: "Pata Negra",
     year: 2001,
     director: "Luis Oliveros",
@@ -2142,6 +2220,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "nada",
+    addedAt: "2025-12-31",
     title: "Nada",
     year: 2001,
     director: "Juan Carlos Cremata",
@@ -2169,6 +2248,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "video-de-familia",
+    addedAt: "2025-12-28",
     title: "Video de familia",
     year: 2001,
     director: "Humberto Padrón",
@@ -2190,6 +2270,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "hacerse-el-sueco",
+    addedAt: "2025-12-28",
     title: "Hacerse el sueco",
     year: 2001,
     director: "Daniel Díaz Torres",
@@ -2211,6 +2292,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "miel-para-oshun",
+    addedAt: "2025-12-28",
     title: "Miel para Oshún",
     year: 2001,
     director: "Humberto Solás",
@@ -2244,6 +2326,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "las-noches-de-constantinopla-2001",
+    addedAt: "2026-12-04",
     title: "Las noches de Constantinopla",
     year: 2001,
     director: "Orlando Rojas",
@@ -2278,6 +2361,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "entre-ciclones",
+    addedAt: "2025-12-31",
     title: "Entre ciclones",
     year: 2003,
     director: "Enrique Colina",
@@ -2302,6 +2386,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "suite-habana-2003",
+    addedAt: "2025-12-28",
     title: "Suite Habana",
     year: 2003,
     director: "Fernando Pérez",
@@ -2334,6 +2419,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "aunque-estes-lejos",
+    addedAt: "2026-01-04",
     title: "Aunque estés lejos",
     year: 2003,
     director: "Juan Carlos Tabío",
@@ -2354,6 +2440,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "tres-veces-dos",
+    addedAt: "2026-01-04",
     title: "3 veces 2",
     year: 2004,
     director: ["Pavel Giroud", "Lester Hamlet", "Esteban Insausti"],
@@ -2373,6 +2460,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "perfecto-amor-equivocado",
+    addedAt: "2026-01-04",
     title: "Perfecto amor equivocado",
     year: 2004,
     director: "Gerardo Chijona",
@@ -2392,6 +2480,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "bailando-chachacha",
+    addedAt: "2026-01-04",
     title: "Bailando Cha Cha Cha",
     year: 2005,
     director: "Manuel Herrera",
@@ -2408,6 +2497,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "viva-cuba",
+    addedAt: "2026-01-04",
     title: "Viva Cuba",
     year: 2005,
     director: "Juan Carlos Cremata",
@@ -2427,6 +2517,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "barrio-cuba",
+    addedAt: "2026-01-04",
     title: "Barrio Cuba",
     year: 2005,
     director: "Humberto Solás",
@@ -2454,6 +2545,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "90-millas",
+    addedAt: "2026-01-04",
     title: "90 millas",
     year: 2005,
     director: "Francisco Rodríguez",
@@ -2472,6 +2564,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "frutas-en-el-cafe",
+    addedAt: "2025-12-31",
     title: "Frutas en el café",
     year: 2005,
     director: "Humberto Padrón",
@@ -2491,6 +2584,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "rey-habana",
+    addedAt: "2025-12-28",
     title: "Un rey en La Habana",
     year: 2005,
     director: "Alexis Valdés",
@@ -2511,6 +2605,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "habana-blues",
+    addedAt: "2025-12-28",
     title: "Habana Blues",
     year: 2005,
     director: "Benito Zambrano",
@@ -2536,6 +2631,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "el-benny",
+    addedAt: "2026-01-04",
     title: "El Benny",
     year: 2006,
     director: "Jorge Luis Sánchez",
@@ -2557,6 +2653,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "paginas-del-diario-de-mauricio",
+    addedAt: "2026-01-04",
     title: "Páginas del diario de Mauricio",
     year: 2006,
     director: "Manuel Pérez Paredes",
@@ -2576,6 +2673,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "personal-belongings",
+    addedAt: "2026-10-22",
     title: "Personal Belongings",
     year: 2006,
     director: "Alejandro Brugués",
@@ -2599,6 +2697,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "el-eden-perdido",
+    addedAt: "2026-01-04",
     title: "El Edén perdido",
     year: 2007,
     director: "Manuel Estudillo",
@@ -2616,6 +2715,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "camino-al-eden",
+    addedAt: "2026-01-04",
     title: "Camino al Edén",
     year: 2007,
     director: "Daniel Díaz Torres",
@@ -2632,6 +2732,7 @@ const movies2000s: Movie[] = [
   },
 {
   id: "rosa-la-china",
+  addedAt: "2026-01-10",
   title: "Rosa la china",
   director: "Valeria Sarmiento",
   year: 2002,
@@ -2647,6 +2748,7 @@ const movies2000s: Movie[] = [
 },
 {
   id: "en-fin-el-mar",
+  addedAt: "2026-01-10",
   title: "En fin, el mar (Al fin, el mar)",
   director: "Jorge Dyszel",
   year: 2003,
@@ -2663,6 +2765,7 @@ const movies2000s: Movie[] = [
 },
 {
   id: "hormigas-en-la-boca",
+  addedAt: "2026-01-10",
   title: "Hormigas en la boca",
   director: "Mariano Barroso",
   year: 2004,
@@ -2680,6 +2783,7 @@ const movies2000s: Movie[] = [
 },
 {
   id: "una-rosa-de-francia",
+  addedAt: "2026-01-10",
   title: "Una rosa de Francia",
   director: "Manuel Gutiérrez Aragón",
   year: 2005,
@@ -2697,6 +2801,7 @@ const movies2000s: Movie[] = [
 },
   {
     id: "cuerno-abundancia",
+    addedAt: "2025-12-28",
     title: "El cuerno de la abundancia",
     year: 2008,
     director: "Juan Carlos Tabío",
@@ -2744,6 +2849,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "cercania",
+    addedAt: "2026-01-04",
     title: "Cercanía",
     year: 2008,
     director: "Rolando Díaz",
@@ -2765,6 +2871,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "che-el-argentino",
+    addedAt: "2026-08-04",
     title: "Che, el argentino",
     year: 2008,
     director: "Steven Soderbergh",
@@ -2784,6 +2891,7 @@ const movies2000s: Movie[] = [
   },
     {
     id: "che-la-guerrilla",
+    addedAt: "2026-08-04",
     title: "Che, la guerrilla",
     year: 2008,
     director: "Steven Soderbergh",
@@ -2803,6 +2911,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "los-dioses-rotos",
+    addedAt: "2025-12-28",
     title: "Los dioses rotos",
     year: 2008,
     director: "Ernesto Daranas",
@@ -2824,6 +2933,7 @@ const movies2000s: Movie[] = [
   },
   {
   id: "ciudad-en-rojo",
+  addedAt: "2026-01-10",
   title: "Ciudad en rojo",
   director: "Rebeca Chávez",
   year: 2008,
@@ -2841,6 +2951,7 @@ const movies2000s: Movie[] = [
 },
 {
   id: "cuando-la-verdad-despierta",
+  addedAt: "2026-01-10",
   title: "Cuando la verdad despierta",
   director: "Angelo Rizzi",
   year: 2008,
@@ -2870,6 +2981,7 @@ const movies2000s: Movie[] = [
 },
 {
   id: "el-premio-flaco",
+  addedAt: "2026-01-10",
   title: "El premio flaco",
   director: "Juan Carlos Cremata",
   year: 2009,
@@ -2886,6 +2998,7 @@ const movies2000s: Movie[] = [
 },
 {
   id: "la-anunciacion",
+  addedAt: "2026-01-10",
   title: "La anunciación",
   director: "Enrique Pineda Barnet",
   year: 2009,
@@ -2901,6 +3014,7 @@ const movies2000s: Movie[] = [
 },
   {
     id: "mas-vampiros-en-la-habana-2003",
+    addedAt: "2026-11-24",
     title: "¡Más vampiros en La Habana!",
     year: 2003,
     director: "Juan Padrón",
@@ -2929,6 +3043,7 @@ const movies2000s: Movie[] = [
   },
   {
     id: "madrigal-2007",
+    addedAt: "2026-11-25",
     title: "Madrigal",
     year: 2007,
     director: "Fernando Pérez",
@@ -2964,6 +3079,7 @@ const movies2000s: Movie[] = [
 const movies2010s: Movie[] = [
   {
     id: "vuelos-prohibidos",
+    addedAt: "2026-10-31",
     title: "Vuelos prohibidos",
     year: 2015,
     director: "Rigoberto López",
@@ -2989,6 +3105,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "se-vende",
+    addedAt: "2026-10-17",
     title: "Se vende",
     year: 2012,
     director: "Jorge Perugorría",
@@ -3009,6 +3126,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "7-dias-en-la-habana",
+    addedAt: "2026-08-10",
     title: "7 días en La Habana",
     year: 2012,
     director: ["Benicio del Toro", "Pablo Trapero", "Julio Medem", "Gaspar Noé", "Elia Suleiman", "Juan Carlos Tabío", "Laurent Cantet"],
@@ -3037,6 +3155,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "larga-distancia",
+    addedAt: "2026-08-09",
     title: "Larga distancia",
     year: 2010,
     director: "Esteban Insausti",
@@ -3065,6 +3184,7 @@ const movies2010s: Movie[] = [
   },
   {
   id: "afinidades",
+  addedAt: "2026-01-10",
   title: "Afinidades",
   director: ["Vladimir Cruz", "Jorge Perugorría"],
   year: 2010,
@@ -3081,6 +3201,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "boleto-al-paraiso",
+  addedAt: "2026-01-10",
   title: "Boleto al paraíso",
   director: "Gerardo Chijona",
   year: 2010,
@@ -3097,6 +3218,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "casa-vieja",
+  addedAt: "2026-01-10",
   title: "Casa vieja",
   director: "Lester Hamlet",
   year: 2010,
@@ -3117,6 +3239,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "chamaco",
+  addedAt: "2026-01-10",
   title: "Chamaco",
   director: "Juan Carlos Cremata",
   year: 2010,
@@ -3132,6 +3255,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "molina-ferozz",
+  addedAt: "2026-01-10",
   title: "Molina's Ferozz",
   director: "Jorge Molina",
   year: 2010,
@@ -3148,6 +3272,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "lisanka",
+  addedAt: "2026-01-10",
   title: "Lisanka",
   director: "Daniel Díaz Torres",
   year: 2010,
@@ -3163,6 +3288,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "extravios",
+  addedAt: "2026-01-10",
   title: "Extravíos",
   director: "Alejandro Gil",
   year: 2011,
@@ -3178,6 +3304,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "fabula",
+  addedAt: "2026-01-10",
   title: "Fábula",
   director: "Lester Hamlet",
   year: 2011,
@@ -3193,6 +3320,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "sumbe",
+  addedAt: "2026-01-10",
   title: "Sumbe",
   director: "Eduardo Moya",
   year: 2011,
@@ -3208,6 +3336,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "penumbras",
+  addedAt: "2026-01-10",
   title: "Penumbras",
   director: "Charlie Medina",
   year: 2012,
@@ -3223,6 +3352,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "pablo-2012",
+  addedAt: "2026-10-21",
   title: "Pablo",
   year: 2012,
   director: "Yosmani Acosta Martínez",
@@ -3242,6 +3372,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "esther-en-alguna-parte",
+  addedAt: "2026-01-10",
   title: "Esther en alguna parte",
   director: "Gerardo Chijona",
   year: 2013,
@@ -3275,6 +3406,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "la-pelicula-de-ana",
+  addedAt: "2026-01-10",
   title: "La película de Ana",
   director: "Daniel Díaz Torres",
   year: 2013,
@@ -3292,6 +3424,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "boccaccerias-habaneras",
+  addedAt: "2026-01-10",
   title: "Boccaccerías Habaneras",
   director: "Arturo Sotto",
   year: 2014,
@@ -3307,6 +3440,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "contigo-pan-y-cebolla",
+  addedAt: "2026-01-10",
   title: "Contigo pan y cebolla",
   director: "Juan Carlos Cremata",
   year: 2014,
@@ -3322,6 +3456,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "fatima",
+  addedAt: "2026-01-10",
   title: "Fátima o el Parque de la Fraternidad",
   director: "Jorge Perugorría",
   year: 2014,
@@ -3338,6 +3473,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "la-pared-de-las-palabras",
+  addedAt: "2026-01-10",
   title: "La pared de las palabras",
   director: "Fernando Pérez",
   year: 2014,
@@ -3355,6 +3491,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "omega-3",
+  addedAt: "2026-01-10",
   title: "Omega 3",
   director: "Eduardo del Llano",
   year: 2014,
@@ -3370,6 +3507,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "vestido-de-novia",
+  addedAt: "2026-10-23",
   title: "Vestido de novia",
   year: 2014,
   director: "Marilyn Solaya",
@@ -3395,6 +3533,7 @@ const movies2010s: Movie[] = [
 },
 {
   id: "si-vas-a-comer-espera-por-virgilio",
+  addedAt: "2026-01-10",
   title: "Si vas a comer espera por Virgilio",
   director: "Tomás Piard",
   year: 2013,
@@ -3410,6 +3549,7 @@ const movies2010s: Movie[] = [
 },
   {
     id: "marti-2011",
+    addedAt: "2026-01-10",
     title: "José Martí: El Ojo del Canario",
     year: 2010,
     director: "Fernando Pérez",
@@ -3432,6 +3572,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "memoria-2010",
+    addedAt: "2025-12-28",
     title: "Memorias del Desarrollo",
     year: 2010,
     director: "Miguel Coyula",
@@ -3447,6 +3588,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "conducta-2014",
+    addedAt: "2025-12-28",
     title: "Conducta",
     year: 2014,
     director: "Ernesto Daranas",
@@ -3474,6 +3616,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "juan-de-los-muertos",
+    addedAt: "2025-12-28",
     title: "Juan de los Muertos",
     year: 2011,
     director: "Alejandro Brugués",
@@ -3492,6 +3635,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "habanastation",
+    addedAt: "2025-12-28",
     title: "Habanastation",
     year: 2011,
     director: "Ian Padrón",
@@ -3513,6 +3657,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "sergio-y-serguei",
+    addedAt: "2025-12-28",
     title: "Sergio y Serguéi",
     year: 2017,
     director: "Ernesto Daranas",
@@ -3535,6 +3680,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "inocencia",
+    addedAt: "2025-12-28",
     title: "Inocencia",
     year: 2018,
     director: "Alejandro Gil",
@@ -3555,6 +3701,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "regreso-a-itaca",
+    addedAt: "2026-06-02",
     title: "Regreso a Ítaca",
     year: 2014,
     director: "Laurent Cantet",
@@ -3576,6 +3723,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "el-acompanante",
+    addedAt: "2026-06-02",
     title: "El acompañante",
     year: 2015,
     director: "Pavel Giroud",
@@ -3602,6 +3750,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "viva-2015",
+    addedAt: "2026-06-02",
     title: "Viva",
     year: 2015,
     director: "Paddy Breathnach",
@@ -3624,6 +3773,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "cuba-libre-2015",
+    addedAt: "2026-08-06",
     title: "Cuba Libre",
     year: 2015,
     director: "Jorge Luis Sánchez",
@@ -3653,6 +3803,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "ultimos-dias-en-la-habana-2016",
+    addedAt: "2026-11-19",
     title: "Últimos días en La Habana",
     year: 2016,
     director: "Fernando Pérez",
@@ -3677,6 +3828,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "insumisas-2018",
+    addedAt: "2026-11-23",
     title: "Insumisas",
     year: 2018,
     director: ["Laura Cazador", "Fernando Pérez"],
@@ -3700,6 +3852,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "ya-no-es-antes-2016",
+    addedAt: "2026-11-23",
     title: "Ya no es antes",
     year: 2016,
     director: "Lester Hamlet",
@@ -3722,6 +3875,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "yuli-2018",
+    addedAt: "2026-11-24",
     title: "Yuli",
     year: 2018,
     director: "Icíar Bollaín",
@@ -3750,6 +3904,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "el-regreso-2018",
+    addedAt: "2026-11-26",
     title: "El regreso",
     year: 2018,
     director: ["Blanca Rosa Blanco", "Alberto Luberta"],
@@ -3772,6 +3927,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "el-techo-2016",
+    addedAt: "2026-11-26",
     title: "El techo",
     year: 2016,
     director: "Patricia Ramos",
@@ -3795,6 +3951,7 @@ const movies2010s: Movie[] = [
   },
   {
     id: "por-que-lloran-mis-amigas-2018",
+    addedAt: "2026-11-27",
     title: "¿Por qué lloran mis amigas?",
     year: 2018,
     director: "Magda González Grau",
@@ -3828,6 +3985,7 @@ const movies2010s: Movie[] = [
 const movies2020s: Movie[] = [
   {
     id: "el-mundo-de-nelsito-2022",
+    addedAt: "2026-11-19",
     title: "El mundo de Nelsito",
     year: 2022,
     director: "Fernando Pérez",
@@ -3852,6 +4010,7 @@ const movies2020s: Movie[] = [
   },
   {
     id: "el-mayor-2020",
+    addedAt: "2026-11-23",
     title: "El Mayor",
     year: 2020,
     director: "Rigoberto López",

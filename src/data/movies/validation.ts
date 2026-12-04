@@ -43,6 +43,20 @@ export function validateGenres(id: string, genre: readonly string[] | undefined)
 }
 
 /**
+ * Valida `addedAt` (fecha de alta, YYYY-MM-DD): fecha real del calendario y no futura.
+ * Es el `uploadDate` del JSON-LD de vídeo; si falta, ese vídeo no se puede describir (no se inventa).
+ */
+export function validateAddedAt(id: string, addedAt: string | undefined, required: boolean): ValidationError[] {
+  const fail = (message: string): ValidationError[] => [{ movieId: id, field: "addedAt", message, severity: "error" }];
+  if (!addedAt) return required ? fail('Falta addedAt (fecha de alta, "YYYY-MM-DD"): obligatorio si hay vídeo') : [];
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(addedAt);
+  const date = m ? new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]))) : undefined;
+  if (!m || !date || date.toISOString().slice(0, 10) !== addedAt) return fail(`addedAt inválido: "${addedAt}" (usar una fecha real "YYYY-MM-DD")`);
+  if (addedAt > new Date().toISOString().slice(0, 10)) return fail(`addedAt en el futuro: "${addedAt}"`);
+  return [];
+}
+
+/**
  * Valida una película individual
  */
 export function validateMovie(movie: Movie, allIds: Set<string>): ValidationError[] {
@@ -135,6 +149,9 @@ export function validateMovie(movie: Movie, allIds: Set<string>): ValidationErro
   // Validar géneros
   errors.push(...validateGenres(movie.id, movie.genre));
   
+  // Fecha de alta: obligatoria si hay vídeo
+  errors.push(...validateAddedAt(movie.id, movie.addedAt, Boolean(movie.videoUrl)));
+
   // Validar URL de trailer (si existe)
   if (movie.trailerUrl && !movie.trailerUrl.includes("youtube.com")) {
     errors.push({
@@ -154,10 +171,19 @@ export function validateMovie(movie: Movie, allIds: Set<string>): ValidationErro
 export function validateCatalog(
   movies: Movie[],
   // Sagas u otros títulos de los que solo se comprueban los géneros
-  others: ReadonlyArray<{ id: string; genre: readonly string[] }> = []
+  // (las sagas con episodios con vídeo también necesitan addedAt)
+  others: ReadonlyArray<{
+    id: string;
+    genre: readonly string[];
+    addedAt?: string;
+    episodios?: ReadonlyArray<{ videoUrl?: string }>;
+  }> = []
 ): ValidationError[] {
   const allErrors: ValidationError[] = [];
-  for (const other of others) allErrors.push(...validateGenres(other.id, other.genre));
+  for (const other of others) {
+    allErrors.push(...validateGenres(other.id, other.genre));
+    allErrors.push(...validateAddedAt(other.id, other.addedAt, Boolean(other.episodios?.some((e) => e.videoUrl))));
+  }
   const seenIds = new Set<string>();
   
   for (const movie of movies) {

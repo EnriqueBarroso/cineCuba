@@ -1,5 +1,6 @@
 import { socialImage, SITE_URL } from "@/lib/seo";
 import type { Movie } from "@/data/movies";
+import { isoDuration } from "@/lib/duration";
 
 export const MovieJsonLd = ({ movie }: { movie: Movie }) => (
   <script
@@ -11,6 +12,7 @@ export const MovieJsonLd = ({ movie }: { movie: Movie }) => (
         name: movie.title,
         description: movie.synopsis.slice(0, 300),
         dateCreated: movie.year.toString(),
+        ...(isoDuration(movie.duration) && { duration: isoDuration(movie.duration) }),
         image: socialImage(movie.poster),
         genre: movie.genre,
         director: Array.isArray(movie.director)

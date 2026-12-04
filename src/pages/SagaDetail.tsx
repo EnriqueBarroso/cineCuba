@@ -64,8 +64,9 @@ const SagaDetail = () => {
           name={`${saga.title} - ${ep.titulo}`}
           description={ep.sinopsis || saga.synopsis}
           thumbnail={saga.poster}
-          year={ep.anio}
+          uploadDate={saga.addedAt}
           videoUrl={ep.videoUrl!}
+          duration={ep.duracionMinutos}
           genre={saga.genre}
           director={saga.director}
         />

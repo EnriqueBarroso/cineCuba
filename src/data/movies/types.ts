@@ -14,6 +14,8 @@ export interface Movie {
   synopsis: string;
   videoUrl?: string;
   trailerUrl?: string;
+  /** Fecha de alta en el sitio (YYYY-MM-DD). Obligatoria si hay videoUrl: es el uploadDate del JSON-LD de vídeo. */
+  addedAt?: string;
   awards?: Award[];
   cast?: CastMember[];
   notes?: string;

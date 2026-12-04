@@ -144,8 +144,9 @@ const MovieDetail = () => {
           name={`${movie.title} - Película Completa`}
           description={movie.synopsis}
           thumbnail={movie.poster}
-          year={movie.year}
+          uploadDate={movie.addedAt}
           videoUrl={movie.videoUrl}
+          duration={movie.duration}
           genre={movie.genre}
           director={movie.director}
         />
