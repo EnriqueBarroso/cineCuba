@@ -19,7 +19,7 @@ import {
   // 2000s
   posterListaEspera, posterAntesAnochezca, posterPataNegra, posterNada, posterVideoDeFamilia, posterHacerseSueco, posterMielOshun, posterEntreCiclones, posterSuite, posterAunqueEstesLejos, posterTresVecesDos, posterPerfectoAmor, posterBailandoCha, posterVivaCuba, posterBarrioCuba, poster90Millas, posterFrutas, posterReyHabana, posterHabanaBlues, posterElBenny, posterPaginasMauricio, posterPersonalBelongings, posterElEdenPerdido, posterCaminoEden, posterCuernoAbundancia, posterCercania, posterChe, posterCheArgentino, posterDiosesRotos,
   // 2010s
-  posterYuli, posterEsteban, posterYaNoEsAntes, posterInsumisas, posterUltimosDias, posterVuelosProhibidos, posterMarti, posterMemoria, posterChala, posterJuanDeLosMuertos, posterHabanastation, posterSergioSerguei, posterInocencia,
+  posterYuli, posterEsteban, posterMelaza, posterYaNoEsAntes, posterInsumisas, posterUltimosDias, posterVuelosProhibidos, posterMarti, posterMemoria, posterChala, posterJuanDeLosMuertos, posterHabanastation, posterSergioSerguei, posterInocencia,
   posterJuliette,
   posterRosaLaChina,
   posterEnfinElMar,
@@ -4037,6 +4037,38 @@ const movies2010s: Movie[] = [
       { name: "Ismael Isaac", role: "" }
     ],
     notes: "País: Cuba y España (coproducción con Mediapro). Ópera prima de Jonal Cosculluela. Producción según los créditos finales de la copia: Mediapro y RTV Comercial; productores Maritza Ceballo y Jaume Roures. Guion: Amílcar Salatti. Música: Chucho Valdés (ecartelera y Madrid Film Office). Fotografía: Lianed Marcoleta. Montaje: Alián Hernández. Dirección de arte: Maykel Martínez. Vestuario: Celia Ledón. Año: 2016 (estreno). Rodada y posproducida en 2015 (OnCuba, Cubanet). Duración: 88 min en la copia de archive.org, con créditos finales completos; las fuentes dan 90 min. Resolución de la copia: 640×360 en 16:9. Premios colaterales en el Festival de Cine Iberoamericano de Huelva 2016: RTVE / Radio Exterior de España, IES Pablo Neruda y Orquesta Vita Música."
+  },
+  {
+    id: "melaza-2012",
+    addedAt: "2026-12-04",
+    title: "Melaza",
+    year: 2012,
+    director: "Carlos Lechuga",
+    poster: posterMelaza,
+    duration: "82 min",
+    genre: ["Drama"],
+    synopsis: "En Melaza, un pueblo cubano cuyo central azucarero fue desmantelado, Mónica, la única trabajadora que queda del central, y Aldo, un maestro de natación con una piscina vacía, buscan la manera de salir adelante. Con humor y pocas palabras, la película retrata la vida cotidiana de un lugar que se quedó sin su razón de ser.",
+    videoUrl: "https://archive.org/embed/melaza-2012",
+    trailerUrl: "",
+    awards: [
+      { name: "Festival de Málaga", year: 2013, category: "Biznaga de Plata" },
+      { name: "Festival Latinoamericano de Cine de Vancouver", year: 2013, category: "Premio del Jurado (ópera prima)" }
+    ],
+    cast: [
+      { name: "Yuliet Cruz", role: "Mónica" },
+      { name: "Armando Miguel Gómez", role: "Aldo" },
+      { name: "Ana Gloria Buduén", role: "Abuela" },
+      { name: "Carolina Márquez", role: "Marla" },
+      { name: "Yaité Ruiz", role: "Yamilé" },
+      { name: "Lucho Gotti", role: "Márquez" },
+      { name: "Félix Beatón", role: "Policía veterano" },
+      { name: "Augusto Posso", role: "Policía novato" },
+      { name: "Waldo Franco", role: "Juan" },
+      { name: "Jorge Caballero", role: "Danilo" },
+      { name: "Doris Gutiérrez", role: "Lita" },
+      { name: "Enithzabel Castrellón", role: "Alina" }
+    ],
+    notes: "País: Cuba, Francia y Panamá. Ópera prima de Carlos Lechuga (dirección y guion). Producciones de la 5ta Avenida, en coproducción con 13 Production–Promenades Films y Jaguar Films, con Arte France Cinéma (que abre la copia con «presenta»; también aparece Ibermedia). Producción: Inti Herrera y Claudia Calviño; coproductores: Paul Saadoun, Cyrille Pérez, Gilles Pérez, Samuel Chauvin y Luis Pacheco (cartel y Habanero Film Sales; EcuRed y IFFR difieren en la lista de productores). Fotografía: Ernesto Calzado y Luis Franco. Montaje: Luis Ernesto Doñas. Música: Jesús Cruz. Diseño de sonido: Rubén Valdés. Dirección de arte: Alain Ortiz. Vestuario: Alicia Arteaga. Estreno mundial en el Festival de La Habana 2012 (competencia de ópera prima) y estreno internacional en el Festival de Róterdam 2013 (sección Bright Future). Duración: 82 min en la copia de archive.org, con créditos finales completos; las fuentes dan 80 min. Resolución de la copia: 846×480 (16:9). Apoyos a la producción: Fundación Hubert Bals (Róterdam), CINERGIA e Ibermedia (cartel y EcuRed); no son premios. Málaga 2013: Biznaga de Plata (Habanero Film Sales y Filmin); EcuRed lo da como «Mejor Película Latinoamericana», categoría que solo cita esa fuente. Otros premios que cita solo Habanero Film Sales: Trinidad & Tobago 2013 (mejor largometraje de ficción), NEFIAC 2013 (mejor película de un cineasta emergente), Mannheim-Heidelberg 2013, Belgrado 2014 (Premio de la Crítica) y Gasparilla 2014."
   }
 ];
 
