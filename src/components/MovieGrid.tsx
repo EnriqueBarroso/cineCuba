@@ -19,7 +19,7 @@ const MovieCardSkeleton = () => {
   return (
     <div className="animate-fade-in">
       <div className="space-y-4">
-        <Skeleton className="aspect-[2/3] w-full bg-secondary" />
+        <Skeleton className="aspect-[2/3] w-full rounded-xl bg-secondary" />
         <div className="space-y-2">
           <Skeleton className="h-5 w-3/4 bg-secondary" />
           <Skeleton className="h-4 w-1/2 bg-secondary" />
@@ -37,14 +37,13 @@ export const MovieCard = ({ movie, isFavorite, onToggleFavorite }: {
   return (
     <Link to={`/pelicula/${movie.id}`} className="group block">
       <article>
-        <div className="relative aspect-[2/3] rounded-xl overflow-hidden bg-petroleo shadow-lg shadow-black/40 transition-all duration-300 group-hover:shadow-xl group-hover:shadow-black/60">
+        <div className="relative aspect-[2/3] rounded-xl overflow-hidden bg-petroleo shadow-lg shadow-black/40 ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
           <img
             src={movie.poster} loading="lazy" decoding="async" width={400} height={600}
             alt={`Poster de ${movie.title} (${movie.year}) - Dir. ${directorLabel(movie.director)}`}
-            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+            className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-background/0 group-hover:bg-background/20 transition-colors duration-300" />
-          
+                    
           <button
             aria-label={isFavorite ? `Quitar «${movie.title}» de favoritos` : `Añadir «${movie.title}» a favoritos`}
             aria-pressed={isFavorite}
@@ -53,7 +52,7 @@ export const MovieCard = ({ movie, isFavorite, onToggleFavorite }: {
               e.stopPropagation();
               onToggleFavorite();
             }}
-            className="absolute top-3 right-3 p-2 rounded-full bg-background/60 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-background/80"
+            className="absolute top-3 right-3 p-2 rounded-full bg-background/70 backdrop-blur-sm opacity-0 group-hover:opacity-100 focus-visible:opacity-100 transition-opacity duration-300 hover:bg-background/90"
           >
             <Heart
               className={`w-4 h-4 transition-colors ${isFavorite
@@ -64,18 +63,18 @@ export const MovieCard = ({ movie, isFavorite, onToggleFavorite }: {
           </button>
         </div>
 
-        <div className="mt-4 space-y-1">
+        <div className="mt-3 space-y-0.5">
           <div className="flex items-start justify-between gap-2">
-            <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300">
+            <h3 className="font-sans text-base font-semibold leading-snug text-foreground">
               {movie.title}
             </h3>
             {isFavorite && (
               <Heart className="w-4 h-4 fill-turquesa text-turquesa flex-shrink-0 mt-1" />
             )}
           </div>
-          <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
+          <div className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
             <span>{movie.year}</span>
-            <span className="text-hairline">•</span>
+            <span aria-hidden="true">•</span>
             <span>{directorLabel(movie.director)}</span>
           </div>
         </div>
@@ -276,11 +275,11 @@ const MovieGrid = () => {
       <div className="container mx-auto px-6 lg:px-12">
         <div className="flex items-end justify-between mb-8">
           <div className="space-y-2">
-            <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">
+            <span className="section-label">
               Colección
             </span>
             <div className="flex flex-col gap-1">
-              <h2 className="font-serif text-3xl md:text-4xl font-medium">
+              <h2 className="font-serif text-3xl md:text-4xl font-semibold">
                 Cartelera
               </h2>
               {urlSearchQuery && (

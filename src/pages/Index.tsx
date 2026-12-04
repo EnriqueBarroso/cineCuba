@@ -22,17 +22,17 @@ const Index = () => {
         <HeroSection />
 
         <section className="container mx-auto px-6 lg:px-12 pt-10 md:pt-14 max-w-4xl">
-          <h1 className="font-serif text-3xl md:text-4xl font-medium text-white mb-4">
+          <h1 className="font-serif text-3xl md:text-4xl font-semibold text-foreground mb-4">
             Películas cubanas online y gratis
           </h1>
           <p className="text-base md:text-lg text-foreground/85 leading-relaxed">
             CineCuba es un archivo gratuito de cine cubano con películas, series y cortos, acompañados de fichas de sus
             directores y actores. Recorre el{" "}
-            <Link to="/peliculas" className="text-turquesa hover:underline">catálogo de películas</Link>, conoce a los{" "}
-            <Link to="/directores" className="text-turquesa hover:underline">directores</Link> y los{" "}
-            <Link to="/actores" className="text-turquesa hover:underline">actores</Link>, o sigue los{" "}
-            <Link to="/seriales" className="text-turquesa hover:underline">seriales</Link> y los{" "}
-            <Link to="/cortos" className="text-turquesa hover:underline">cortos</Link>.
+            <Link to="/peliculas" className="text-turquesa underline-offset-4 hover:underline">catálogo de películas</Link>, conoce a los{" "}
+            <Link to="/directores" className="text-turquesa underline-offset-4 hover:underline">directores</Link> y los{" "}
+            <Link to="/actores" className="text-turquesa underline-offset-4 hover:underline">actores</Link>, o sigue los{" "}
+            <Link to="/seriales" className="text-turquesa underline-offset-4 hover:underline">seriales</Link> y los{" "}
+            <Link to="/cortos" className="text-turquesa underline-offset-4 hover:underline">cortos</Link>.
           </p>
         </section>
         
