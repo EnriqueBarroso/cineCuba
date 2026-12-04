@@ -618,6 +618,13 @@ export const actors: Actor[] = [
     ],
   },
   {
+    id: 'corina-mestre',
+    name: 'Corina Mestre',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'cristobal-gonzalez',
     name: 'Cristóbal González',
     nationality: 'Cubano',
@@ -1199,6 +1206,13 @@ export const actors: Actor[] = [
     id: 'isaura-mendoza',
     name: 'Isaura Mendoza',
     nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'ismael-isaac',
+    name: 'Ismael Isaac',
+    nationality: 'Cubano',
     biography: '',
     awards: [],
   },
@@ -1808,6 +1822,13 @@ export const actors: Actor[] = [
     ],
   },
   {
+    id: 'monica-alonso',
+    name: 'Mónica Alonso',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'nancy-gonzalez',
     name: 'Nancy González',
     nationality: 'Cubana',
@@ -2190,6 +2211,13 @@ export const actors: Actor[] = [
     nationality: 'Cubana',
     photo: '/images/actors/reynaldo-cruz.jpg',
     biography: "Actor cubano conocido artísticamente como Rini Cruz. Debutó en la televisión cubana, donde se le recuerda por Pasión y prejuicio y se le asocia con la serie Hermanos. Tras trabajar en Angola como asesor de la televisión pública y formador de actores, se estableció en Estados Unidos, donde participó en telenovelas como Secreto de amor y Amor comprado. Trabaja junto a su esposa, Anabel Leal, en la productora audiovisual Imago Studio.",
+    awards: [],
+  },
+  {
+    id: 'reynaldo-guanche',
+    name: 'Reynaldo Guanche',
+    nationality: 'Cubano',
+    biography: '',
     awards: [],
   },
   {

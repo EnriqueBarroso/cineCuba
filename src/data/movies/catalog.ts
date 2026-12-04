@@ -19,7 +19,7 @@ import {
   // 2000s
   posterListaEspera, posterAntesAnochezca, posterPataNegra, posterNada, posterVideoDeFamilia, posterHacerseSueco, posterMielOshun, posterEntreCiclones, posterSuite, posterAunqueEstesLejos, posterTresVecesDos, posterPerfectoAmor, posterBailandoCha, posterVivaCuba, posterBarrioCuba, poster90Millas, posterFrutas, posterReyHabana, posterHabanaBlues, posterElBenny, posterPaginasMauricio, posterPersonalBelongings, posterElEdenPerdido, posterCaminoEden, posterCuernoAbundancia, posterCercania, posterChe, posterCheArgentino, posterDiosesRotos,
   // 2010s
-  posterYuli, posterYaNoEsAntes, posterInsumisas, posterUltimosDias, posterVuelosProhibidos, posterMarti, posterMemoria, posterChala, posterJuanDeLosMuertos, posterHabanastation, posterSergioSerguei, posterInocencia,
+  posterYuli, posterEsteban, posterYaNoEsAntes, posterInsumisas, posterUltimosDias, posterVuelosProhibidos, posterMarti, posterMemoria, posterChala, posterJuanDeLosMuertos, posterHabanastation, posterSergioSerguei, posterInocencia,
   posterJuliette,
   posterRosaLaChina,
   posterEnfinElMar,
@@ -4009,6 +4009,34 @@ const movies2010s: Movie[] = [
       { name: "Roque Moreno", role: "" }
     ],
     notes: "País: Cuba. Producción de RTV Comercial y el ICAIC, con la colaboración de Televisión Cubana (EcuRed, Cuba50 y créditos de la copia). Guion y producción de Hannah Imbert; dirección de arte de Tomás Piard (créditos de la copia); fotografía de Roberto Otero; montaje de Celia Suárez; música original de Juan Antonio Leyva y Magda Rosa Galbán (créditos de la copia). Se inspira en el libro «Tratado de culinaria para mujeres tristes», de Héctor Abad, y en el cuadro «Amigas», de Sandra Dooley, que aparece en la película (OnCuba, 2014; los créditos de la copia citan la obra plástica de Dooley). Se presentó en 2017 en la sección no competitiva «A sala llena» del Festival de La Habana y se estrenó en cines el 28 de febrero de 2018 (EcuRed, Cuba50 y Granma); EcuRed y FilmAffinity la datan en 2017 y Cervantes Dublín en 2018. Duración: 83 min según el archivo de archive.org (82 min 34 s); 80 min según EcuRed y el Instituto Cervantes de Dublín, y 82 min según Cuba50 y Granma. La copia de archive.org tiene una resolución de 640×360 (16:9) y empieza con los créditos de la película. Los personajes proceden de EcuRed, Cuba50 y Granma; el resto del reparto no se asocia a personajes."
+  },
+  {
+    id: "esteban-2016",
+    addedAt: "2026-12-04",
+    title: "Esteban",
+    year: 2016,
+    director: "Jonal Cosculluela",
+    poster: posterEsteban,
+    duration: "88 min",
+    genre: ["Drama"],
+    synopsis: "Esteban, un niño de La Habana, ayuda a su madre a salir adelante vendiendo productos de aseo por la calle. Un día descubre por casualidad su talento musical y se enamora del piano, una pasión que le abre un camino distinto en medio de las dificultades del día a día.",
+    videoUrl: "https://archive.org/embed/esteban_202612",
+    trailerUrl: "",
+    awards: [
+      { name: "Festival de Cine Iberoamericano de Huelva", year: 2016, category: "Premio Especial del Jurado" },
+      { name: "Festival de Cine Iberoamericano de Huelva", year: 2016, category: "Premio del Público al mejor largometraje" },
+      { name: "Festival de Cine Latino de Chicago", year: 2017, category: "Premio del Público" }
+    ],
+    cast: [
+      { name: "Reynaldo Guanche", role: "Esteban" },
+      { name: "Yuliet Cruz", role: "" },
+      { name: "Manuel Porto", role: "" },
+      { name: "Raúl Pomares", role: "" },
+      { name: "Corina Mestre", role: "" },
+      { name: "Mónica Alonso", role: "" },
+      { name: "Ismael Isaac", role: "" }
+    ],
+    notes: "País: Cuba y España (coproducción con Mediapro). Ópera prima de Jonal Cosculluela. Producción según los créditos finales de la copia: Mediapro y RTV Comercial; productores Maritza Ceballo y Jaume Roures. Guion: Amílcar Salatti. Música: Chucho Valdés (ecartelera y Madrid Film Office). Fotografía: Lianed Marcoleta. Montaje: Alián Hernández. Dirección de arte: Maykel Martínez. Vestuario: Celia Ledón. Año: 2016 (estreno). Rodada y posproducida en 2015 (OnCuba, Cubanet). Duración: 88 min en la copia de archive.org, con créditos finales completos; las fuentes dan 90 min. Resolución de la copia: 640×360 en 16:9. Premios colaterales en el Festival de Cine Iberoamericano de Huelva 2016: RTVE / Radio Exterior de España, IES Pablo Neruda y Orquesta Vita Música."
   }
 ];
 
