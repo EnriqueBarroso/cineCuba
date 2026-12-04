@@ -72,10 +72,9 @@ export const MovieCard = ({ movie, isFavorite, onToggleFavorite }: {
               <Heart className="w-4 h-4 fill-turquesa text-turquesa flex-shrink-0 mt-1" />
             )}
           </div>
-          <div className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
-            <span>{movie.year}</span>
-            <span aria-hidden="true">•</span>
-            <span>{directorLabel(movie.director)}</span>
+          <div className="text-sm text-muted-foreground">
+            <p>{movie.year}</p>
+            <p className="line-clamp-1">{directorLabel(movie.director)}</p>
           </div>
         </div>
       </article>

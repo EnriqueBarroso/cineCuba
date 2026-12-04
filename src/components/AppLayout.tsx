@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Outlet, useLocation } from "react-router-dom";
-import { AnimatePresence } from "framer-motion";
+import { AnimatePresence, MotionConfig } from "framer-motion";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/toaster";
@@ -19,6 +19,8 @@ export const AppLayout = () => {
 
   return (
     <QueryClientProvider client={queryClient}>
+      {/* Respeta prefers-reduced-motion en todas las animaciones de framer-motion */}
+      <MotionConfig reducedMotion="user">
       <AuthProvider>
         <TooltipProvider>
           <Toaster />
@@ -39,6 +41,7 @@ export const AppLayout = () => {
           </AnimatePresence>
         </TooltipProvider>
       </AuthProvider>
+      </MotionConfig>
     </QueryClientProvider>
   );
 };
