@@ -48,6 +48,7 @@ export { default as posterPorQueLloranMisAmigas } from './porque-lloran-mis-amig
 export { default as posterAmorEnCampoMinado } from './amor-en-campo-minado.jpg';
 export { default as posterTiempoDeAmar } from './tiempo-de-amar.jpg';
 export { default as posterDeTalPedroTalAstilla } from './de-tal-pedro-tal-astilla.jpg';
+export { default as posterPlacido } from './placido.jpg';
 export { default as posterEnTresYDos } from './en-tres-y-dos.jpg';
 export { default as posterNoviaDavid } from './una-novia-para-david.jpg';
 export { default as posterClandestinos } from './clandestinos.jpg';

@@ -2042,6 +2042,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'ramoncito-veloz',
+    name: 'Ramoncito Veloz',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'raquel-revuelta',
     name: 'Raquel Revuelta',
     birthYear: 1925,

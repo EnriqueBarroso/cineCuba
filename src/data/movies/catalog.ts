@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -1474,6 +1474,37 @@ const movies1980s: Movie[] = [
       { name: "Bolito", role: "" }
     ],
     notes: "País: Cuba. Producción del ICAIC; productor: Ricardo Ávila. Según la comedia musical de Luis F. Bernaza, que parte de su documental Pedro Cero por ciento (1980). Argumento y guion: Luis F. Bernaza y Nelson Dorr, con la colaboración de Ana Viña y Raúl Rivero. Música: Toni Taño y Aneiro Taño; canciones de Alejandro García (Virulo) y Ángel Quintero. Fotografía: Jorge Haydú. Sonido: Ricardo Istueta. Edición: Mirita Lores (todo según los créditos de la copia). Año: 1985 según los créditos (MCMLXXXV), el cartel y ENDAC; EcuRed da 1986 como estreno, y FilmAffinity, TV Guide y Vértigo dan 1987. Duración: 85 min en la copia de archive.org; 90 min según EcuRed y ENDAC y 82 min según FilmAffinity, TV Guide y Vértigo. La copia de archive.org tiene una resolución de 640×480. Los créditos escriben Reynaldo Miravalles."
+  },
+  {
+    id: "placido-1986",
+    addedAt: "2026-12-04",
+    title: "Plácido",
+    year: 1986,
+    director: "Sergio Giral",
+    poster: posterPlacido,
+    duration: "91 min",
+    genre: ["Drama", "Histórico"],
+    synopsis: "Matanzas, 1844. Gabriel de la Concepción Valdés, Plácido, poeta mulato de origen humilde, se debate entre las contradicciones raciales, políticas y humanas de su tiempo mientras las autoridades coloniales reprimen la llamada Conspiración de la Escalera, una supuesta conspiración de esclavos y libertos contra el gobierno español.",
+    videoUrl: "https://archive.org/embed/placido-pelicula-180-ano-1986.-jorge-villazon-mirtha-ibarra-rosita-fornes-miguel-benavides",
+    trailerUrl: "",
+    awards: [
+      { name: "Premios Caracol (UNEAC)", year: 1987, category: "Mejor Actuación Masculina (Jorge Villazón)" }
+    ],
+    cast: [
+      { name: "Jorge Villazón", role: "" },
+      { name: "Mirta Ibarra", role: "" },
+      { name: "Rosita Fornés", role: "" },
+      { name: "Miguel Benavides", role: "" },
+      { name: "Ramoncito Veloz", role: "" },
+      { name: "Miguel Gutiérrez", role: "" },
+      { name: "Orlando Casín", role: "" },
+      { name: "Ana Viña", role: "" },
+      { name: "Alina Sánchez", role: "" },
+      { name: "Miriam Socarrás", role: "" },
+      { name: "Jorge Cao", role: "" },
+      { name: "Alicia Bustamante", role: "" }
+    ],
+    notes: "País: Cuba. Producción: ICAIC (los créditos de la copia abren con «El Instituto Cubano del Arte e Industria Cinematográficos presenta» y cierran con Laboratorio icaic-color y © MCMLXXXVI). Productor: Evelio Delgado. Guion: Sergio Giral (Cubacine añade a Gerardo Fulleda); inspirada en la obra teatral Plácido, de Gerardo Fulleda León (créditos de la copia y EcuRed). Música: Sergio Vitier. Fotografía: Raúl Rodríguez. Montaje: Nelson Rodríguez. Año: 1986 según los créditos (MCMLXXXVI) y todas las fuentes. Duración: 91 min en la copia de archive.org, con créditos iniciales y finales completos; EcuRed, Cubacine y TV Guide dan 96 min. La copia tiene una resolución de 640×480 (4:3). Los créditos finales añaden como reparto a Miriam Socarrás, Jorge Cao y Alicia Bustamante, entre otros, sin indicar personajes. Premio Caracol de actuación masculina a Jorge Villazón (Cubacine y EcuRed)."
   },
 ];
 
