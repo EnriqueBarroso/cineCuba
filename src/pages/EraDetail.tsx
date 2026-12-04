@@ -157,11 +157,11 @@ const EraDetail = () => {
                         to={`/pelicula/${movie!.id}`}
                         className="group bg-card border border-hairline rounded-lg overflow-hidden hover:border-turquesa/50 transition-all duration-300"
                       >
-                        <div className="aspect-[2/3] overflow-hidden">
+                        <div className="aspect-[2/3] overflow-hidden rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
                           <img 
                             src={movie!.poster} 
                             alt={`Poster de ${movie!.title} (${movie!.year}) - Dir. ${directorLabel(movie!.director)}`}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            className="w-full h-full object-cover"
                           />
                         </div>
                         <div className="p-4">

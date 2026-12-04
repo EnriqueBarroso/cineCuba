@@ -11,11 +11,11 @@ import { directorLabel } from "@/lib/directors";
 const FavoriteCard = ({ movie, onRemove }: { movie: Movie; onRemove: () => void }) => (
   <Link to={`/pelicula/${movie.id}`} className="group block">
     <article>
-      <div className="relative aspect-[2/3] overflow-hidden bg-secondary">
+      <div className="relative aspect-[2/3] overflow-hidden bg-secondary rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
         <img
           src={movie.poster}
           alt={`Poster de ${movie.title} (${movie.year}) - Dir. ${directorLabel(movie.director)}`}
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-background/0 group-hover:bg-background/20 transition-colors duration-300" />
         <button
@@ -32,7 +32,7 @@ const FavoriteCard = ({ movie, onRemove }: { movie: Movie; onRemove: () => void 
       </div>
 
       <div className="mt-4 space-y-1">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
+        <h3 className="font-sans text-base font-semibold text-foreground line-clamp-1">
           {movie.title}
         </h3>
         <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -47,7 +47,7 @@ const FavoriteCard = ({ movie, onRemove }: { movie: Movie; onRemove: () => void 
 
 const SkeletonCard = () => (
   <div className="animate-pulse">
-    <div className="aspect-[2/3] bg-secondary rounded-sm" />
+    <div className="aspect-[2/3] bg-secondary rounded-lg" />
     <div className="mt-4 space-y-2">
       <div className="h-5 bg-secondary rounded w-3/4" />
       <div className="h-4 bg-secondary rounded w-1/2" />
@@ -75,10 +75,10 @@ const Favorites = () => {
 
           {/* Cabecera */}
           <div className="mb-12">
-            <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">
+            <span className="section-label">
               {user ? 'Tu colección sincronizada' : 'Guardados en este dispositivo'}
             </span>
-            <h1 className="font-serif text-4xl md:text-5xl font-medium mt-2">
+            <h1 className="font-serif text-4xl md:text-5xl font-semibold mt-2">
               Mis Favoritos
             </h1>
             {!user && (
@@ -119,7 +119,7 @@ const Favorites = () => {
               <div className="w-20 h-20 rounded-full bg-turquesa/10 flex items-center justify-center mb-6">
                 <Heart className="w-8 h-8 text-turquesa/30" />
               </div>
-              <h2 className="font-serif text-2xl font-medium mb-3 text-foreground">
+              <h2 className="font-serif text-2xl font-semibold mb-3 text-foreground">
                 Todavía no hay favoritos
               </h2>
               <p className="text-muted-foreground text-sm max-w-sm mb-8 leading-relaxed">

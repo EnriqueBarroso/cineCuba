@@ -11,12 +11,12 @@ import type { Saga } from '@/data/sagas';
 const ShortCard = ({ short }: { short: Movie }) => (
   <Link to={`/corto/${short.id}`} className="group block">
     <article>
-      <div className="relative aspect-[2/3] overflow-hidden bg-secondary">
+      <div className="relative aspect-[2/3] overflow-hidden bg-secondary rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
         {short.poster ? (
           <img
             src={short.poster}
             alt={`Poster de ${short.title}`}
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="w-full h-full object-cover"
           />
         ) : (
           <div className="w-full h-full flex items-center justify-center bg-secondary">
@@ -34,7 +34,7 @@ const ShortCard = ({ short }: { short: Movie }) => (
         )}
       </div>
       <div className="mt-3 space-y-1">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
+        <h3 className="font-sans text-base font-semibold text-foreground line-clamp-1">
           {short.title}
         </h3>
         <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -52,15 +52,15 @@ const SagaCard = ({ saga }: { saga: Saga }) => (
     <article>
       <div className="relative overflow-hidden">
         {saga.poster ? (
-          <div className="aspect-[2/3] overflow-hidden bg-secondary">
+          <div className="aspect-[2/3] overflow-hidden bg-secondary rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
             <img
               src={saga.poster}
               alt={`Poster de ${saga.title} - ${saga.director}`}
-              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              className="w-full h-full object-cover"
             />
           </div>
         ) : (
-          <div className="transition-transform duration-500 group-hover:scale-[1.02]">
+          <div className="">
             <SagaPosterPlaceholder title={saga.title} episodios={saga.episodios.length} />
           </div>
         )}
@@ -73,7 +73,7 @@ const SagaCard = ({ saga }: { saga: Saga }) => (
         </div>
       </div>
       <div className="mt-3 space-y-1">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
+        <h3 className="font-sans text-base font-semibold text-foreground line-clamp-1">
           {saga.title}
         </h3>
         <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -97,8 +97,8 @@ const Shorts = () => (
       <div className="container mx-auto px-6 lg:px-12">
 
         <div className="mb-12">
-          <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">Formato Corto</span>
-          <h1 className="font-serif text-4xl md:text-5xl font-medium mt-2">Cortos</h1>
+          <span className="section-label">Formato Corto</span>
+          <h1 className="font-serif text-4xl md:text-5xl font-semibold mt-2">Cortos</h1>
           <p className="text-muted-foreground mt-3 text-sm max-w-md leading-relaxed">
             Cortometrajes del cine cubano. Obras breves, mirada profunda.
           </p>
@@ -146,7 +146,7 @@ const Shorts = () => (
             <div className="w-20 h-20 rounded-full bg-turquesa/10 flex items-center justify-center mb-6">
               <Film className="w-8 h-8 text-turquesa/30" />
             </div>
-            <h2 className="font-serif text-2xl font-medium mb-3">Próximamente</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-3">Próximamente</h2>
             <p className="text-muted-foreground text-sm max-w-sm">El catálogo de cortometrajes está en preparación.</p>
           </div>
         )}

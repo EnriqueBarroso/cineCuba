@@ -47,13 +47,13 @@ const ActorCard = ({ actor }: { actor: Actor }) => {
   return (
     <Link to={`/actor/${actor.id}`} className="group block">
       <article className="space-y-4">
-        <div className="aspect-[3/4] overflow-hidden bg-secondary border border-hairline relative">
+        <div className="aspect-[3/4] overflow-hidden bg-secondary relative rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
           {actor.photo && !photoError ? (
             <img
               src={actor.photo} loading="lazy" decoding="async" width={450} height={600}
               alt={`${actor.name} - Actor cubano`}
               onError={() => setPhotoError(true)}
-              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              className="w-full h-full object-cover"
             />
           ) : (
             <div className="w-full h-full bg-gradient-to-br from-turquesa/20 to-background flex items-center justify-center">
@@ -71,7 +71,7 @@ const ActorCard = ({ actor }: { actor: Actor }) => {
         </div>
 
         <div className="text-center">
-          <h3 className="font-serif text-xl font-medium group-hover:text-turquesa transition-colors">
+          <h3 className="font-serif text-xl font-semibold group-hover:text-turquesa transition-colors">
             {actor.name}
           </h3>
           <p className="text-sm text-muted-foreground mt-1">
@@ -200,7 +200,7 @@ const Actors = () => {
                 <div className="w-20 h-20 rounded-full bg-turquesa/10 flex items-center justify-center mb-6">
                   <Search className="w-8 h-8 text-turquesa/30" />
                 </div>
-                <h2 className="font-serif text-2xl font-medium mb-3">Sin resultados</h2>
+                <h2 className="font-serif text-2xl font-semibold mb-3">Sin resultados</h2>
                 <p className="text-muted-foreground text-sm max-w-sm">
                   No encontramos ningún actor que coincida con &ldquo;{searchQuery}&rdquo;.
                 </p>

@@ -22,7 +22,7 @@ export const SagaPosterPlaceholder = ({
       <div className="w-10 h-10 rounded-full border border-turquesa/30 bg-turquesa/10 flex items-center justify-center">
         <span className="text-turquesa text-base font-serif font-bold">{episodios}</span>
       </div>
-      <p className="font-serif text-turquesa font-medium leading-tight text-sm">
+      <p className="font-serif text-turquesa font-semibold leading-tight text-sm">
         {title}
       </p>
       <p className="text-muted-foreground text-xs uppercase tracking-widest">

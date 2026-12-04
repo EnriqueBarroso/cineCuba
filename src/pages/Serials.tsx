@@ -12,8 +12,8 @@ const StatusBadge = ({ estado }: { estado?: string }) => {
   return (
     <span className={`inline-flex text-xs px-2 py-0.5 rounded-full font-medium border ${
       estado === 'completo'
-        ? 'bg-green-500/15 text-green-400 border-green-500/30'
-        : 'bg-turquesa/15 text-turquesa border-turquesa/30'
+        ? 'bg-turquesa text-noche border-turquesa font-semibold'
+        : 'bg-transparent text-foreground/85 border-white/40'
     }`}>
       {estado === 'completo' ? 'Completo' : 'Parcial'}
     </span>
@@ -23,12 +23,12 @@ const StatusBadge = ({ estado }: { estado?: string }) => {
 const SerialCard = ({ serial }: { serial: Movie }) => (
   <Link to={`/serial/${serial.id}`} className="group block">
     <article>
-      <div className="relative aspect-[2/3] overflow-hidden bg-secondary">
+      <div className="relative aspect-[2/3] overflow-hidden bg-secondary rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
         {serial.poster ? (
           <img
             src={serial.poster}
             alt={`Poster de ${serial.title}`}
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="w-full h-full object-cover"
           />
         ) : (
           <div className="w-full h-full flex items-center justify-center bg-secondary">
@@ -52,7 +52,7 @@ const SerialCard = ({ serial }: { serial: Movie }) => (
         )}
       </div>
       <div className="mt-3 space-y-2">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
+        <h3 className="font-sans text-base font-semibold text-foreground line-clamp-1">
           {serial.title}
         </h3>
         <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -69,12 +69,12 @@ const SerialCard = ({ serial }: { serial: Movie }) => (
 const SagaSerialCard = ({ saga }: { saga: Saga }) => (
   <Link to={`/saga/${saga.id}`} className="group block">
     <article>
-      <div className="relative aspect-[2/3] overflow-hidden bg-secondary">
+      <div className="relative aspect-[2/3] overflow-hidden bg-secondary rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
         {saga.poster ? (
           <img
             src={saga.poster}
             alt={`Poster de ${saga.title} - ${saga.director}`}
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="w-full h-full object-cover"
           />
         ) : (
           <div className="w-full h-full flex items-center justify-center bg-secondary">
@@ -90,7 +90,7 @@ const SagaSerialCard = ({ saga }: { saga: Saga }) => (
         </div>
       </div>
       <div className="mt-3 space-y-2">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
+        <h3 className="font-sans text-base font-semibold text-foreground line-clamp-1">
           {saga.title}
         </h3>
         <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -100,8 +100,8 @@ const SagaSerialCard = ({ saga }: { saga: Saga }) => (
         </div>
         <span className={`inline-flex text-xs px-2 py-0.5 rounded-full font-medium border ${
           saga.estado === 'completo'
-            ? 'bg-green-500/15 text-green-400 border-green-500/30'
-            : 'bg-turquesa/15 text-turquesa border-turquesa/30'
+            ? 'bg-turquesa text-noche border-turquesa font-semibold'
+            : 'bg-transparent text-foreground/85 border-white/40'
         }`}>
           {saga.estado === 'completo' ? 'Completo' : 'Parcial'}
         </span>
@@ -124,8 +124,8 @@ const Serials = () => {
       <main className="pt-32 pb-20">
         <div className="container mx-auto px-6 lg:px-12">
           <div className="mb-12">
-            <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">Televisión &amp; Cine</span>
-            <h1 className="font-serif text-4xl md:text-5xl font-medium mt-2">Seriales</h1>
+            <span className="section-label">Televisión &amp; Cine</span>
+            <h1 className="font-serif text-4xl md:text-5xl font-semibold mt-2">Seriales</h1>
             <p className="text-muted-foreground mt-3 text-sm max-w-md leading-relaxed">
               Series y producciones seriadas del cine y la televisión cubana.
             </p>
@@ -149,7 +149,7 @@ const Serials = () => {
               <div className="w-20 h-20 rounded-full bg-turquesa/10 flex items-center justify-center mb-6">
                 <Tv className="w-8 h-8 text-turquesa/30" />
               </div>
-              <h2 className="font-serif text-2xl font-medium mb-3">Próximamente</h2>
+              <h2 className="font-serif text-2xl font-semibold mb-3">Próximamente</h2>
               <p className="text-muted-foreground text-sm max-w-sm">El catálogo de seriales está en preparación.</p>
             </div>
           )}

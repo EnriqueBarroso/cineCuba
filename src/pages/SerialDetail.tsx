@@ -192,8 +192,8 @@ const SerialDetail = () => {
                     <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
                       <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Estado</p>
                       <div className="flex items-center gap-2 mt-1">
-                        <CheckCircle className={`w-4 h-4 ${serial.estado === 'completo' ? 'text-green-400' : 'text-turquesa'}`} />
-                        <span className={`font-medium capitalize ${serial.estado === 'completo' ? 'text-green-400' : 'text-turquesa'}`}>
+                        <CheckCircle className={`w-4 h-4 ${serial.estado === 'completo' ? 'text-turquesa' : 'text-foreground/85'}`} />
+                        <span className={`font-medium capitalize ${serial.estado === 'completo' ? 'text-turquesa' : 'text-foreground/85'}`}>
                           {serial.estado}
                         </span>
                       </div>

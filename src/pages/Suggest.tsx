@@ -114,9 +114,9 @@ const Suggest = () => {
               <div className="w-10 h-10 rounded-full bg-turquesa/10 flex items-center justify-center">
                 <Lightbulb className="w-5 h-5 text-turquesa" />
               </div>
-              <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">Comunidad</span>
+              <span className="section-label">Comunidad</span>
             </div>
-            <h1 className="font-serif text-4xl md:text-5xl font-medium">Sugerir título</h1>
+            <h1 className="font-serif text-4xl md:text-5xl font-semibold">Sugerir título</h1>
             <p className="text-muted-foreground mt-3 text-sm leading-relaxed max-w-md">
               ¿Conoces una película, serial o corto cubano que debería estar en el catálogo?
               Compártelo y lo estudiaremos para incluirlo.
@@ -124,12 +124,12 @@ const Suggest = () => {
           </div>
 
           {submitted ? (
-            <div className="border border-white/10 rounded-sm p-10 text-center space-y-6 bg-white/3">
+            <div className="border border-white/10 rounded-lg p-10 text-center space-y-6 bg-white/3">
               <div className="w-16 h-16 rounded-full bg-turquesa/10 flex items-center justify-center mx-auto">
                 <Lightbulb className="w-8 h-8 text-turquesa" />
               </div>
               <div>
-                <h2 className="font-serif text-2xl font-medium text-white mb-2">¡Gracias por tu aporte!</h2>
+                <h2 className="font-serif text-2xl font-semibold text-white mb-2">¡Gracias por tu aporte!</h2>
                 <p className="text-muted-foreground text-sm">Tu sugerencia ha sido recibida y será revisada por el equipo.</p>
               </div>
               <div className="flex gap-3 justify-center">

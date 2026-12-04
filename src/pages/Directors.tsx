@@ -48,12 +48,12 @@ const Directors = () => {
             return (
               <Link key={director.id} to={`/director/${director.id}`} className="group block">
                 <article className="space-y-4">
-                  <div className="aspect-[3/4] overflow-hidden bg-secondary border border-hairline relative">
+                  <div className="aspect-[3/4] overflow-hidden bg-secondary relative rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
                     {director.photo ? (
                       <img
                         src={director.photo} loading="lazy" decoding="async" width={450} height={600}
                         alt={`${director.name} - Director de cine cubano`}
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        className="w-full h-full object-cover"
                       />
                     ) : (
                       <div className="w-full h-full bg-gradient-to-br from-turquesa/20 to-background flex items-center justify-center">
@@ -72,7 +72,7 @@ const Directors = () => {
                   </div>
 
                   <div className="text-center">
-                    <h3 className="font-serif text-xl font-medium group-hover:text-turquesa transition-colors">
+                    <h3 className="font-serif text-xl font-semibold group-hover:text-turquesa transition-colors">
                       {director.name}
                     </h3>
                     <p className="text-sm text-muted-foreground mt-1">
