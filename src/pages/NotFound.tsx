@@ -14,8 +14,8 @@ const NotFound = () => {
       />
       <div className="mb-8 relative">
         {/* Efecto de luz de proyector */}
-        <div className="absolute -top-20 -left-20 w-64 h-64 bg-gold/20 blur-[100px] rounded-full" />
-        <Film className="w-24 h-24 text-gold animate-bounce" />
+        <div className="absolute -top-20 -left-20 w-64 h-64 bg-turquesa/20 blur-[100px] rounded-full" />
+        <Film className="w-24 h-24 text-turquesa animate-bounce" />
       </div>
 
       <h1 className="font-serif text-6xl md:text-8xl font-bold text-white mb-4 tracking-tighter">
@@ -32,7 +32,7 @@ const NotFound = () => {
 
       <Button 
         asChild 
-        className="bg-gold text-black hover:bg-gold/90 font-bold px-8 py-6 rounded-full text-lg"
+        className="bg-turquesa text-black hover:bg-turquesa/90 font-bold px-8 py-6 rounded-full text-lg"
       >
         <Link to="/" className="flex items-center gap-2">
           <Home className="w-5 h-5" />

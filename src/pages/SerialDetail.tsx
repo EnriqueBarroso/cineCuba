@@ -51,10 +51,10 @@ const SerialDetail = () => {
                   <img src={serial.backdrop} alt={`Escena de ${serial.title}`} className="absolute inset-0 w-full h-full object-cover opacity-20" />
                 )}
                 <div className="relative z-10 flex flex-col items-center text-center px-6">
-                  <div className="w-20 h-20 rounded-full bg-gold/10 border border-gold/30 flex items-center justify-center mb-4 backdrop-blur-md">
-                    <Tv className="w-8 h-8 text-gold" />
+                  <div className="w-20 h-20 rounded-full bg-turquesa/10 border border-turquesa/30 flex items-center justify-center mb-4 backdrop-blur-md">
+                    <Tv className="w-8 h-8 text-turquesa" />
                   </div>
-                  <p className="text-gold font-serif text-2xl font-medium">Próximamente en CineCuba</p>
+                  <p className="text-turquesa font-serif text-2xl font-medium">Próximamente en CineCuba</p>
                   <p className="text-muted-foreground text-sm mt-2">Esta serie estará disponible muy pronto.</p>
                 </div>
               </div>
@@ -131,7 +131,7 @@ const SerialDetail = () => {
                   <div className="flex items-center gap-2">
                     <Users className="w-4 h-4" />
                     {directorObj ? (
-                      <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/serial/${serial.id}`, label: serial.title } }} className="hover:text-gold transition-colors underline decoration-gold/50 hover:decoration-gold">
+                      <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/serial/${serial.id}`, label: serial.title } }} className="hover:text-turquesa transition-colors underline decoration-turquesa/50 hover:decoration-turquesa">
                         {directorLabel(serial.director)}
                       </Link>
                     ) : (
@@ -144,7 +144,7 @@ const SerialDetail = () => {
               {/* BOTONES */}
               <div className="flex flex-wrap gap-4">
                 {serial.disponible !== false && serial.videoUrl ? (
-                  <Button size="lg" className="bg-gold text-black hover:bg-gold/90 font-bold px-8 h-12 gap-2 text-base shadow-lg">
+                  <Button size="lg" className="bg-turquesa text-black hover:bg-turquesa/90 font-bold px-8 h-12 gap-2 text-base shadow-lg">
                     <Play className="w-5 h-5 fill-current" /> Ver Serial
                   </Button>
                 ) : (
@@ -155,45 +155,45 @@ const SerialDetail = () => {
                 <Button
                   variant="outline"
                   size="lg"
-                  className={`h-12 px-4 gap-2 text-base border-white/20 hover:bg-white/10 ${favorite ? 'text-gold border-gold/50 bg-gold/10' : 'text-white'}`}
+                  className={`h-12 px-4 gap-2 text-base border-white/20 hover:bg-white/10 ${favorite ? 'text-turquesa border-turquesa/50 bg-turquesa/10' : 'text-white'}`}
                   aria-label={favorite ? `Quitar «${serial.title}» de favoritos` : `Añadir «${serial.title}» a favoritos`}
                   onClick={() => toggleFavorite(serial.id)}
                 >
-                  <Heart className={`w-5 h-5 ${favorite ? 'fill-gold' : ''}`} />
+                  <Heart className={`w-5 h-5 ${favorite ? 'fill-turquesa' : ''}`} />
                 </Button>
               </div>
 
               {/* SINOPSIS */}
               <div className="space-y-4 border-t border-white/10 pt-8">
                 <h2 className="font-serif text-2xl text-white">Sinopsis</h2>
-                <p className="text-gray-300 leading-relaxed text-lg font-light">{serial.synopsis}</p>
+                <p className="text-foreground/85 leading-relaxed text-lg font-light">{serial.synopsis}</p>
               </div>
 
               {/* TEMPORADAS Y EPISODIOS */}
               <div className="space-y-4 border-t border-white/10 pt-8">
                 <div className="flex items-center gap-3">
-                  <Tv className="w-5 h-5 text-gold" />
+                  <Tv className="w-5 h-5 text-turquesa" />
                   <h2 className="font-serif text-2xl text-white">Temporadas y Episodios</h2>
                 </div>
                 <div className="grid sm:grid-cols-3 gap-4">
                   {serial.temporadas && (
                     <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                      <p className="text-xs uppercase tracking-wider text-gold/80 mb-1">Temporadas</p>
+                      <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Temporadas</p>
                       <p className="text-white font-medium text-2xl font-serif">{serial.temporadas}</p>
                     </div>
                   )}
                   {serial.episodios && (
                     <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                      <p className="text-xs uppercase tracking-wider text-gold/80 mb-1">Episodios</p>
+                      <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Episodios</p>
                       <p className="text-white font-medium text-2xl font-serif">{serial.episodios}</p>
                     </div>
                   )}
                   {serial.estado && (
                     <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                      <p className="text-xs uppercase tracking-wider text-gold/80 mb-1">Estado</p>
+                      <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Estado</p>
                       <div className="flex items-center gap-2 mt-1">
-                        <CheckCircle className={`w-4 h-4 ${serial.estado === 'completo' ? 'text-green-400' : 'text-gold'}`} />
-                        <span className={`font-medium capitalize ${serial.estado === 'completo' ? 'text-green-400' : 'text-gold'}`}>
+                        <CheckCircle className={`w-4 h-4 ${serial.estado === 'completo' ? 'text-green-400' : 'text-turquesa'}`} />
+                        <span className={`font-medium capitalize ${serial.estado === 'completo' ? 'text-green-400' : 'text-turquesa'}`}>
                           {serial.estado}
                         </span>
                       </div>
@@ -205,17 +205,17 @@ const SerialDetail = () => {
               {/* FICHA TÉCNICA */}
               <div className="grid sm:grid-cols-2 gap-6 border-t border-white/10 pt-8">
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-gold/80">Director</span>
+                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Director</span>
                   <p className="text-white font-medium">
                     {directorObj ? (
-                      <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/serial/${serial.id}`, label: serial.title } }} className="hover:text-gold transition-colors">
+                      <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/serial/${serial.id}`, label: serial.title } }} className="hover:text-turquesa transition-colors">
                         {directorLabel(serial.director)}
                       </Link>
                     ) : directorLabel(serial.director)}
                   </p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-gold/80">Año</span>
+                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Año</span>
                   <p className="text-white font-medium">{serial.year}</p>
                 </div>
               </div>
@@ -224,16 +224,16 @@ const SerialDetail = () => {
               {serial.awards && serial.awards.length > 0 && (
                 <div className="space-y-6 border-t border-white/10 pt-8">
                   <div className="flex items-center gap-3">
-                    <Award className="w-5 h-5 text-gold" />
+                    <Award className="w-5 h-5 text-turquesa" />
                     <h2 className="font-serif text-2xl text-white">Premios y Reconocimientos</h2>
                   </div>
                   <div className="grid gap-3">
                     {serial.awards.map((award, i) => (
-                      <div key={i} className="flex items-start gap-4 p-4 bg-white/5 border border-white/5 rounded-sm hover:border-gold/30 transition-colors">
-                        <Award className="w-5 h-5 text-gold mt-0.5 shrink-0" />
+                      <div key={i} className="flex items-start gap-4 p-4 bg-white/5 border border-white/5 rounded-sm hover:border-turquesa/30 transition-colors">
+                        <Award className="w-5 h-5 text-turquesa mt-0.5 shrink-0" />
                         <div>
                           <p className="font-medium text-white">{award.name}</p>
-                          <p className="text-sm text-gray-400">{award.category} ({award.year})</p>
+                          <p className="text-sm text-muted-foreground">{award.category} ({award.year})</p>
                         </div>
                       </div>
                     ))}
@@ -245,18 +245,18 @@ const SerialDetail = () => {
               {serial.cast && serial.cast.length > 0 && (
                 <div className="space-y-6 border-t border-white/10 pt-8">
                   <div className="flex items-center gap-3">
-                    <Users className="w-5 h-5 text-gold" />
+                    <Users className="w-5 h-5 text-turquesa" />
                     <h2 className="font-serif text-2xl text-white">Elenco</h2>
                   </div>
                   <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
                     {serial.cast.map((member, i) => (
                       <div key={i} className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-sm">
-                        <div className="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center shrink-0 text-gold font-serif font-bold">
+                        <div className="w-10 h-10 bg-turquesa/20 rounded-full flex items-center justify-center shrink-0 text-turquesa font-serif font-bold">
                           {member.name.charAt(0)}
                         </div>
                         <div className="min-w-0">
                           <p className="font-medium text-white truncate">{member.name}</p>
-                          <p className="text-sm text-gray-400 truncate">{member.role}</p>
+                          <p className="text-sm text-muted-foreground truncate">{member.role}</p>
                         </div>
                       </div>
                     ))}

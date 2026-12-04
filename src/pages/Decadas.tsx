@@ -36,7 +36,7 @@ const Decadas = () => {
           <p className="text-muted-foreground max-w-3xl text-lg leading-relaxed">
             El cine cubano ordenado por décadas, de la más antigua a la más reciente. Elige una y recorre sus películas año a año. Si
             prefieres un recorrido por períodos históricos, visita las{" "}
-            <Link to="/epocas" className="text-gold hover:underline">
+            <Link to="/epocas" className="text-turquesa hover:underline">
               épocas del cine cubano
             </Link>
             .
@@ -56,7 +56,7 @@ const Decadas = () => {
                 key={g.id}
                 type="button"
                 onClick={() => scrollToDecade(g.id)}
-                className="snap-start shrink-0 rounded-full border border-white/10 bg-zinc-800/60 px-4 py-1.5 text-sm text-gray-200 transition-colors hover:border-gold/50 hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+                className="snap-start shrink-0 rounded-full border border-white/10 bg-petroleo/60 px-4 py-1.5 text-sm text-foreground/90 transition-colors hover:border-turquesa/50 hover:text-turquesa focus:outline-none focus-visible:ring-2 focus-visible:ring-turquesa"
               >
                 {g.label}
               </button>
@@ -67,9 +67,9 @@ const Decadas = () => {
         <div className="container mx-auto px-6 lg:px-12 pb-20 space-y-16">
           {groups.map((g) => (
             <section key={g.id} id={g.id} className="scroll-mt-32">
-              <h2 className="font-serif text-3xl md:text-4xl text-gold mb-6 border-b border-gold/20 pb-2">
+              <h2 className="font-serif text-3xl md:text-4xl text-turquesa mb-6 border-b border-turquesa/20 pb-2">
                 {g.label}
-                <span className="ml-3 text-sm font-sans text-gold/60 font-normal tracking-widest uppercase">
+                <span className="ml-3 text-sm font-sans text-turquesa/60 font-normal tracking-widest uppercase">
                   {g.movies.length} {g.movies.length === 1 ? "película" : "películas"}
                 </span>
               </h2>

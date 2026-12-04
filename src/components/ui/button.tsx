@@ -5,19 +5,23 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-all duration-300 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap font-sans text-sm font-semibold transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-turquesa disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground hover:bg-primary/90 rounded-sm",
-        destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90 rounded-sm",
-        outline: "border border-hairline bg-transparent text-foreground hover:bg-secondary hover:border-muted-foreground rounded-sm",
-        secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-sm",
-        ghost: "hover:bg-secondary hover:text-foreground rounded-sm",
-        link: "text-foreground underline-offset-4 hover:underline",
-        hero: "bg-foreground text-background font-medium rounded-none hover:bg-foreground/90 hover:scale-[1.02]",
-        heroOutline: "border border-foreground/40 bg-transparent text-foreground font-light rounded-none hover:bg-foreground/10 hover:border-foreground",
-        gold: "bg-gold text-background font-medium rounded-sm hover:bg-gold-muted",
+        default: "bg-primary text-primary-foreground hover:bg-primary/90 rounded-lg",
+        destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90 rounded-lg",
+        outline: "border border-hairline bg-transparent text-foreground hover:bg-secondary hover:border-muted-foreground rounded-lg",
+        secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-lg",
+        ghost: "hover:bg-secondary hover:text-foreground rounded-lg",
+        link: "text-turquesa underline-offset-4 hover:underline",
+        // Acción principal (coral, solo para "Ver ahora"/reproducir y "Apoyar"). Texto noche: contraste AA.
+        cta: "bg-coral text-noche font-bold rounded-lg hover:bg-coral/90",
+        // Secundaria sobre fondos oscuros: transparente con borde claro.
+        outlineLight: "border-2 border-marfil/70 bg-transparent text-marfil rounded-lg hover:border-marfil hover:bg-marfil/10",
+        hero: "bg-foreground text-background rounded-lg hover:bg-foreground/90",
+        heroOutline: "border border-foreground/40 bg-transparent text-foreground rounded-lg hover:bg-foreground/10 hover:border-foreground",
+        accent: "bg-turquesa text-noche rounded-lg hover:bg-turquesa/85",
       },
       size: {
         default: "h-10 px-4 py-2",

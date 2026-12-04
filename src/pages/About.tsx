@@ -23,9 +23,9 @@ const About = () => {
         >
           {/* Decorative film strip pattern */}
           <div className="absolute inset-0 opacity-5">
-            <div className="absolute top-10 left-10 w-40 h-40 border-4 border-gold rounded-full" />
-            <div className="absolute bottom-10 right-10 w-60 h-60 border-4 border-gold rounded-full" />
-            <div className="absolute top-1/2 left-1/4 w-20 h-20 border-2 border-gold" />
+            <div className="absolute top-10 left-10 w-40 h-40 border-4 border-turquesa rounded-full" />
+            <div className="absolute bottom-10 right-10 w-60 h-60 border-4 border-turquesa rounded-full" />
+            <div className="absolute top-1/2 left-1/4 w-20 h-20 border-2 border-turquesa" />
           </div>
           
           <div className="container mx-auto px-6 lg:px-12 relative z-10">
@@ -36,8 +36,8 @@ const About = () => {
               className="max-w-3xl"
             >
               <div className="flex items-center gap-3 mb-6">
-                <Film className="w-8 h-8 text-gold" />
-                <span className="text-gold font-medium tracking-wide uppercase text-sm">Nuestra Misión</span>
+                <Film className="w-8 h-8 text-turquesa" />
+                <span className="text-turquesa font-medium tracking-wide uppercase text-sm">Nuestra Misión</span>
               </div>
               
               <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground mb-6 leading-tight">
@@ -144,8 +144,8 @@ const About = () => {
                   transition={{ delay: index * 0.1 }}
                   className="text-center p-6"
                 >
-                  <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-gold/10 flex items-center justify-center">
-                    <value.icon className="w-7 h-7 text-gold" />
+                  <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-turquesa/10 flex items-center justify-center">
+                    <value.icon className="w-7 h-7 text-turquesa" />
                   </div>
                   <h3 className="font-serif text-xl text-foreground mb-3">{value.title}</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">{value.description}</p>
@@ -202,14 +202,14 @@ const About = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  className="bg-card border border-hairline rounded-lg p-8 hover:border-gold/50 transition-colors group"
+                  className="bg-card border border-hairline rounded-lg p-8 hover:border-turquesa/50 transition-colors group"
                 >
-                  <feature.icon className="w-10 h-10 text-gold mb-6" />
+                  <feature.icon className="w-10 h-10 text-turquesa mb-6" />
                   <h3 className="font-serif text-xl text-foreground mb-3">{feature.title}</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed mb-6">{feature.description}</p>
                   <Link 
                     to={feature.link}
-                    className="text-gold text-sm font-medium hover:text-gold/80 transition-colors inline-flex items-center gap-2 group-hover:gap-3"
+                    className="text-turquesa text-sm font-medium hover:text-turquesa/80 transition-colors inline-flex items-center gap-2 group-hover:gap-3"
                   >
                     {feature.linkText} →
                   </Link>
@@ -248,7 +248,7 @@ const About = () => {
               viewport={{ once: true }}
               className="max-w-2xl mx-auto text-center"
             >
-              <Mail className="w-12 h-12 text-gold mx-auto mb-6" />
+              <Mail className="w-12 h-12 text-turquesa mx-auto mb-6" />
               <h2 className="font-serif text-3xl text-foreground mb-4">
                 ¿Quieres Colaborar?
               </h2>
@@ -259,7 +259,7 @@ const About = () => {
               </p>
               <a 
                 href={`mailto:${CONTACT_EMAIL}`}
-                className="inline-flex items-center gap-2 bg-gold text-background px-8 py-3 rounded-lg font-medium hover:bg-gold/90 transition-colors"
+                className="inline-flex items-center gap-2 bg-turquesa text-background px-8 py-3 rounded-lg font-medium hover:bg-turquesa/90 transition-colors"
               >
                 <Mail className="w-4 h-4" />
                 Contáctanos

@@ -39,14 +39,14 @@ const UserAvatar = ({ avatarUrl, name }: { avatarUrl?: string; name?: string }) 
       <img
         src={avatarUrl}
         alt={name || "Usuario"}
-        className="w-8 h-8 rounded-full object-cover border border-gold/30"
+        className="w-8 h-8 rounded-full object-cover border border-turquesa/30"
       />
     );
   }
 
   return (
-    <div className="w-8 h-8 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center">
-      <span className="text-gold text-xs font-semibold">{initials}</span>
+    <div className="w-8 h-8 rounded-full bg-turquesa/20 border border-turquesa/30 flex items-center justify-center">
+      <span className="text-turquesa text-xs font-semibold">{initials}</span>
     </div>
   );
 };
@@ -104,21 +104,21 @@ export const Navbar = () => {
 
           {/* LOGO */}
           <Link to="/" className="flex items-center gap-2 group z-50 shrink-0">
-            <div className="relative flex items-center justify-center w-10 h-10 rounded-xl bg-gold/10 overflow-hidden transition-transform duration-500 group-hover:scale-110">
-              <Film className="w-5 h-5 text-gold relative z-10 transition-transform duration-700 ease-in-out group-hover:rotate-[360deg]" />
-              <div className="absolute inset-0 bg-gold/20 blur-xl group-hover:bg-gold/40 transition-all duration-500" />
+            <div className="relative flex items-center justify-center w-10 h-10 rounded-xl bg-turquesa/10 overflow-hidden transition-transform duration-500 group-hover:scale-110">
+              <Film className="w-5 h-5 text-turquesa relative z-10 transition-transform duration-700 ease-in-out group-hover:rotate-[360deg]" />
+              <div className="absolute inset-0 bg-turquesa/20 blur-xl group-hover:bg-turquesa/40 transition-all duration-500" />
             </div>
             <span className="text-2xl font-serif font-bold text-white tracking-tight hidden sm:block">
-              Cine<span className="text-gold">Cuba</span>
+              Cine<span className="text-turquesa">Cuba</span>
             </span>
             <span className="text-xl font-serif font-bold text-white tracking-tight sm:hidden">
-              <span className="text-gold">CC</span>
+              <span className="text-turquesa">CC</span>
             </span>
             <span
               className="ml-1 inline-flex items-baseline gap-1 px-2.5 xl:px-3 py-1 rounded-full border border-white/15 text-sm whitespace-nowrap"
               aria-label={movieCountLabel}
             >
-              <span className="font-bold text-gold">{movieCount}</span>
+              <span className="font-bold text-turquesa">{movieCount}</span>
               <span className="hidden xl:inline text-white/80">{movieCountWord}</span>
             </span>
           </Link>
@@ -138,7 +138,7 @@ export const Navbar = () => {
                 className={`
                   px-4 py-1.5 text-sm font-medium rounded-full transition-all duration-300
                   ${isActive(link.href)
-                    ? "bg-gold/20 text-gold"
+                    ? "bg-turquesa/20 text-turquesa"
                     : "text-muted-foreground hover:text-white hover:bg-white/5"
                   }
                 `}
@@ -156,7 +156,7 @@ export const Navbar = () => {
               onClick={() => setIsSearchOpen(!isSearchOpen)}
               className={`
                 p-2 rounded-full transition-colors
-                ${isSearchOpen ? "text-gold bg-gold/10" : "text-muted-foreground hover:text-white hover:bg-white/10"}
+                ${isSearchOpen ? "text-turquesa bg-turquesa/10" : "text-muted-foreground hover:text-white hover:bg-white/10"}
               `}
               aria-label="Buscar"
             >
@@ -168,7 +168,7 @@ export const Navbar = () => {
               href={SUPPORT_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden md:flex items-center gap-2 px-4 py-2 bg-gold text-black rounded-full text-xs font-bold hover:bg-gold/90 transition-transform hover:scale-105"
+              className="hidden md:flex items-center gap-2 px-4 py-2 bg-turquesa text-black rounded-full text-xs font-bold hover:bg-turquesa/90 transition-transform hover:scale-105"
             >
               <Coffee className="w-4 h-4" />
               <span>Apoyar</span>
@@ -179,7 +179,7 @@ export const Navbar = () => {
               user ? (
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
-                    <button className="outline-none focus:ring-1 focus:ring-gold/50 rounded-full">
+                    <button className="outline-none focus:ring-1 focus:ring-turquesa/50 rounded-full">
                       <UserAvatar avatarUrl={avatarUrl} name={displayName} />
                     </button>
                   </DropdownMenuTrigger>
@@ -208,7 +208,7 @@ export const Navbar = () => {
                     </DropdownMenuItem>
                     {user.email === "enrique.barroso84@gmail.com" && (
                       <DropdownMenuItem asChild>
-                        <Link to="/admin" className="cursor-pointer gap-2 flex items-center text-gold">
+                        <Link to="/admin" className="cursor-pointer gap-2 flex items-center text-turquesa">
                           <ShieldCheck className="w-4 h-4" />
                           Panel admin
                         </Link>
@@ -227,7 +227,7 @@ export const Navbar = () => {
               ) : (
                 <button
                   onClick={() => setIsAuthModalOpen(true)}
-                  className="hidden md:flex items-center px-4 py-2 text-xs font-medium text-muted-foreground border border-hairline hover:border-gold/40 hover:text-foreground transition-all duration-200"
+                  className="hidden md:flex items-center px-4 py-2 text-xs font-medium text-muted-foreground border border-hairline hover:border-turquesa/40 hover:text-foreground transition-all duration-200"
                 >
                   Entrar
                 </button>
@@ -260,7 +260,7 @@ export const Navbar = () => {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 autoFocus={isSearchOpen}
-                className="w-full bg-white/5 border border-white/10 rounded-full py-2.5 pl-10 pr-4 text-sm text-white placeholder:text-muted-foreground focus:outline-none focus:border-gold/50 focus:ring-1 focus:ring-gold/50 transition-all"
+                className="w-full bg-white/5 border border-white/10 rounded-full py-2.5 pl-10 pr-4 text-sm text-white placeholder:text-muted-foreground focus:outline-none focus:border-turquesa/50 focus:ring-1 focus:ring-turquesa/50 transition-all"
               />
             </form>
           </div>
@@ -277,7 +277,7 @@ export const Navbar = () => {
                 to={link.href}
                 className={`
                   py-4 px-4 text-lg font-medium border-b border-white/5 transition-colors
-                  ${isActive(link.href) ? "text-gold" : "text-white/80"}
+                  ${isActive(link.href) ? "text-turquesa" : "text-white/80"}
                 `}
                 onClick={() => setIsMenuOpen(false)}
               >
@@ -292,7 +292,7 @@ export const Navbar = () => {
                   <Link
                     to="/favoritos"
                     onClick={() => setIsMenuOpen(false)}
-                    className="mt-2 py-4 px-4 flex items-center gap-3 text-lg font-medium text-white/80 border-b border-white/5 transition-colors hover:text-gold"
+                    className="mt-2 py-4 px-4 flex items-center gap-3 text-lg font-medium text-white/80 border-b border-white/5 transition-colors hover:text-turquesa"
                   >
                     <Heart className="w-5 h-5" />
                     Mis favoritos
@@ -300,7 +300,7 @@ export const Navbar = () => {
                   <Link
                     to="/sugerir"
                     onClick={() => setIsMenuOpen(false)}
-                    className="py-4 px-4 flex items-center gap-3 text-lg font-medium text-white/80 border-b border-white/5 transition-colors hover:text-gold"
+                    className="py-4 px-4 flex items-center gap-3 text-lg font-medium text-white/80 border-b border-white/5 transition-colors hover:text-turquesa"
                   >
                     <Lightbulb className="w-5 h-5" />
                     Sugerir título
@@ -309,7 +309,7 @@ export const Navbar = () => {
                     <Link
                       to="/admin"
                       onClick={() => setIsMenuOpen(false)}
-                      className="py-4 px-4 flex items-center gap-3 text-lg font-medium text-gold border-b border-white/5 transition-colors"
+                      className="py-4 px-4 flex items-center gap-3 text-lg font-medium text-turquesa border-b border-white/5 transition-colors"
                     >
                       <ShieldCheck className="w-5 h-5" />
                       Panel admin
@@ -339,7 +339,7 @@ export const Navbar = () => {
               href={SUPPORT_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 py-3 px-4 flex items-center justify-center gap-2 bg-gold/10 text-gold rounded-lg font-bold border border-gold/20 hover:bg-gold/20 transition-colors"
+              className="mt-3 py-3 px-4 flex items-center justify-center gap-2 bg-turquesa/10 text-turquesa rounded-lg font-bold border border-turquesa/20 hover:bg-turquesa/20 transition-colors"
             >
               <Coffee className="w-5 h-5" />
               Invítanos a un café

@@ -37,7 +37,7 @@ const Eras = () => {
           {/* Timeline */}
           <div className="relative">
             {/* Vertical Line */}
-            <div className="absolute left-0 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-gold/50 via-gold to-gold/50 hidden md:block" />
+            <div className="absolute left-0 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-turquesa/50 via-turquesa to-turquesa/50 hidden md:block" />
             
             <div className="space-y-16">
               {eras.map((era, index) => {
@@ -60,7 +60,7 @@ const Eras = () => {
                     }`}
                   >
                     {/* Timeline Dot */}
-                    <div className={`absolute top-6 hidden md:flex items-center justify-center w-4 h-4 rounded-full bg-gold ${
+                    <div className={`absolute top-6 hidden md:flex items-center justify-center w-4 h-4 rounded-full bg-turquesa ${
                       isEven ? 'right-0 translate-x-[calc(100%+1.5rem)]' : 'left-0 -translate-x-[calc(100%+1.5rem)]'
                     }`}>
                       <div className="w-2 h-2 rounded-full bg-background" />
@@ -68,19 +68,19 @@ const Eras = () => {
                     
                     <Link 
                       to={`/epoca/${era.id}`}
-                      className="group block bg-card border border-hairline rounded-lg overflow-hidden hover:border-gold/50 transition-all duration-300"
+                      className="group block bg-card border border-hairline rounded-lg overflow-hidden hover:border-turquesa/50 transition-all duration-300"
                     >
                       <div className="p-6 md:p-8">
                         {/* Period Badge */}
                         <div className="flex items-center gap-2 mb-4">
-                          <Calendar className="w-4 h-4 text-gold" />
-                          <span className="text-gold text-sm font-medium tracking-wide">
+                          <Calendar className="w-4 h-4 text-turquesa" />
+                          <span className="text-turquesa text-sm font-medium tracking-wide">
                             {era.period}
                           </span>
                         </div>
                         
                         {/* Title */}
-                        <h2 className="font-serif text-2xl md:text-3xl text-foreground mb-3 group-hover:text-gold transition-colors">
+                        <h2 className="font-serif text-2xl md:text-3xl text-foreground mb-3 group-hover:text-turquesa transition-colors">
                           {era.name}
                         </h2>
                         
@@ -122,7 +122,7 @@ const Eras = () => {
                         )}
                         
                         {/* CTA */}
-                        <div className="flex items-center gap-2 text-gold group-hover:gap-3 transition-all">
+                        <div className="flex items-center gap-2 text-turquesa group-hover:gap-3 transition-all">
                           <span className="text-sm font-medium">Explorar época</span>
                           <ArrowRight className="w-4 h-4" />
                         </div>

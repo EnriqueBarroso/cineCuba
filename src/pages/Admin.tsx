@@ -26,7 +26,7 @@ interface Sugerencia {
 }
 
 const estadoBadge: Record<Estado, string> = {
-  pendiente: "bg-gold/15 text-gold border-gold/30",
+  pendiente: "bg-turquesa/15 text-turquesa border-turquesa/30",
   aprobada: "bg-green-500/15 text-green-400 border-green-500/30",
   rechazada: "bg-red-500/15 text-red-400 border-red-500/30",
 };
@@ -118,10 +118,10 @@ const Admin = () => {
           <div className="flex items-start justify-between mb-10 gap-4 flex-wrap">
             <div>
               <div className="flex items-center gap-3 mb-3">
-                <div className="w-10 h-10 rounded-full bg-gold/10 flex items-center justify-center">
-                  <ShieldCheck className="w-5 h-5 text-gold" />
+                <div className="w-10 h-10 rounded-full bg-turquesa/10 flex items-center justify-center">
+                  <ShieldCheck className="w-5 h-5 text-turquesa" />
                 </div>
-                <span className="text-xs font-sans uppercase tracking-[0.2em] text-gold">Panel Admin</span>
+                <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">Panel Admin</span>
               </div>
               <h1 className="font-serif text-4xl font-medium">Sugerencias</h1>
               <p className="text-muted-foreground text-sm mt-2">
@@ -147,7 +147,7 @@ const Admin = () => {
                 onClick={() => setFiltro(f)}
                 className={`px-4 py-2 text-xs uppercase tracking-wider rounded-full border transition-all duration-200 ${
                   filtro === f
-                    ? "border-gold/60 bg-gold/10 text-gold"
+                    ? "border-turquesa/60 bg-turquesa/10 text-turquesa"
                     : "border-white/10 text-muted-foreground hover:border-white/20 hover:text-white"
                 }`}
               >
@@ -204,7 +204,7 @@ const Admin = () => {
                       </div>
 
                       {s.notas && (
-                        <p className="text-sm text-muted-foreground italic border-l-2 border-gold/30 pl-3">
+                        <p className="text-sm text-muted-foreground italic border-l-2 border-turquesa/30 pl-3">
                           {s.notas}
                         </p>
                       )}
@@ -214,7 +214,7 @@ const Admin = () => {
                           href={s.enlace_referencia}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 text-xs text-gold hover:text-gold/80 transition-colors underline decoration-gold/30"
+                          className="inline-flex items-center gap-1 text-xs text-turquesa hover:text-turquesa/80 transition-colors underline decoration-turquesa/30"
                         >
                           <ExternalLink className="w-3 h-3" />
                           Ver referencia

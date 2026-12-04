@@ -20,7 +20,7 @@ const GitHubIcon = () => (
 );
 
 const btnClass =
-  'w-full flex items-center justify-center gap-3 px-4 py-3 border border-hairline bg-background hover:bg-white/5 hover:border-gold/40 text-foreground text-sm font-medium transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed';
+  'w-full flex items-center justify-center gap-3 px-4 py-3 border border-hairline bg-background hover:bg-white/5 hover:border-turquesa/40 text-foreground text-sm font-medium transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed';
 
 interface AuthModalProps {
   isOpen: boolean;
@@ -55,7 +55,7 @@ export const AuthModal = ({ isOpen, onClose }: AuthModalProps) => {
         {/* Cabecera */}
         <div className="px-8 pt-8 pb-6 text-center border-b border-hairline">
           <span className="font-serif text-2xl font-semibold tracking-tight">
-            Cine<span className="text-gold">Cuba</span>
+            Cine<span className="text-turquesa">Cuba</span>
           </span>
           <DialogTitle className="font-serif text-lg font-medium text-foreground mt-4 mb-2">
             Accede a tu cuenta
@@ -82,7 +82,7 @@ export const AuthModal = ({ isOpen, onClose }: AuthModalProps) => {
         <div className="px-8 pb-7 text-center">
           <p className="text-xs text-muted-foreground font-light leading-relaxed">
             Al continuar aceptas nuestros{' '}
-            <Link to="/terminos" onClick={onClose} className="text-gold/70 hover:text-gold transition-colors">
+            <Link to="/terminos" onClick={onClose} className="text-turquesa/70 hover:text-turquesa transition-colors">
               términos de uso
             </Link>
             . La cuenta es opcional — el catálogo siempre es libre.

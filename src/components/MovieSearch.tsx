@@ -91,7 +91,7 @@ export const MovieSearch = ({ movies, onFilteredMovies }: MovieSearchProps) => {
           placeholder="Buscar por título, director o sinopsis..."
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
-          className="pl-12 pr-4 py-6 bg-secondary border-hairline text-foreground placeholder:text-muted-foreground focus:ring-1 focus:ring-gold focus:border-gold"
+          className="pl-12 pr-4 py-6 bg-secondary border-hairline text-foreground placeholder:text-muted-foreground focus:ring-1 focus:ring-turquesa focus:border-turquesa"
         />
         {searchQuery && (
           <button
@@ -107,7 +107,7 @@ export const MovieSearch = ({ movies, onFilteredMovies }: MovieSearchProps) => {
       <div className="flex flex-wrap items-center gap-4">
         {/* Genre Filter */}
         <Select value={selectedGenre} onValueChange={setSelectedGenre}>
-          <SelectTrigger className="w-full sm:w-[160px] bg-secondary border-hairline text-foreground focus:ring-1 focus:ring-gold">
+          <SelectTrigger className="w-full sm:w-[160px] bg-secondary border-hairline text-foreground focus:ring-1 focus:ring-turquesa">
             <SelectValue placeholder="Género" />
           </SelectTrigger>
           <SelectContent className="bg-card border-hairline">
@@ -128,7 +128,7 @@ export const MovieSearch = ({ movies, onFilteredMovies }: MovieSearchProps) => {
 
         {/* Year Filter */}
         <Select value={selectedYear} onValueChange={setSelectedYear}>
-          <SelectTrigger className="w-full sm:w-[140px] bg-secondary border-hairline text-foreground focus:ring-1 focus:ring-gold">
+          <SelectTrigger className="w-full sm:w-[140px] bg-secondary border-hairline text-foreground focus:ring-1 focus:ring-turquesa">
             <SelectValue placeholder="Año" />
           </SelectTrigger>
           <SelectContent className="bg-card border-hairline">
@@ -149,7 +149,7 @@ export const MovieSearch = ({ movies, onFilteredMovies }: MovieSearchProps) => {
 
         {/* Director Filter */}
         <Select value={selectedDirector} onValueChange={setSelectedDirector}>
-          <SelectTrigger className="w-full sm:w-[200px] bg-secondary border-hairline text-foreground focus:ring-1 focus:ring-gold">
+          <SelectTrigger className="w-full sm:w-[200px] bg-secondary border-hairline text-foreground focus:ring-1 focus:ring-turquesa">
             <SelectValue placeholder="Director" />
           </SelectTrigger>
           <SelectContent className="bg-card border-hairline">

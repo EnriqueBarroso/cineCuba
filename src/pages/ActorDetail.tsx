@@ -21,8 +21,8 @@ const ActorInitials = ({ name }: { name: string }) => {
     .slice(0, 2);
 
   return (
-    <div className="w-full h-full bg-gradient-to-br from-gold/20 to-background flex items-center justify-center">
-      <span className="font-serif text-6xl md:text-8xl text-gold/60">{initials}</span>
+    <div className="w-full h-full bg-gradient-to-br from-turquesa/20 to-background flex items-center justify-center">
+      <span className="font-serif text-6xl md:text-8xl text-turquesa/60">{initials}</span>
     </div>
   );
 };
@@ -60,19 +60,19 @@ const ActorFilmCard = ({
         >
           <Heart
             className={`w-4 h-4 transition-colors ${
-              isFavorite ? "fill-gold text-gold" : "text-foreground hover:text-gold"
+              isFavorite ? "fill-turquesa text-turquesa" : "text-foreground hover:text-turquesa"
             }`}
           />
         </button>
       </div>
 
       <div className="mt-4 space-y-1">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-gold transition-colors duration-300 line-clamp-1">
+        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
           {movie.title}
         </h3>
         <p className="text-sm text-muted-foreground">{movie.year}</p>
         {role && (
-          <p className="text-xs text-gold/70 truncate">como {role}</p>
+          <p className="text-xs text-turquesa/70 truncate">como {role}</p>
         )}
       </div>
     </article>
@@ -94,7 +94,7 @@ const ActorSagaCard = ({ saga, role }: { saga: Saga; role: string }) => (
         )}
         <div className="absolute inset-0 bg-background/0 group-hover:bg-background/20 transition-colors duration-300" />
         <div className="absolute bottom-3 right-3">
-          <span className="flex items-center gap-1 text-xs px-2 py-1 bg-black/70 backdrop-blur-sm text-gold border border-gold/20 rounded font-medium">
+          <span className="flex items-center gap-1 text-xs px-2 py-1 bg-black/70 backdrop-blur-sm text-turquesa border border-turquesa/20 rounded font-medium">
             <Layers className="w-3 h-3" />
             {saga.episodios.length} ep.
           </span>
@@ -102,11 +102,11 @@ const ActorSagaCard = ({ saga, role }: { saga: Saga; role: string }) => (
       </div>
 
       <div className="mt-4 space-y-1">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-gold transition-colors duration-300 line-clamp-1">
+        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
           {saga.title}
         </h3>
         <p className="text-sm text-muted-foreground">{saga.anioInicio}–{saga.anioFin}</p>
-        {role && <p className="text-xs text-gold/70 truncate">como {role}</p>}
+        {role && <p className="text-xs text-turquesa/70 truncate">como {role}</p>}
       </div>
     </article>
   </Link>
@@ -215,7 +215,7 @@ const ActorDetail = () => {
 
             <div className="space-y-8">
               <div className="space-y-4">
-                <span className="text-xs uppercase tracking-[0.2em] text-gold">
+                <span className="text-xs uppercase tracking-[0.2em] text-turquesa">
                   Actor
                 </span>
                 <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium">
@@ -274,14 +274,14 @@ const ActorDetail = () => {
               {actor.awards.length > 0 && (
                 <div className="space-y-4 border-t border-hairline pt-8">
                   <div className="flex items-center gap-2">
-                    <Award className="w-5 h-5 text-gold" />
+                    <Award className="w-5 h-5 text-turquesa" />
                     <h2 className="font-serif text-2xl">Premios y Reconocimientos</h2>
                   </div>
                   <ul className="space-y-2">
                     {actor.awards.map((award, index) => (
                       <li
                         key={index}
-                        className="text-muted-foreground pl-4 border-l-2 border-gold/30"
+                        className="text-muted-foreground pl-4 border-l-2 border-turquesa/30"
                       >
                         {award}
                       </li>
@@ -298,7 +298,7 @@ const ActorDetail = () => {
         <section className="py-16 lg:py-24 border-t border-hairline bg-secondary/5">
           <div className="container mx-auto px-6 lg:px-12">
             <div className="space-y-2 mb-12">
-              <span className="text-xs font-sans uppercase tracking-[0.2em] text-gold">
+              <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">
                 En nuestro catálogo
               </span>
               <h2 className="font-serif text-3xl md:text-4xl font-medium">
@@ -325,7 +325,7 @@ const ActorDetail = () => {
         <section className="py-16 lg:py-24 border-t border-hairline">
           <div className="container mx-auto px-6 lg:px-12">
             <div className="space-y-2 mb-12">
-              <span className="text-xs font-sans uppercase tracking-[0.2em] text-gold">
+              <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">
                 Series de cortometrajes
               </span>
               <h2 className="font-serif text-3xl md:text-4xl font-medium">

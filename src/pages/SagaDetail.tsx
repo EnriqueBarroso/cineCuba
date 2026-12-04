@@ -170,7 +170,7 @@ const SagaDetail = () => {
                       {g}
                     </span>
                   ))}
-                  <span className="text-xs uppercase tracking-wider px-3 py-1 border border-gold/20 text-gold/70 rounded-full">
+                  <span className="text-xs uppercase tracking-wider px-3 py-1 border border-turquesa/20 text-turquesa/70 rounded-full">
                     Saga
                   </span>
                 </div>
@@ -195,7 +195,7 @@ const SagaDetail = () => {
                     {directorObj ? (
                       <Link
                         to={`/director/${directorObj.id}`} state={{ from: { path: `/saga/${saga.id}`, label: saga.title } }}
-                        className="hover:text-gold transition-colors underline decoration-gold/50 hover:decoration-gold"
+                        className="hover:text-turquesa transition-colors underline decoration-turquesa/50 hover:decoration-turquesa"
                       >
                         {saga.director}
                       </Link>
@@ -211,7 +211,7 @@ const SagaDetail = () => {
                       <Link
                         key={related.id}
                         to={`/saga/${related.id}`}
-                        className="inline-flex items-center gap-1.5 text-xs px-3 py-1.5 bg-gold/10 border border-gold/30 text-gold rounded-full font-medium hover:bg-gold/20 transition-colors"
+                        className="inline-flex items-center gap-1.5 text-xs px-3 py-1.5 bg-turquesa/10 border border-turquesa/30 text-turquesa rounded-full font-medium hover:bg-turquesa/20 transition-colors"
                       >
                         <Layers className="w-3 h-3" />
                         Ver {related.label}
@@ -227,7 +227,7 @@ const SagaDetail = () => {
                   <Button
                     size="lg"
                     onClick={() => handleSelectEpisode(firstWithVideo)}
-                    className="bg-gold text-black hover:bg-gold/90 font-bold px-8 h-12 gap-2 text-base shadow-lg"
+                    className="bg-turquesa text-black hover:bg-turquesa/90 font-bold px-8 h-12 gap-2 text-base shadow-lg"
                   >
                     <Play className="w-5 h-5 fill-current" /> Ver primer episodio
                   </Button>
@@ -244,19 +244,19 @@ const SagaDetail = () => {
                   variant="outline"
                   size="lg"
                   className={`h-12 px-4 gap-2 text-base border-white/20 hover:bg-white/10 ${
-                    favorite ? "text-gold border-gold/50 bg-gold/10" : "text-white"
+                    favorite ? "text-turquesa border-turquesa/50 bg-turquesa/10" : "text-white"
                   }`}
                   aria-label={favorite ? `Quitar «${saga.title}» de favoritos` : `Añadir «${saga.title}» a favoritos`}
                   onClick={() => toggleFavorite(saga.id)}
                 >
-                  <Heart className={`w-5 h-5 ${favorite ? "fill-gold" : ""}`} />
+                  <Heart className={`w-5 h-5 ${favorite ? "fill-turquesa" : ""}`} />
                 </Button>
               </div>
 
               {/* SINOPSIS */}
               <div className="space-y-4 border-t border-white/10 pt-8">
                 <h2 className="font-serif text-2xl text-white">Sinopsis</h2>
-                <p className="text-gray-300 leading-relaxed text-lg font-light">
+                <p className="text-foreground/85 leading-relaxed text-lg font-light">
                   {saga.synopsis}
                 </p>
               </div>
@@ -264,20 +264,20 @@ const SagaDetail = () => {
               {/* MÉTRICAS */}
               <div className="grid sm:grid-cols-3 gap-4 border-t border-white/10 pt-8">
                 <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                  <p className="text-xs uppercase tracking-wider text-gold/80 mb-1">Episodios</p>
+                  <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Episodios</p>
                   <p className="text-white font-medium text-2xl font-serif">{saga.episodios.length}</p>
                 </div>
                 <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                  <p className="text-xs uppercase tracking-wider text-gold/80 mb-1">Período</p>
+                  <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Período</p>
                   <p className="text-white font-medium text-2xl font-serif">
                     {saga.anioFin - saga.anioInicio + 1} <span className="text-base font-sans text-muted-foreground">años</span>
                   </p>
                 </div>
                 <div className="p-4 bg-white/5 border border-white/5 rounded-sm">
-                  <p className="text-xs uppercase tracking-wider text-gold/80 mb-1">Estado</p>
+                  <p className="text-xs uppercase tracking-wider text-turquesa/80 mb-1">Estado</p>
                   <div className="flex items-center gap-2 mt-1">
-                    <CheckCircle className={`w-4 h-4 ${saga.estado === "completo" ? "text-green-400" : "text-gold"}`} />
-                    <span className={`font-medium capitalize ${saga.estado === "completo" ? "text-green-400" : "text-gold"}`}>
+                    <CheckCircle className={`w-4 h-4 ${saga.estado === "completo" ? "text-green-400" : "text-turquesa"}`} />
+                    <span className={`font-medium capitalize ${saga.estado === "completo" ? "text-green-400" : "text-turquesa"}`}>
                       {saga.estado}
                     </span>
                   </div>
@@ -287,7 +287,7 @@ const SagaDetail = () => {
               {/* EPISODIOS */}
               <div className="space-y-4 border-t border-white/10 pt-8">
                 <div className="flex items-center gap-3 mb-6">
-                  <Layers className="w-5 h-5 text-gold" />
+                  <Layers className="w-5 h-5 text-turquesa" />
                   <h2 className="font-serif text-2xl text-white">Episodios</h2>
                 </div>
 
@@ -301,7 +301,7 @@ const SagaDetail = () => {
                         key={ep.id}
                         className={`group flex items-start gap-4 p-4 rounded-sm border transition-all duration-200 ${
                           isActive
-                            ? "border-gold/40 bg-gold/8"
+                            ? "border-turquesa/40 bg-turquesa/8"
                             : "border-white/5 bg-white/3 hover:border-white/10 hover:bg-white/5"
                         }`}
                       >
@@ -309,7 +309,7 @@ const SagaDetail = () => {
                         <div
                           className={`shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold font-serif border ${
                             isActive
-                              ? "bg-gold/20 border-gold/40 text-gold"
+                              ? "bg-turquesa/20 border-turquesa/40 text-turquesa"
                               : "bg-white/5 border-white/10 text-muted-foreground"
                           }`}
                         >
@@ -319,7 +319,7 @@ const SagaDetail = () => {
                         {/* Info */}
                         <div className="flex-1 min-w-0 space-y-1">
                           <div className="flex items-center gap-2 flex-wrap">
-                            <h3 className={`font-medium text-sm ${isActive ? "text-gold" : "text-white"}`}>
+                            <h3 className={`font-medium text-sm ${isActive ? "text-turquesa" : "text-white"}`}>
                               {ep.titulo}
                             </h3>
                             <span className="text-xs text-muted-foreground">{ep.anio}</span>
@@ -330,7 +330,7 @@ const SagaDetail = () => {
                               </span>
                             )}
                             {isActive && (
-                              <span className="text-xs px-2 py-0.5 rounded-full bg-gold/15 text-gold border border-gold/30 font-medium">
+                              <span className="text-xs px-2 py-0.5 rounded-full bg-turquesa/15 text-turquesa border border-turquesa/30 font-medium">
                                 Reproduciendo
                               </span>
                             )}
@@ -349,8 +349,8 @@ const SagaDetail = () => {
                               onClick={() => handleSelectEpisode(ep)}
                               className={`flex items-center gap-1.5 px-3 py-1.5 rounded-sm text-xs font-medium border transition-all duration-200 ${
                                 isActive
-                                  ? "bg-gold text-black border-gold cursor-default"
-                                  : "border-white/20 text-muted-foreground hover:border-gold/40 hover:text-gold hover:bg-gold/5"
+                                  ? "bg-turquesa text-black border-turquesa cursor-default"
+                                  : "border-white/20 text-muted-foreground hover:border-turquesa/40 hover:text-turquesa hover:bg-turquesa/5"
                               }`}
                             >
                               <Play className={`w-3 h-3 ${isActive ? "fill-black" : ""}`} />
@@ -372,10 +372,10 @@ const SagaDetail = () => {
               {/* FICHA TÉCNICA */}
               <div className="grid sm:grid-cols-2 gap-6 border-t border-white/10 pt-8">
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-gold/80">Director</span>
+                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Director</span>
                   <p className="text-white font-medium">
                     {directorObj ? (
-                      <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/saga/${saga.id}`, label: saga.title } }} className="hover:text-gold transition-colors">
+                      <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/saga/${saga.id}`, label: saga.title } }} className="hover:text-turquesa transition-colors">
                         {saga.director}
                       </Link>
                     ) : (
@@ -384,15 +384,15 @@ const SagaDetail = () => {
                   </p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-gold/80">Años</span>
+                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Años</span>
                   <p className="text-white font-medium">{saga.anioInicio}–{saga.anioFin}</p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-gold/80">Género</span>
+                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Género</span>
                   <p className="text-white font-medium">{saga.genre.join(", ")}</p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-gold/80">Formato</span>
+                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Formato</span>
                   <p className="text-white font-medium">Saga de cortometrajes</p>
                 </div>
               </div>
@@ -401,7 +401,7 @@ const SagaDetail = () => {
               {saga.cast && saga.cast.length > 0 && (
                 <div className="space-y-6 border-t border-white/10 pt-8">
                   <div className="flex items-center gap-3">
-                    <Users className="w-5 h-5 text-gold" />
+                    <Users className="w-5 h-5 text-turquesa" />
                     <h2 className="font-serif text-2xl text-white">Elenco</h2>
                   </div>
                   <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -409,12 +409,12 @@ const SagaDetail = () => {
                       const actorObj = getActorProfileByName(member.name);
                       const inner = (
                         <>
-                          <div className="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center shrink-0 text-gold font-serif font-bold">
+                          <div className="w-10 h-10 bg-turquesa/20 rounded-full flex items-center justify-center shrink-0 text-turquesa font-serif font-bold">
                             {member.name.charAt(0)}
                           </div>
                           <div className="min-w-0">
-                            <p className={`font-medium truncate text-sm ${actorObj ? "text-gold" : "text-white"}`}>{member.name}</p>
-                            <p className="text-xs text-gray-400 truncate">{member.role}</p>
+                            <p className={`font-medium truncate text-sm ${actorObj ? "text-turquesa" : "text-white"}`}>{member.name}</p>
+                            <p className="text-xs text-muted-foreground truncate">{member.role}</p>
                           </div>
                         </>
                       );
@@ -423,7 +423,7 @@ const SagaDetail = () => {
                           key={i}
                           to={`/actor/${actorObj.id}`}
                           state={{ from: { path: `/saga/${saga.id}`, label: saga.title } }}
-                          className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-sm hover:border-gold/30 transition-colors"
+                          className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-sm hover:border-turquesa/30 transition-colors"
                         >
                           {inner}
                         </Link>
@@ -441,19 +441,19 @@ const SagaDetail = () => {
               {saga.awards && saga.awards.length > 0 && (
                 <div className="space-y-6 border-t border-white/10 pt-8">
                   <div className="flex items-center gap-3">
-                    <Award className="w-5 h-5 text-gold" />
+                    <Award className="w-5 h-5 text-turquesa" />
                     <h2 className="font-serif text-2xl text-white">Premios y Reconocimientos</h2>
                   </div>
                   <div className="grid gap-3">
                     {saga.awards.map((award, i) => (
                       <div
                         key={i}
-                        className="flex items-start gap-4 p-4 bg-white/5 border border-white/5 rounded-sm hover:border-gold/30 transition-colors"
+                        className="flex items-start gap-4 p-4 bg-white/5 border border-white/5 rounded-sm hover:border-turquesa/30 transition-colors"
                       >
-                        <Award className="w-5 h-5 text-gold mt-0.5 shrink-0" />
+                        <Award className="w-5 h-5 text-turquesa mt-0.5 shrink-0" />
                         <div>
                           <p className="font-medium text-white">{award.name}</p>
-                          <p className="text-sm text-gray-400">{award.category} ({award.year})</p>
+                          <p className="text-sm text-muted-foreground">{award.category} ({award.year})</p>
                         </div>
                       </div>
                     ))}

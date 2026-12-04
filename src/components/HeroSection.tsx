@@ -71,7 +71,7 @@ export const HeroSection = () => {
     <div className="relative w-full overflow-hidden bg-background text-white lg:min-h-screen">
       {/* Glow dorado sutil, centrado en el lado izquierdo */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-1/2 left-0 -translate-x-1/3 -translate-y-1/2 w-[700px] h-[700px] bg-gold/10 blur-[150px] rounded-full" />
+        <div className="absolute top-1/2 left-0 -translate-x-1/3 -translate-y-1/2 w-[700px] h-[700px] bg-turquesa/10 blur-[150px] rounded-full" />
       </div>
 
       {/* En la primera carga la diapositiva 0 nace en su estado final (visible en el prerender y sin error de hidratación);
@@ -114,7 +114,7 @@ export const HeroSection = () => {
               className="relative z-10 w-full lg:w-[55%] space-y-6"
             >
               <div className="flex items-center gap-3">
-                <span className="px-3 py-1 bg-gold text-black text-xs font-bold uppercase tracking-wider rounded-sm">
+                <span className="px-3 py-1 bg-turquesa text-black text-xs font-bold uppercase tracking-wider rounded-sm">
                   {movie.badge}
                 </span>
                 <span className="text-white/80 text-sm font-medium border px-2 py-0.5 rounded border-white/20">
@@ -126,7 +126,7 @@ export const HeroSection = () => {
                 {title}
               </h2>
 
-              <p className="text-lg md:text-xl text-gray-200 line-clamp-3 md:line-clamp-none max-w-xl font-light leading-relaxed drop-shadow-md">
+              <p className="text-lg md:text-xl text-foreground/90 line-clamp-3 md:line-clamp-none max-w-xl font-light leading-relaxed drop-shadow-md">
                 {movie.description}
               </p>
 
@@ -199,7 +199,7 @@ export const HeroSection = () => {
             key={idx}
             onClick={() => setCurrentIndex(idx)}
             className={`h-1.5 rounded-full transition-all duration-300 ${
-              idx === currentIndex ? "w-8 bg-gold" : "w-2 bg-white/40 hover:bg-white/60"
+              idx === currentIndex ? "w-8 bg-turquesa" : "w-2 bg-white/40 hover:bg-white/60"
             }`}
           />
         ))}

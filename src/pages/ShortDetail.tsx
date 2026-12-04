@@ -118,7 +118,7 @@ const ShortDetail = () => {
                   <div className="flex items-center gap-2">
                     <Users className="w-4 h-4" />
                     {directorObj ? (
-                      <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/corto/${short.id}`, label: short.title } }} className="hover:text-gold transition-colors underline decoration-gold/50 hover:decoration-gold">
+                      <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/corto/${short.id}`, label: short.title } }} className="hover:text-turquesa transition-colors underline decoration-turquesa/50 hover:decoration-turquesa">
                         {directorLabel(short.director)}
                       </Link>
                     ) : (
@@ -131,7 +131,7 @@ const ShortDetail = () => {
               {/* BOTONES */}
               <div className="flex flex-wrap gap-4">
                 {short.videoUrl ? (
-                  <Button size="lg" className="bg-gold text-black hover:bg-gold/90 font-bold px-8 h-12 gap-2 text-base shadow-lg">
+                  <Button size="lg" className="bg-turquesa text-black hover:bg-turquesa/90 font-bold px-8 h-12 gap-2 text-base shadow-lg">
                     <Play className="w-5 h-5 fill-current" /> Ver Corto
                   </Button>
                 ) : (
@@ -142,47 +142,47 @@ const ShortDetail = () => {
                 <Button
                   variant="outline"
                   size="lg"
-                  className={`h-12 px-4 gap-2 text-base border-white/20 hover:bg-white/10 ${favorite ? 'text-gold border-gold/50 bg-gold/10' : 'text-white'}`}
+                  className={`h-12 px-4 gap-2 text-base border-white/20 hover:bg-white/10 ${favorite ? 'text-turquesa border-turquesa/50 bg-turquesa/10' : 'text-white'}`}
                   aria-label={favorite ? `Quitar «${short.title}» de favoritos` : `Añadir «${short.title}» a favoritos`}
                   onClick={() => toggleFavorite(short.id)}
                 >
-                  <Heart className={`w-5 h-5 ${favorite ? 'fill-gold' : ''}`} />
+                  <Heart className={`w-5 h-5 ${favorite ? 'fill-turquesa' : ''}`} />
                 </Button>
               </div>
 
               {/* SINOPSIS */}
               <div className="space-y-4 border-t border-white/10 pt-8">
                 <h2 className="font-serif text-2xl text-white">Sinopsis</h2>
-                <p className="text-gray-300 leading-relaxed text-lg font-light">{short.synopsis}</p>
+                <p className="text-foreground/85 leading-relaxed text-lg font-light">{short.synopsis}</p>
               </div>
 
               {/* FICHA TÉCNICA */}
               <div className="grid sm:grid-cols-2 gap-6 border-t border-white/10 pt-8">
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-gold/80">Director</span>
+                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Director</span>
                   <p className="text-white font-medium">
                     {directorObj ? (
-                      <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/corto/${short.id}`, label: short.title } }} className="hover:text-gold transition-colors">
+                      <Link to={`/director/${directorObj.id}`} state={{ from: { path: `/corto/${short.id}`, label: short.title } }} className="hover:text-turquesa transition-colors">
                         {directorLabel(short.director)}
                       </Link>
                     ) : directorLabel(short.director)}
                   </p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-gold/80">Año</span>
+                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Año</span>
                   <p className="text-white font-medium">{short.year}</p>
                 </div>
                 {short.duracionMinutos && (
                   <div className="space-y-1">
-                    <span className="text-xs uppercase tracking-wider text-gold/80">Duración</span>
+                    <span className="text-xs uppercase tracking-wider text-turquesa/80">Duración</span>
                     <p className="text-white font-medium flex items-center gap-2">
-                      <Clock className="w-4 h-4 text-gold/60" />
+                      <Clock className="w-4 h-4 text-turquesa/60" />
                       {short.duracionMinutos} minutos
                     </p>
                   </div>
                 )}
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-gold/80">Formato</span>
+                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Formato</span>
                   <p className="text-white font-medium">Cortometraje</p>
                 </div>
               </div>
@@ -191,16 +191,16 @@ const ShortDetail = () => {
               {short.awards && short.awards.length > 0 && (
                 <div className="space-y-6 border-t border-white/10 pt-8">
                   <div className="flex items-center gap-3">
-                    <Award className="w-5 h-5 text-gold" />
+                    <Award className="w-5 h-5 text-turquesa" />
                     <h2 className="font-serif text-2xl text-white">Premios y Reconocimientos</h2>
                   </div>
                   <div className="grid gap-3">
                     {short.awards.map((award, i) => (
-                      <div key={i} className="flex items-start gap-4 p-4 bg-white/5 border border-white/5 rounded-sm hover:border-gold/30 transition-colors">
-                        <Award className="w-5 h-5 text-gold mt-0.5 shrink-0" />
+                      <div key={i} className="flex items-start gap-4 p-4 bg-white/5 border border-white/5 rounded-sm hover:border-turquesa/30 transition-colors">
+                        <Award className="w-5 h-5 text-turquesa mt-0.5 shrink-0" />
                         <div>
                           <p className="font-medium text-white">{award.name}</p>
-                          <p className="text-sm text-gray-400">{award.category} ({award.year})</p>
+                          <p className="text-sm text-muted-foreground">{award.category} ({award.year})</p>
                         </div>
                       </div>
                     ))}
@@ -212,18 +212,18 @@ const ShortDetail = () => {
               {short.cast && short.cast.length > 0 && (
                 <div className="space-y-6 border-t border-white/10 pt-8">
                   <div className="flex items-center gap-3">
-                    <Users className="w-5 h-5 text-gold" />
+                    <Users className="w-5 h-5 text-turquesa" />
                     <h2 className="font-serif text-2xl text-white">Elenco</h2>
                   </div>
                   <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
                     {short.cast.map((member, i) => (
                       <div key={i} className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-sm">
-                        <div className="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center shrink-0 text-gold font-serif font-bold">
+                        <div className="w-10 h-10 bg-turquesa/20 rounded-full flex items-center justify-center shrink-0 text-turquesa font-serif font-bold">
                           {member.name.charAt(0)}
                         </div>
                         <div className="min-w-0">
                           <p className="font-medium text-white truncate">{member.name}</p>
-                          <p className="text-sm text-gray-400 truncate">{member.role}</p>
+                          <p className="text-sm text-muted-foreground truncate">{member.role}</p>
                         </div>
                       </div>
                     ))}

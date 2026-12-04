@@ -22,7 +22,7 @@ const EraDetail = () => {
         <main className="pt-32 pb-20">
           <div className="container mx-auto px-6 lg:px-12 text-center">
             <h1 className="font-serif text-4xl text-foreground mb-4">Época no encontrada</h1>
-            <Link to="/epocas" className="text-gold hover:text-gold/80 transition-colors">
+            <Link to="/epocas" className="text-turquesa hover:text-turquesa/80 transition-colors">
               ← Volver a Épocas
             </Link>
           </div>
@@ -56,7 +56,7 @@ const EraDetail = () => {
           <div className="container mx-auto px-6 lg:px-12">
             <Link 
               to="/epocas" 
-              className="inline-flex items-center gap-2 text-muted-foreground hover:text-gold transition-colors mb-8"
+              className="inline-flex items-center gap-2 text-muted-foreground hover:text-turquesa transition-colors mb-8"
             >
               <ArrowLeft className="w-4 h-4" />
               Volver a Épocas
@@ -68,8 +68,8 @@ const EraDetail = () => {
               transition={{ delay: 0.2 }}
             >
               <div className="flex items-center gap-3 mb-4">
-                <Calendar className="w-5 h-5 text-gold" />
-                <span className="text-gold font-medium">{era.period}</span>
+                <Calendar className="w-5 h-5 text-turquesa" />
+                <span className="text-turquesa font-medium">{era.period}</span>
               </div>
               
               <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground mb-6">
@@ -94,7 +94,7 @@ const EraDetail = () => {
                 transition={{ delay: 0.3 }}
               >
                 <h2 className="font-serif text-2xl text-foreground mb-4 flex items-center gap-3">
-                  <Film className="w-6 h-6 text-gold" />
+                  <Film className="w-6 h-6 text-turquesa" />
                   Panorama General
                 </h2>
                 <p className="text-muted-foreground leading-relaxed text-lg">
@@ -124,7 +124,7 @@ const EraDetail = () => {
                 transition={{ delay: 0.5 }}
               >
                 <h2 className="font-serif text-2xl text-foreground mb-6 flex items-center gap-3">
-                  <Sparkles className="w-6 h-6 text-gold" />
+                  <Sparkles className="w-6 h-6 text-turquesa" />
                   Características
                 </h2>
                 <ul className="grid md:grid-cols-2 gap-3">
@@ -133,7 +133,7 @@ const EraDetail = () => {
                       key={index}
                       className="flex items-start gap-3 bg-card border border-hairline rounded-lg p-4"
                     >
-                      <span className="w-2 h-2 rounded-full bg-gold mt-2 shrink-0" />
+                      <span className="w-2 h-2 rounded-full bg-turquesa mt-2 shrink-0" />
                       <span className="text-muted-foreground">{char}</span>
                     </li>
                   ))}
@@ -155,7 +155,7 @@ const EraDetail = () => {
                       <Link
                         key={movie!.id}
                         to={`/pelicula/${movie!.id}`}
-                        className="group bg-card border border-hairline rounded-lg overflow-hidden hover:border-gold/50 transition-all duration-300"
+                        className="group bg-card border border-hairline rounded-lg overflow-hidden hover:border-turquesa/50 transition-all duration-300"
                       >
                         <div className="aspect-[2/3] overflow-hidden">
                           <img 
@@ -165,7 +165,7 @@ const EraDetail = () => {
                           />
                         </div>
                         <div className="p-4">
-                          <h3 className="font-serif text-lg text-foreground group-hover:text-gold transition-colors">
+                          <h3 className="font-serif text-lg text-foreground group-hover:text-turquesa transition-colors">
                             {movie!.title}
                           </h3>
                           <p className="text-sm text-muted-foreground mt-1">
@@ -189,7 +189,7 @@ const EraDetail = () => {
                 className="bg-card border border-hairline rounded-lg p-6"
               >
                 <h3 className="font-serif text-xl text-foreground mb-4 flex items-center gap-2">
-                  <Users className="w-5 h-5 text-gold" />
+                  <Users className="w-5 h-5 text-turquesa" />
                   Figuras Clave
                 </h3>
                 <ul className="space-y-3">
@@ -218,7 +218,7 @@ const EraDetail = () => {
                   {prevEra && (
                     <Link
                       to={`/epoca/${prevEra.id}`}
-                      className="flex items-center gap-3 text-muted-foreground hover:text-gold transition-colors group"
+                      className="flex items-center gap-3 text-muted-foreground hover:text-turquesa transition-colors group"
                     >
                       <ChevronLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
                       <div>
@@ -230,7 +230,7 @@ const EraDetail = () => {
                   {nextEra && (
                     <Link
                       to={`/epoca/${nextEra.id}`}
-                      className="flex items-center justify-end gap-3 text-muted-foreground hover:text-gold transition-colors group text-right"
+                      className="flex items-center justify-end gap-3 text-muted-foreground hover:text-turquesa transition-colors group text-right"
                     >
                       <div>
                         <span className="text-xs uppercase tracking-wider opacity-60">Siguiente</span>

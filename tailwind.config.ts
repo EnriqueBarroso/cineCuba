@@ -15,10 +15,22 @@ export default {
     },
     extend: {
       fontFamily: {
-        serif: ["Playfair Display", "Georgia", "serif"],
-        sans: ["Inter", "system-ui", "sans-serif"],
+        // Titulares editoriales (H1 del hero, títulos de sección y de ficha)
+        serif: ["Fraunces", "Georgia", "serif"],
+        // Navegación, textos, chips, botones y fichas
+        sans: ["Inter", "system-ui", "-apple-system", "Segoe UI", "sans-serif"],
       },
       colors: {
+        // Paleta "Cine en movimiento": los valores viven en src/index.css (:root).
+        noche: "hsl(var(--noche))",
+        petroleo: "hsl(var(--petroleo))",
+        turquesa: "hsl(var(--turquesa))",
+        marfil: "hsl(var(--marfil))",
+        coral: "hsl(var(--coral))",
+        // white/black de Tailwind se reasignan a marfil/noche: así ningún blanco puro ni negro
+        // puro se cuela en la web (text-white, bg-black/70, border-white/10…).
+        white: "hsl(var(--marfil))",
+        black: "hsl(var(--noche))",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -51,10 +63,6 @@ export default {
         card: {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
-        },
-        gold: {
-          DEFAULT: "hsl(var(--gold))",
-          muted: "hsl(var(--gold-muted))",
         },
         hairline: "hsl(var(--hairline))",
       },

@@ -32,7 +32,7 @@ const GenreDetail = () => {
         <div className="container mx-auto px-6 lg:px-12 pb-8">
           <Link
             to="/generos"
-            className="inline-flex items-center gap-2 text-muted-foreground hover:text-gold transition-colors mb-6"
+            className="inline-flex items-center gap-2 text-muted-foreground hover:text-turquesa transition-colors mb-6"
           >
             <ArrowLeft className="w-4 h-4" />
             Volver a Géneros

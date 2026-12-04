@@ -34,7 +34,7 @@ const ShortCard = ({ short }: { short: Movie }) => (
         )}
       </div>
       <div className="mt-3 space-y-1">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-gold transition-colors duration-300 line-clamp-1">
+        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
           {short.title}
         </h3>
         <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -66,14 +66,14 @@ const SagaCard = ({ saga }: { saga: Saga }) => (
         )}
         <div className="absolute inset-0 bg-background/0 group-hover:bg-background/10 transition-colors duration-300 pointer-events-none" />
         <div className="absolute bottom-3 right-3">
-          <span className="flex items-center gap-1 text-xs px-2 py-1 bg-black/70 backdrop-blur-sm text-gold border border-gold/20 rounded font-medium">
+          <span className="flex items-center gap-1 text-xs px-2 py-1 bg-black/70 backdrop-blur-sm text-turquesa border border-turquesa/20 rounded font-medium">
             <Layers className="w-3 h-3" />
             {saga.episodios.length} ep.
           </span>
         </div>
       </div>
       <div className="mt-3 space-y-1">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-gold transition-colors duration-300 line-clamp-1">
+        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
           {saga.title}
         </h3>
         <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -97,7 +97,7 @@ const Shorts = () => (
       <div className="container mx-auto px-6 lg:px-12">
 
         <div className="mb-12">
-          <span className="text-xs font-sans uppercase tracking-[0.2em] text-gold">Formato Corto</span>
+          <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">Formato Corto</span>
           <h1 className="font-serif text-4xl md:text-5xl font-medium mt-2">Cortos</h1>
           <p className="text-muted-foreground mt-3 text-sm max-w-md leading-relaxed">
             Cortometrajes del cine cubano. Obras breves, mirada profunda.
@@ -108,7 +108,7 @@ const Shorts = () => (
         {sagas.filter(s => s.tipo !== 'serial').length > 0 && (
           <div className="mb-16">
             <div className="flex items-center gap-3 mb-6">
-              <Layers className="w-4 h-4 text-gold" />
+              <Layers className="w-4 h-4 text-turquesa" />
               <h2 className="font-serif text-xl text-white">Sagas</h2>
               <span className="text-xs text-muted-foreground">Series de cortometrajes</span>
             </div>
@@ -127,7 +127,7 @@ const Shorts = () => (
           <div>
             {sagas.length > 0 && (
               <div className="flex items-center gap-3 mb-6">
-                <Film className="w-4 h-4 text-gold" />
+                <Film className="w-4 h-4 text-turquesa" />
                 <h2 className="font-serif text-xl text-white">Cortometrajes</h2>
               </div>
             )}
@@ -143,8 +143,8 @@ const Shorts = () => (
 
         {shorts.length === 0 && sagas.filter(s => s.tipo !== 'serial').length === 0 && (
           <div className="flex flex-col items-center justify-center py-32 text-center">
-            <div className="w-20 h-20 rounded-full bg-gold/10 flex items-center justify-center mb-6">
-              <Film className="w-8 h-8 text-gold/30" />
+            <div className="w-20 h-20 rounded-full bg-turquesa/10 flex items-center justify-center mb-6">
+              <Film className="w-8 h-8 text-turquesa/30" />
             </div>
             <h2 className="font-serif text-2xl font-medium mb-3">Próximamente</h2>
             <p className="text-muted-foreground text-sm max-w-sm">El catálogo de cortometrajes está en preparación.</p>

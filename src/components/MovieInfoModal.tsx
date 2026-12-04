@@ -77,9 +77,9 @@ interface MovieInfoModalProps {
 
 const chipClass = "inline-flex items-center rounded-full border px-3 py-1 text-xs uppercase tracking-wider";
 const closeIconClass =
-  "absolute right-3 top-3 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold";
+  "absolute right-3 top-3 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-turquesa";
 
-const footerClass = "shrink-0 border-t border-white/10 bg-zinc-900";
+const footerClass = "shrink-0 border-t border-white/10 bg-card";
 
 const InfoBody = ({
   info,
@@ -101,7 +101,7 @@ const InfoBody = ({
 
     <div className="min-w-0 flex-1 space-y-5">
       <div className="space-y-3 pr-10">
-        <Title className="font-serif text-3xl font-medium leading-tight text-white md:text-4xl">{info.title}</Title>
+        <Title className="font-serif text-3xl font-semibold leading-tight text-white md:text-4xl">{info.title}</Title>
         <div className="flex flex-wrap gap-2">
           <span className={`${chipClass} border-white/15 text-white/80`}>{info.year}</span>
           {info.duration?.trim() && <span className={`${chipClass} border-white/15 text-white/80`}>{info.duration}</span>}
@@ -111,7 +111,7 @@ const InfoBody = ({
             </span>
           )}
           {info.genre?.map((g) => (
-            <span key={g} className={`${chipClass} border-gold/40 text-gold`}>
+            <span key={g} className={`${chipClass} border-turquesa/40 text-turquesa`}>
               {g}
             </span>
           ))}
@@ -120,20 +120,20 @@ const InfoBody = ({
 
       {info.director?.trim() && (
         <p className="text-sm text-white/80">
-          <span className="mr-2 text-xs font-medium uppercase tracking-widest text-gold">Dirección</span>
+          <span className="mr-2 text-xs font-medium uppercase tracking-widest text-turquesa">Dirección</span>
           {info.director}
         </p>
       )}
 
       {info.cast && info.cast.length > 0 && (
         <p className="text-sm text-white/80">
-          <span className="mr-2 text-xs font-medium uppercase tracking-widest text-gold">Reparto</span>
+          <span className="mr-2 text-xs font-medium uppercase tracking-widest text-turquesa">Reparto</span>
           {info.cast.join(", ")}
         </p>
       )}
 
       {info.synopsis?.trim() && (
-        <Description className="text-base font-light leading-relaxed text-gray-200">{info.synopsis}</Description>
+        <Description className="text-base font-light leading-relaxed text-foreground/90">{info.synopsis}</Description>
       )}
     </div>
   </div>
@@ -153,16 +153,16 @@ const InfoFooter = ({
 }) => (
   <div className={`${footerClass} ${className}`}>
     <div className="flex flex-wrap gap-3">
-      <Button asChild size="lg" className="h-11 gap-2 bg-white px-8 text-base font-bold text-black hover:bg-gray-200">
+      <Button asChild variant="cta" size="lg" className="h-11 gap-2 px-8 text-base">
         <Link to={info.href} onClick={onNavigate}>
-          <Play className="h-5 w-5 fill-black" /> Ver Ahora
+          <Play className="h-5 w-5 fill-current" aria-hidden="true" /> Ver Ahora
         </Link>
       </Button>
       <Close asChild>
         <Button
-          variant="outline"
+          variant="outlineLight"
           size="lg"
-          className="h-11 border-white/30 bg-white/10 px-8 text-base text-white hover:bg-white/20 hover:text-white"
+          className="h-11 px-8 text-base"
         >
           Cerrar
         </Button>
@@ -190,7 +190,7 @@ export const MovieInfoModal = ({ open, onOpenChange, info, returnFocusRef }: Mov
       <Drawer open={open} onOpenChange={onOpenChange}>
         <DrawerContent
           onCloseAutoFocus={returnFocus}
-          className="max-h-[92vh] rounded-t-2xl border-white/10 bg-zinc-900 text-white"
+          className="max-h-[92vh] rounded-t-2xl border-white/10 bg-card text-white"
         >
           <div className="relative flex min-h-0 flex-1 flex-col">
             <DrawerClose className={closeIconClass} aria-label="Cerrar">
@@ -222,7 +222,7 @@ export const MovieInfoModal = ({ open, onOpenChange, info, returnFocusRef }: Mov
         <DialogOverlay />
         <DialogPrimitive.Content
           onCloseAutoFocus={returnFocus}
-          className="fixed left-[50%] top-[50%] z-50 w-[calc(100%-2rem)] max-w-3xl translate-x-[-50%] translate-y-[-50%] overflow-hidden rounded-2xl border border-white/10 bg-zinc-900 text-white shadow-2xl duration-200 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[state=closed]:slide-out-to-left-1/2 data-[state=closed]:slide-out-to-top-[48%] data-[state=open]:slide-in-from-left-1/2 data-[state=open]:slide-in-from-top-[48%]"
+          className="fixed left-[50%] top-[50%] z-50 w-[calc(100%-2rem)] max-w-3xl translate-x-[-50%] translate-y-[-50%] overflow-hidden rounded-2xl border border-white/10 bg-card text-white shadow-2xl duration-200 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[state=closed]:slide-out-to-left-1/2 data-[state=closed]:slide-out-to-top-[48%] data-[state=open]:slide-in-from-left-1/2 data-[state=open]:slide-in-from-top-[48%]"
         >
           <div className="relative flex max-h-[85vh] flex-col">
             <DialogClose className={closeIconClass} aria-label="Cerrar">

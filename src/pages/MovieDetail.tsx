@@ -45,13 +45,13 @@ const RelatedMovieCard = ({
           >
             <Heart 
               className={`w-4 h-4 transition-colors ${
-                isFavorite ? 'fill-gold text-gold' : 'text-foreground hover:text-gold'
+                isFavorite ? 'fill-turquesa text-turquesa' : 'text-foreground hover:text-turquesa'
               }`} 
             />
           </button>
         </div>
         <div className="mt-4 space-y-1">
-          <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-gold transition-colors duration-300">
+          <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300">
             {movie.title}
           </h3>
           <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -120,7 +120,7 @@ const MovieDetail = () => {
     }
   };
 
-  if (loading) return <div className="min-h-screen bg-black flex items-center justify-center text-gold">Cargando...</div>;
+  if (loading) return <div className="min-h-screen bg-black flex items-center justify-center text-turquesa">Cargando...</div>;
   if (!movie) return null;
 
   const favorite = isFavorite(movie.id);
@@ -209,7 +209,7 @@ const MovieDetail = () => {
                       key={g}
                       to={`/genero/${genreSlug(g)}`}
                       aria-label={`Ver películas de ${g}`}
-                      className="text-xs uppercase tracking-wider px-3 py-1 border border-white/10 text-muted-foreground rounded-full transition-colors hover:text-gold hover:border-gold/50 focus-visible:outline-none focus-visible:text-gold focus-visible:border-gold"
+                      className="text-xs uppercase tracking-wider px-3 py-1 border border-white/10 text-muted-foreground rounded-full transition-colors hover:text-turquesa hover:border-turquesa/50 focus-visible:outline-none focus-visible:text-turquesa focus-visible:border-turquesa"
                     >
                       {g}
                     </Link>
@@ -233,7 +233,7 @@ const MovieDetail = () => {
                       <DirectorNames
                         director={movie.director}
                         from={{ path: `/pelicula/${movie.id}`, label: movie.title }}
-                        linkClassName="hover:text-gold transition-colors underline decoration-gold/50 hover:decoration-gold"
+                        linkClassName="hover:text-turquesa transition-colors underline decoration-turquesa/50 hover:decoration-turquesa"
                       />
                     </span>
                   </div>
@@ -243,7 +243,7 @@ const MovieDetail = () => {
               {/* BOTONES */}
               <div className="flex flex-wrap gap-4">
                 {movie.videoUrl ? (
-                  <Button size="lg" className="font-bold px-8 h-12 gap-2 text-base shadow-lg bg-gold text-black hover:bg-gold/90" onClick={scrollToPlayer}>
+                  <Button size="lg" className="font-bold px-8 h-12 gap-2 text-base shadow-lg bg-turquesa text-black hover:bg-turquesa/90" onClick={scrollToPlayer}>
                     <Play className="w-5 h-5 fill-current" /> Ver Película
                   </Button>
                 ) : (
@@ -251,31 +251,31 @@ const MovieDetail = () => {
                     <Film className="w-5 h-5" /> Próximamente
                   </Button>
                 )}
-                <Button variant="outline" size="lg" className={`h-12 px-4 gap-2 text-base border-white/20 hover:bg-white/10 ${favorite ? 'text-gold border-gold/50 bg-gold/10' : 'text-white'}`} aria-label={favorite ? `Quitar «${movie.title}» de favoritos` : `Añadir «${movie.title}» a favoritos`} onClick={() => toggleFavorite(movie.id)}>
-                  <Heart className={`w-5 h-5 ${favorite ? 'fill-gold' : ''}`} />
+                <Button variant="outline" size="lg" className={`h-12 px-4 gap-2 text-base border-white/20 hover:bg-white/10 ${favorite ? 'text-turquesa border-turquesa/50 bg-turquesa/10' : 'text-white'}`} aria-label={favorite ? `Quitar «${movie.title}» de favoritos` : `Añadir «${movie.title}» a favoritos`} onClick={() => toggleFavorite(movie.id)}>
+                  <Heart className={`w-5 h-5 ${favorite ? 'fill-turquesa' : ''}`} />
                 </Button>
               </div>
 
               {/* SINOPSIS */}
               <div className="space-y-4 border-t border-white/10 pt-8">
                 <h2 className="font-serif text-2xl text-white">Sinopsis</h2>
-                <p className="text-gray-300 leading-relaxed text-lg font-light">{movie.synopsis}</p>
+                <p className="text-foreground/85 leading-relaxed text-lg font-light">{movie.synopsis}</p>
               </div>
               
               {/* 3. CAMBIO AQUÍ: Ficha Técnica con enlace al director */}
               <div className="grid sm:grid-cols-2 gap-6 border-t border-white/10 pt-8">
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-gold/80">Director</span>
+                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Director</span>
                   <p className="text-white font-medium">
                     <DirectorNames
                       director={movie.director}
                       from={{ path: `/pelicula/${movie.id}`, label: movie.title }}
-                      linkClassName="hover:text-gold transition-colors"
+                      linkClassName="hover:text-turquesa transition-colors"
                     />
                   </p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs uppercase tracking-wider text-gold/80">Año</span>
+                  <span className="text-xs uppercase tracking-wider text-turquesa/80">Año</span>
                   <p className="text-white font-medium">{movie.year}</p>
                 </div>
               </div>
@@ -284,19 +284,19 @@ const MovieDetail = () => {
               {movie.awards && movie.awards.length > 0 && (
                 <div className="space-y-6 border-t border-white/10 pt-8">
                   <div className="flex items-center gap-3">
-                    <Award className="w-5 h-5 text-gold" />
+                    <Award className="w-5 h-5 text-turquesa" />
                     <h2 className="font-serif text-2xl text-white">Premios y Reconocimientos</h2>
                   </div>
                   <div className="grid gap-3">
                     {movie.awards.map((award, index) => (
                       <div 
                         key={index}
-                        className="flex items-start gap-4 p-4 bg-white/5 border border-white/5 rounded-sm hover:border-gold/30 transition-colors"
+                        className="flex items-start gap-4 p-4 bg-white/5 border border-white/5 rounded-sm hover:border-turquesa/30 transition-colors"
                       >
-                        <Award className="w-5 h-5 text-gold mt-0.5 shrink-0" />
+                        <Award className="w-5 h-5 text-turquesa mt-0.5 shrink-0" />
                         <div>
                           <p className="font-medium text-white">{award.name}</p>
-                          <p className="text-sm text-gray-400">{award.category} ({award.year})</p>
+                          <p className="text-sm text-muted-foreground">{award.category} ({award.year})</p>
                         </div>
                       </div>
                     ))}
@@ -308,7 +308,7 @@ const MovieDetail = () => {
               {movie.cast && movie.cast.length > 0 && (
                 <div className="space-y-6 border-t border-white/10 pt-8">
                    <div className="flex items-center gap-3">
-                    <Users className="w-5 h-5 text-gold" />
+                    <Users className="w-5 h-5 text-turquesa" />
                     <h2 className="font-serif text-2xl text-white">Elenco</h2>
                   </div>
                   <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -316,12 +316,12 @@ const MovieDetail = () => {
                       const actorObj = getActorProfileByName(member.name);
                       const inner = (
                         <>
-                          <div className="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center shrink-0 text-gold font-serif font-bold">
+                          <div className="w-10 h-10 bg-turquesa/20 rounded-full flex items-center justify-center shrink-0 text-turquesa font-serif font-bold">
                             {member.name.charAt(0)}
                           </div>
                           <div className="min-w-0">
-                            <p className={`font-medium truncate ${actorObj ? "text-gold" : "text-white"}`}>{member.name}</p>
-                            <p className="text-sm text-gray-400 truncate">{member.role}</p>
+                            <p className={`font-medium truncate ${actorObj ? "text-turquesa" : "text-white"}`}>{member.name}</p>
+                            <p className="text-sm text-muted-foreground truncate">{member.role}</p>
                           </div>
                         </>
                       );
@@ -330,7 +330,7 @@ const MovieDetail = () => {
                           key={index}
                           to={`/actor/${actorObj.id}`}
                           state={{ from: { path: `/pelicula/${movie.id}`, label: movie.title } }}
-                          className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-sm hover:border-gold/30 transition-colors"
+                          className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-sm hover:border-turquesa/30 transition-colors"
                         >
                           {inner}
                         </Link>

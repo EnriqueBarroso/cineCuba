@@ -13,7 +13,7 @@ const StatusBadge = ({ estado }: { estado?: string }) => {
     <span className={`inline-flex text-xs px-2 py-0.5 rounded-full font-medium border ${
       estado === 'completo'
         ? 'bg-green-500/15 text-green-400 border-green-500/30'
-        : 'bg-gold/15 text-gold border-gold/30'
+        : 'bg-turquesa/15 text-turquesa border-turquesa/30'
     }`}>
       {estado === 'completo' ? 'Completo' : 'Parcial'}
     </span>
@@ -38,7 +38,7 @@ const SerialCard = ({ serial }: { serial: Movie }) => (
         <div className="absolute inset-0 bg-background/0 group-hover:bg-background/20 transition-colors duration-300" />
         {serial.disponible === false && (
           <div className="absolute inset-0 flex items-center justify-center bg-black/60 backdrop-blur-[1px]">
-            <span className="text-xs px-3 py-1.5 bg-black/70 border border-gold/40 text-gold rounded-full font-medium tracking-wide">
+            <span className="text-xs px-3 py-1.5 bg-black/70 border border-turquesa/40 text-turquesa rounded-full font-medium tracking-wide">
               Próximamente
             </span>
           </div>
@@ -52,7 +52,7 @@ const SerialCard = ({ serial }: { serial: Movie }) => (
         )}
       </div>
       <div className="mt-3 space-y-2">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-gold transition-colors duration-300 line-clamp-1">
+        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
           {serial.title}
         </h3>
         <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -83,14 +83,14 @@ const SagaSerialCard = ({ saga }: { saga: Saga }) => (
         )}
         <div className="absolute inset-0 bg-background/0 group-hover:bg-background/20 transition-colors duration-300" />
         <div className="absolute bottom-3 left-3">
-          <span className="flex items-center gap-1 text-xs px-2 py-1 bg-black/70 backdrop-blur-sm text-gold border border-gold/20 rounded font-medium">
+          <span className="flex items-center gap-1 text-xs px-2 py-1 bg-black/70 backdrop-blur-sm text-turquesa border border-turquesa/20 rounded font-medium">
             <Layers className="w-3 h-3" />
             {saga.episodios.length} ep.
           </span>
         </div>
       </div>
       <div className="mt-3 space-y-2">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-gold transition-colors duration-300 line-clamp-1">
+        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
           {saga.title}
         </h3>
         <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -101,7 +101,7 @@ const SagaSerialCard = ({ saga }: { saga: Saga }) => (
         <span className={`inline-flex text-xs px-2 py-0.5 rounded-full font-medium border ${
           saga.estado === 'completo'
             ? 'bg-green-500/15 text-green-400 border-green-500/30'
-            : 'bg-gold/15 text-gold border-gold/30'
+            : 'bg-turquesa/15 text-turquesa border-turquesa/30'
         }`}>
           {saga.estado === 'completo' ? 'Completo' : 'Parcial'}
         </span>
@@ -124,7 +124,7 @@ const Serials = () => {
       <main className="pt-32 pb-20">
         <div className="container mx-auto px-6 lg:px-12">
           <div className="mb-12">
-            <span className="text-xs font-sans uppercase tracking-[0.2em] text-gold">Televisión &amp; Cine</span>
+            <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">Televisión &amp; Cine</span>
             <h1 className="font-serif text-4xl md:text-5xl font-medium mt-2">Seriales</h1>
             <p className="text-muted-foreground mt-3 text-sm max-w-md leading-relaxed">
               Series y producciones seriadas del cine y la televisión cubana.
@@ -146,8 +146,8 @@ const Serials = () => {
             </div>
           ) : (
             <div className="flex flex-col items-center justify-center py-32 text-center">
-              <div className="w-20 h-20 rounded-full bg-gold/10 flex items-center justify-center mb-6">
-                <Tv className="w-8 h-8 text-gold/30" />
+              <div className="w-20 h-20 rounded-full bg-turquesa/10 flex items-center justify-center mb-6">
+                <Tv className="w-8 h-8 text-turquesa/30" />
               </div>
               <h2 className="font-serif text-2xl font-medium mb-3">Próximamente</h2>
               <p className="text-muted-foreground text-sm max-w-sm">El catálogo de seriales está en preparación.</p>

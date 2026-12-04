@@ -25,14 +25,14 @@ const Index = () => {
           <h1 className="font-serif text-3xl md:text-4xl font-medium text-white mb-4">
             Películas cubanas online y gratis
           </h1>
-          <p className="text-base md:text-lg text-gray-300 leading-relaxed">
+          <p className="text-base md:text-lg text-foreground/85 leading-relaxed">
             CineCuba es un archivo gratuito de cine cubano con películas, series y cortos, acompañados de fichas de sus
             directores y actores. Recorre el{" "}
-            <Link to="/peliculas" className="text-gold hover:underline">catálogo de películas</Link>, conoce a los{" "}
-            <Link to="/directores" className="text-gold hover:underline">directores</Link> y los{" "}
-            <Link to="/actores" className="text-gold hover:underline">actores</Link>, o sigue los{" "}
-            <Link to="/seriales" className="text-gold hover:underline">seriales</Link> y los{" "}
-            <Link to="/cortos" className="text-gold hover:underline">cortos</Link>.
+            <Link to="/peliculas" className="text-turquesa hover:underline">catálogo de películas</Link>, conoce a los{" "}
+            <Link to="/directores" className="text-turquesa hover:underline">directores</Link> y los{" "}
+            <Link to="/actores" className="text-turquesa hover:underline">actores</Link>, o sigue los{" "}
+            <Link to="/seriales" className="text-turquesa hover:underline">seriales</Link> y los{" "}
+            <Link to="/cortos" className="text-turquesa hover:underline">cortos</Link>.
           </p>
         </section>
         

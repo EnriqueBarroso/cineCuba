@@ -11,9 +11,9 @@ export const Footer = () => {
           {/* COLUMNA 1: MARCA Y MISIÓN */}
           <div className="md:col-span-5 space-y-6">
             <Link to="/" className="font-serif text-2xl font-bold tracking-tight block text-white">
-              Cine<span className="text-gold">Cuba</span>
+              Cine<span className="text-turquesa">Cuba</span>
             </Link>
-            <p className="text-gray-400 leading-relaxed max-w-sm">
+            <p className="text-muted-foreground leading-relaxed max-w-sm">
               Preservando la memoria audiovisual de Cuba. Un archivo digital gratuito, sin fines de lucro, dedicado a difundir nuestra historia cinematográfica.
             </p>
             
@@ -33,27 +33,27 @@ export const Footer = () => {
           {/* COLUMNA 2: EXPLORAR */}
           <div className="md:col-span-3 space-y-4">
             <h3 className="font-bold text-white uppercase tracking-wider text-xs">Explorar</h3>
-            <ul className="space-y-3 text-gray-400">
-              <li><Link to="/peliculas" className="hover:text-gold transition-colors">Catálogo Completo</Link></li>
-              <li><Link to="/directores" className="hover:text-gold transition-colors">Directores</Link></li>
-              <li><Link to="/actores" className="hover:text-gold transition-colors">Actores</Link></li>
-              <li><Link to="/epocas" className="hover:text-gold transition-colors">Épocas</Link></li>
-              <li><Link to="/seriales" className="hover:text-gold transition-colors">Seriales</Link></li>
-              <li><Link to="/cortos" className="hover:text-gold transition-colors">Cortos</Link></li>
-              <li><Link to="/decadas" className="hover:text-gold transition-colors">Por Décadas</Link></li>
-              <li><Link to="/generos" className="hover:text-gold transition-colors">Por géneros</Link></li>
+            <ul className="space-y-3 text-muted-foreground">
+              <li><Link to="/peliculas" className="hover:text-turquesa transition-colors">Catálogo Completo</Link></li>
+              <li><Link to="/directores" className="hover:text-turquesa transition-colors">Directores</Link></li>
+              <li><Link to="/actores" className="hover:text-turquesa transition-colors">Actores</Link></li>
+              <li><Link to="/epocas" className="hover:text-turquesa transition-colors">Épocas</Link></li>
+              <li><Link to="/seriales" className="hover:text-turquesa transition-colors">Seriales</Link></li>
+              <li><Link to="/cortos" className="hover:text-turquesa transition-colors">Cortos</Link></li>
+              <li><Link to="/decadas" className="hover:text-turquesa transition-colors">Por Décadas</Link></li>
+              <li><Link to="/generos" className="hover:text-turquesa transition-colors">Por géneros</Link></li>
             </ul>
           </div>
 
           {/* COLUMNA 3: LEGAL Y CONTACTO */}
           <div className="md:col-span-4 space-y-4">
             <h3 className="font-bold text-white uppercase tracking-wider text-xs">Información</h3>
-            <ul className="space-y-3 text-gray-400">
-              <li><Link to="/acerca" className="hover:text-gold transition-colors">Sobre CineCuba</Link></li>
+            <ul className="space-y-3 text-muted-foreground">
+              <li><Link to="/acerca" className="hover:text-turquesa transition-colors">Sobre CineCuba</Link></li>
               {/* 🟢 CORREGIDO: Eliminado enlace roto a Privacidad */}
               <li><Link to="/terminos" className="hover:underline text-sm">Términos y Condiciones</Link></li>
               <li>
-                <a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-gold transition-colors flex items-center gap-2">
+                <a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-turquesa transition-colors flex items-center gap-2">
                   <Mail className="w-4 h-4" /> Contactar
                 </a>
               </li>
@@ -63,7 +63,7 @@ export const Footer = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="CineCuba en Instagram"
-                  className="hover:text-gold transition-colors flex items-center gap-2"
+                  className="hover:text-turquesa transition-colors flex items-center gap-2"
                 >
                   <Instagram className="w-4 h-4" /> Instagram
                 </a>
@@ -74,13 +74,13 @@ export const Footer = () => {
 
         {/* BARRA INFERIOR */}
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-xs text-gray-500 text-center md:text-left">
+          <p className="text-xs text-muted-foreground text-center md:text-left">
             © {new Date().getFullYear()} CineCuba. Hecho con <Heart className="w-3 h-3 inline text-red-500 mx-1" /> por y para cubanos.
           </p>
           
           <div className="flex gap-6">
             {/* Si no tienes Twitter/Insta aún, mejor no ponerlos para no llevar a # */}
-            <a href="https://github.com/enriquebarroso/cinecuba" target="_blank" className="text-gray-500 hover:text-white transition-colors"><Github className="w-5 h-5" /></a>
+            <a href="https://github.com/enriquebarroso/cinecuba" target="_blank" className="text-muted-foreground hover:text-white transition-colors"><Github className="w-5 h-5" /></a>
           </div>
         </div>
       </div>

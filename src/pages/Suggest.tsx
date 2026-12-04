@@ -17,9 +17,9 @@ const tipoOptions: { value: TipoContenido; label: string; icon: React.ReactNode 
 ];
 
 const inputClass =
-  "w-full bg-white/5 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder:text-muted-foreground focus:outline-none focus:border-gold/50 focus:ring-1 focus:ring-gold/20 transition-all";
+  "w-full bg-white/5 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder:text-muted-foreground focus:outline-none focus:border-turquesa/50 focus:ring-1 focus:ring-turquesa/20 transition-all";
 
-const labelClass = "block text-xs uppercase tracking-wider text-gold/80 mb-2";
+const labelClass = "block text-xs uppercase tracking-wider text-turquesa/80 mb-2";
 
 const Suggest = () => {
   const { user, loading } = useAuth();
@@ -111,10 +111,10 @@ const Suggest = () => {
 
           <div className="mb-10">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-full bg-gold/10 flex items-center justify-center">
-                <Lightbulb className="w-5 h-5 text-gold" />
+              <div className="w-10 h-10 rounded-full bg-turquesa/10 flex items-center justify-center">
+                <Lightbulb className="w-5 h-5 text-turquesa" />
               </div>
-              <span className="text-xs font-sans uppercase tracking-[0.2em] text-gold">Comunidad</span>
+              <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">Comunidad</span>
             </div>
             <h1 className="font-serif text-4xl md:text-5xl font-medium">Sugerir título</h1>
             <p className="text-muted-foreground mt-3 text-sm leading-relaxed max-w-md">
@@ -125,8 +125,8 @@ const Suggest = () => {
 
           {submitted ? (
             <div className="border border-white/10 rounded-sm p-10 text-center space-y-6 bg-white/3">
-              <div className="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center mx-auto">
-                <Lightbulb className="w-8 h-8 text-gold" />
+              <div className="w-16 h-16 rounded-full bg-turquesa/10 flex items-center justify-center mx-auto">
+                <Lightbulb className="w-8 h-8 text-turquesa" />
               </div>
               <div>
                 <h2 className="font-serif text-2xl font-medium text-white mb-2">¡Gracias por tu aporte!</h2>
@@ -142,7 +142,7 @@ const Suggest = () => {
                 </Button>
                 <Button
                   onClick={() => navigate("/peliculas")}
-                  className="bg-gold text-black hover:bg-gold/90 font-bold"
+                  className="bg-turquesa text-black hover:bg-turquesa/90 font-bold"
                 >
                   Ver catálogo
                 </Button>
@@ -203,7 +203,7 @@ const Suggest = () => {
                       onClick={() => setTipo(opt.value)}
                       className={`flex items-center justify-center gap-2 py-3 px-4 rounded-sm border text-sm font-medium transition-all duration-200 ${
                         tipo === opt.value
-                          ? "border-gold/60 bg-gold/10 text-gold"
+                          ? "border-turquesa/60 bg-turquesa/10 text-turquesa"
                           : "border-white/10 bg-white/3 text-muted-foreground hover:border-white/20 hover:text-white"
                       }`}
                     >
@@ -245,7 +245,7 @@ const Suggest = () => {
                 <Button
                   type="submit"
                   disabled={submitting || !titulo.trim()}
-                  className="w-full bg-gold text-black hover:bg-gold/90 font-bold h-12 text-base gap-2"
+                  className="w-full bg-turquesa text-black hover:bg-turquesa/90 font-bold h-12 text-base gap-2"
                 >
                   {submitting ? (
                     <span className="flex items-center gap-2">

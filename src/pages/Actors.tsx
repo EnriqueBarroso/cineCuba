@@ -56,8 +56,8 @@ const ActorCard = ({ actor }: { actor: Actor }) => {
               className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
           ) : (
-            <div className="w-full h-full bg-gradient-to-br from-gold/20 to-background flex items-center justify-center">
-              <span className="font-serif text-6xl text-gold/60">
+            <div className="w-full h-full bg-gradient-to-br from-turquesa/20 to-background flex items-center justify-center">
+              <span className="font-serif text-6xl text-turquesa/60">
                 {actor.name.charAt(0)}
               </span>
             </div>
@@ -71,7 +71,7 @@ const ActorCard = ({ actor }: { actor: Actor }) => {
         </div>
 
         <div className="text-center">
-          <h3 className="font-serif text-xl font-medium group-hover:text-gold transition-colors">
+          <h3 className="font-serif text-xl font-medium group-hover:text-turquesa transition-colors">
             {actor.name}
           </h3>
           <p className="text-sm text-muted-foreground mt-1">
@@ -143,7 +143,7 @@ const Actors = () => {
               <Input
                 type="text"
                 placeholder="Buscar actor..."
-                className="pl-10 pr-9 bg-secondary border-hairline focus:border-gold transition-colors"
+                className="pl-10 pr-9 bg-secondary border-hairline focus:border-turquesa transition-colors"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
               />
@@ -174,8 +174,8 @@ const Actors = () => {
                       className={cn(
                         "w-7 h-7 shrink-0 flex items-center justify-center text-sm font-medium rounded-sm transition-colors",
                         !hasActors && "text-muted-foreground/30 cursor-not-allowed",
-                        hasActors && !isActive && "text-muted-foreground hover:text-gold cursor-pointer",
-                        isActive && "text-gold bg-gold/10 font-bold"
+                        hasActors && !isActive && "text-muted-foreground hover:text-turquesa cursor-pointer",
+                        isActive && "text-turquesa bg-turquesa/10 font-bold"
                       )}
                     >
                       {letter}
@@ -197,8 +197,8 @@ const Actors = () => {
               </div>
             ) : (
               <div className="flex flex-col items-center justify-center py-32 text-center">
-                <div className="w-20 h-20 rounded-full bg-gold/10 flex items-center justify-center mb-6">
-                  <Search className="w-8 h-8 text-gold/30" />
+                <div className="w-20 h-20 rounded-full bg-turquesa/10 flex items-center justify-center mb-6">
+                  <Search className="w-8 h-8 text-turquesa/30" />
                 </div>
                 <h2 className="font-serif text-2xl font-medium mb-3">Sin resultados</h2>
                 <p className="text-muted-foreground text-sm max-w-sm">
@@ -216,7 +216,7 @@ const Actors = () => {
                   data-letter={letter}
                   className="scroll-mt-36"
                 >
-                  <h2 className="font-serif text-4xl text-gold mb-6 border-b border-gold/20 pb-2">
+                  <h2 className="font-serif text-4xl text-turquesa mb-6 border-b border-turquesa/20 pb-2">
                     {letter}
                   </h2>
                   <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 lg:gap-8">

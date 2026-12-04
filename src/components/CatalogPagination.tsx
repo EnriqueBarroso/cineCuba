@@ -134,7 +134,7 @@ export const CatalogPagination = ({
               className={cn(
                 "w-10 h-10",
                 item === page
-                  ? "bg-gold text-primary-foreground hover:bg-gold/90"
+                  ? "bg-turquesa text-primary-foreground hover:bg-turquesa/90"
                   : "text-muted-foreground hover:text-foreground hover:bg-secondary",
               )}
             >

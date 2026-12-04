@@ -32,7 +32,7 @@ export const MovieRow = ({ title, movies }: MovieRowProps) => {
       <div className="container px-6 lg:px-12 mb-4 md:mb-6 flex items-end justify-between">
         <h2 className="font-serif text-2xl md:text-3xl text-white font-medium">
           {title}
-          <span className="ml-3 text-sm font-sans text-gold/60 font-normal tracking-widest uppercase">
+          <span className="ml-3 text-sm font-sans text-turquesa/60 font-normal tracking-widest uppercase">
             {movies.length} Películas
           </span>
         </h2>
@@ -41,13 +41,13 @@ export const MovieRow = ({ title, movies }: MovieRowProps) => {
         <div className="hidden md:flex gap-2">
           <button 
             onClick={() => scroll('left')}
-            className="p-2 rounded-full bg-white/5 hover:bg-gold hover:text-black transition-colors"
+            className="p-2 rounded-full bg-white/5 hover:bg-turquesa hover:text-black transition-colors"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
           <button 
             onClick={() => scroll('right')}
-            className="p-2 rounded-full bg-white/5 hover:bg-gold hover:text-black transition-colors"
+            className="p-2 rounded-full bg-white/5 hover:bg-turquesa hover:text-black transition-colors"
           >
             <ChevronRight className="w-5 h-5" />
           </button>
@@ -67,7 +67,7 @@ export const MovieRow = ({ title, movies }: MovieRowProps) => {
               to={`/pelicula/${movie.id}`}
               className="flex-none w-[160px] md:w-[220px] snap-start group/card"
             >
-              <div className="relative aspect-[2/3] rounded-xl overflow-hidden bg-zinc-800 mb-3 shadow-lg shadow-black/40 transition-all duration-300 group-hover/card:scale-105 group-hover/card:shadow-xl group-hover/card:shadow-black/60">
+              <div className="relative aspect-[2/3] rounded-xl overflow-hidden bg-petroleo mb-3 shadow-lg shadow-black/40 transition-all duration-300 group-hover/card:scale-105 group-hover/card:shadow-xl group-hover/card:shadow-black/60">
                 <img 
                   src={movie.poster} 
                   alt={`Poster de ${movie.title} (${movie.year}) - Dir. ${directorLabel(movie.director)}`}
@@ -77,11 +77,11 @@ export const MovieRow = ({ title, movies }: MovieRowProps) => {
                 
                 {/* Overlay Hover */}
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                  <PlayCircle className="w-12 h-12 text-gold opacity-90 scale-75 group-hover/card:scale-100 transition-transform" />
+                  <PlayCircle className="w-12 h-12 text-turquesa opacity-90 scale-75 group-hover/card:scale-100 transition-transform" />
                 </div>
               </div>
 
-              <h3 className="text-sm font-medium text-white truncate group-hover/card:text-gold transition-colors">
+              <h3 className="text-sm font-medium text-white truncate group-hover/card:text-turquesa transition-colors">
                 {movie.title}
               </h3>
               <p className="text-xs text-muted-foreground">{movie.year}</p>

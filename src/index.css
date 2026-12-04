@@ -1,57 +1,75 @@
+/* Tipografías autoalojadas (@fontsource, subconjunto latin, font-display: swap).
+   Solo los pesos que se usan: Fraunces 600/700 para titulares, Inter 400/600/700 para el resto.
+   Montserrat ExtraBold solo vive en los SVG del logo (convertida a trazos). */
+@import "@fontsource/fraunces/latin-600.css";
+@import "@fontsource/fraunces/latin-700.css";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-600.css";
+@import "@fontsource/inter/latin-700.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    /* CineCuba Dark Luxury Theme */
-    --background: 0 0% 4%;
-    --foreground: 0 0% 96%;
+    /* ================================================================
+       IDENTIDAD "CINE EN MOVIMIENTO" — ÚNICO SITIO DONDE SE DEFINEN LOS COLORES.
+       Paleta (HSL de los hex oficiales):
+         azul noche    #071827  → fondo principal
+         azul petróleo #173D50  → superficies, tarjetas, paneles
+         turquesa      #12C9C3  → activo, etiquetas, enlaces, detalles
+         marfil        #F5F0E6  → texto principal
+         coral         #FF593F  → SOLO botón principal de acción y "Apoyar" (nunca fondos grandes)
+       Contraste: marfil sobre noche/petróleo para texto. Sobre coral o turquesa, texto noche
+       (blanco/marfil sobre coral no llega a AA). Nunca texto turquesa sobre marfil.
+       ================================================================ */
+    --noche: 208 70% 9%;
+    --petroleo: 200 55% 20%;
+    --turquesa: 178 84% 43%;
+    --marfil: 40 43% 93%;
+    --coral: 8 100% 62%;
 
-    --card: 0 0% 6%;
-    --card-foreground: 0 0% 96%;
+    /* Tokens semánticos (shadcn) derivados de la paleta */
+    --background: var(--noche);
+    --foreground: var(--marfil);
 
-    --popover: 0 0% 6%;
-    --popover-foreground: 0 0% 96%;
+    --card: 203 62% 13%;
+    --card-foreground: var(--marfil);
 
-    --primary: 0 0% 96%;
-    --primary-foreground: 0 0% 4%;
+    --popover: 203 62% 13%;
+    --popover-foreground: var(--marfil);
 
-    --secondary: 0 0% 12%;
-    --secondary-foreground: 0 0% 96%;
+    --primary: var(--marfil);
+    --primary-foreground: var(--noche);
 
-    --muted: 0 0% 15%;
-    --muted-foreground: 0 0% 60%;
+    --secondary: var(--petroleo);
+    --secondary-foreground: var(--marfil);
 
-    --accent: 40 30% 50%;
-    --accent-foreground: 0 0% 96%;
+    --muted: 202 50% 16%;
+    /* Gris atenuado azulado: 7,9:1 sobre noche y 5,1:1 sobre petróleo (AA) */
+    --muted-foreground: 205 20% 69%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 96%;
+    --accent: var(--turquesa);
+    --accent-foreground: var(--noche);
 
-    --border: 0 0% 18%;
-    --input: 0 0% 18%;
-    --ring: 40 30% 50%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: var(--noche);
 
-    --radius: 0.25rem;
+    --border: 200 42% 22%;
+    --input: 200 42% 22%;
+    --ring: var(--turquesa);
 
-    /* Custom tokens */
-    --gold: 40 60% 55%;
-    --gold-muted: 40 30% 35%;
-    --hairline: 0 0% 20%;
-    
-    /* Gradients */
-    --gradient-hero: linear-gradient(to top, hsl(0 0% 4%) 0%, transparent 60%);
-    --gradient-card: linear-gradient(to top, hsl(0 0% 4% / 0.9) 0%, transparent 100%);
-    
-    /* Shadows */
-    --shadow-glow: 0 0 60px hsl(40 60% 55% / 0.15);
-    --shadow-card: 0 20px 40px hsl(0 0% 0% / 0.5);
-  }
+    --radius: 0.75rem;
 
-  .dark {
-    --background: 0 0% 4%;
-    --foreground: 0 0% 96%;
+    --hairline: 200 42% 22%;
+
+    /* Degradados */
+    --gradient-hero: linear-gradient(to top, hsl(var(--noche)) 0%, transparent 60%);
+    --gradient-card: linear-gradient(to top, hsl(var(--noche) / 0.9) 0%, transparent 100%);
+
+    /* Sombras */
+    --shadow-card: 0 20px 40px hsl(208 80% 3% / 0.5);
   }
 }
 
@@ -62,6 +80,7 @@
 
   html {
     scroll-behavior: smooth;
+    color-scheme: dark;
   }
 
   body {
@@ -71,6 +90,32 @@
   h1, h2, h3, h4, h5, h6 {
     @apply font-serif;
   }
+
+  ::selection {
+    background: hsl(var(--turquesa) / 0.35);
+    color: hsl(var(--marfil));
+  }
+
+  /* Foco visible y consistente en toda la web (teclado) */
+  :focus-visible {
+    outline: 2px solid hsl(var(--turquesa));
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
 }
 
 @layer components {
@@ -78,12 +123,38 @@
     @apply border-hairline;
   }
 
-  .text-gradient-gold {
-    @apply bg-gradient-to-r from-gold to-gold-muted bg-clip-text text-transparent;
+  /* Etiqueta de sección: mayúsculas pequeñas turquesa ("14 PELÍCULAS") */
+  .section-label {
+    @apply font-sans text-xs font-semibold uppercase tracking-[0.18em] text-turquesa;
   }
 
-  .glow-gold {
-    box-shadow: var(--shadow-glow);
+  /* Chip relleno (p. ej. "SERIE CLÁSICA") */
+  .chip {
+    @apply inline-flex items-center rounded-md px-3 py-1 font-sans text-xs font-bold uppercase tracking-wider;
+  }
+
+  .chip-solid {
+    @apply chip bg-turquesa text-noche;
+  }
+
+  /* Chip de solo borde (p. ej. el año) */
+  .chip-outline {
+    @apply inline-flex items-center rounded-md border border-marfil/40 px-2 py-0.5 font-sans text-sm font-semibold text-marfil;
+  }
+
+  /* Distinción (p. ej. "Nominada al Óscar"): marfil con borde turquesa, texto noche */
+  .chip-distincion {
+    @apply chip border-2 border-turquesa bg-marfil text-noche;
+  }
+
+  /* Botón principal de acción (coral). Texto noche para cumplir AA (5,7:1). */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-coral px-6 font-sans font-bold text-noche transition-colors hover:bg-coral/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-marfil;
+  }
+
+  /* Botón secundario transparente con borde claro */
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border-2 border-marfil/70 bg-transparent px-6 font-sans font-semibold text-marfil transition-colors hover:border-marfil hover:bg-marfil/10;
   }
 }
 

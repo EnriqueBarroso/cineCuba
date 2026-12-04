@@ -37,7 +37,7 @@ export const MovieCard = ({ movie, isFavorite, onToggleFavorite }: {
   return (
     <Link to={`/pelicula/${movie.id}`} className="group block">
       <article>
-        <div className="relative aspect-[2/3] rounded-xl overflow-hidden bg-zinc-800 shadow-lg shadow-black/40 transition-all duration-300 group-hover:shadow-xl group-hover:shadow-black/60">
+        <div className="relative aspect-[2/3] rounded-xl overflow-hidden bg-petroleo shadow-lg shadow-black/40 transition-all duration-300 group-hover:shadow-xl group-hover:shadow-black/60">
           <img
             src={movie.poster} loading="lazy" decoding="async" width={400} height={600}
             alt={`Poster de ${movie.title} (${movie.year}) - Dir. ${directorLabel(movie.director)}`}
@@ -57,8 +57,8 @@ export const MovieCard = ({ movie, isFavorite, onToggleFavorite }: {
           >
             <Heart
               className={`w-4 h-4 transition-colors ${isFavorite
-                  ? 'fill-gold text-gold'
-                  : 'text-foreground hover:text-gold'
+                  ? 'fill-turquesa text-turquesa'
+                  : 'text-foreground hover:text-turquesa'
                 }`}
             />
           </button>
@@ -66,11 +66,11 @@ export const MovieCard = ({ movie, isFavorite, onToggleFavorite }: {
 
         <div className="mt-4 space-y-1">
           <div className="flex items-start justify-between gap-2">
-            <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-gold transition-colors duration-300">
+            <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300">
               {movie.title}
             </h3>
             {isFavorite && (
-              <Heart className="w-4 h-4 fill-gold text-gold flex-shrink-0 mt-1" />
+              <Heart className="w-4 h-4 fill-turquesa text-turquesa flex-shrink-0 mt-1" />
             )}
           </div>
           <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -276,7 +276,7 @@ const MovieGrid = () => {
       <div className="container mx-auto px-6 lg:px-12">
         <div className="flex items-end justify-between mb-8">
           <div className="space-y-2">
-            <span className="text-xs font-sans uppercase tracking-[0.2em] text-gold">
+            <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">
               Colección
             </span>
             <div className="flex flex-col gap-1">
@@ -285,7 +285,7 @@ const MovieGrid = () => {
               </h2>
               {urlSearchQuery && (
                 <p className="text-muted-foreground">
-                  Resultados para: <span className="text-gold font-medium">"{urlSearchQuery}"</span>
+                  Resultados para: <span className="text-turquesa font-medium">"{urlSearchQuery}"</span>
                 </p>
               )}
             </div>
@@ -342,7 +342,7 @@ const MovieGrid = () => {
             </p>
             {urlSearchQuery && (
                <Link to="/peliculas">
-                 <Button variant="link" className="text-gold mt-2">
+                 <Button variant="link" className="text-turquesa mt-2">
                    Ver todas las películas
                  </Button>
                </Link>

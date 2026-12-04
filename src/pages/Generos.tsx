@@ -22,7 +22,7 @@ const Generos = () => (
         <p className="text-muted-foreground max-w-3xl text-lg leading-relaxed">
           El cine cubano ordenado por géneros, del más numeroso al más escaso. Elige uno y recorre sus películas. Si prefieres un
           recorrido por años, visita las{" "}
-          <Link to="/decadas" className="text-gold hover:underline">
+          <Link to="/decadas" className="text-turquesa hover:underline">
             películas por décadas
           </Link>
           .
@@ -35,9 +35,9 @@ const Generos = () => (
             <Link
               key={g.slug}
               to={`/genero/${g.slug}`}
-              className="group block rounded-lg border border-hairline bg-card p-6 transition-colors hover:border-gold/50"
+              className="group block rounded-lg border border-hairline bg-card p-6 transition-colors hover:border-turquesa/50"
             >
-              <h2 className="font-serif text-2xl text-foreground group-hover:text-gold transition-colors">{g.genre}</h2>
+              <h2 className="font-serif text-2xl text-foreground group-hover:text-turquesa transition-colors">{g.genre}</h2>
               <p className="text-sm text-muted-foreground mt-2">
                 {g.movies.length} {g.movies.length === 1 ? "película" : "películas"}
               </p>

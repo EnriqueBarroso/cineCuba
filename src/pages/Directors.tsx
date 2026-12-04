@@ -35,7 +35,7 @@ const Directors = () => {
             <Input
               type="text"
               placeholder="Buscar director..."
-              className="pl-10 bg-secondary border-hairline focus:border-gold transition-colors"
+              className="pl-10 bg-secondary border-hairline focus:border-turquesa transition-colors"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
             />
@@ -56,8 +56,8 @@ const Directors = () => {
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                       />
                     ) : (
-                      <div className="w-full h-full bg-gradient-to-br from-gold/20 to-background flex items-center justify-center">
-                        <span className="font-serif text-6xl text-gold/60">
+                      <div className="w-full h-full bg-gradient-to-br from-turquesa/20 to-background flex items-center justify-center">
+                        <span className="font-serif text-6xl text-turquesa/60">
                           {director.name.charAt(0)}
                         </span>
                       </div>
@@ -72,7 +72,7 @@ const Directors = () => {
                   </div>
 
                   <div className="text-center">
-                    <h3 className="font-serif text-xl font-medium group-hover:text-gold transition-colors">
+                    <h3 className="font-serif text-xl font-medium group-hover:text-turquesa transition-colors">
                       {director.name}
                     </h3>
                     <p className="text-sm text-muted-foreground mt-1">

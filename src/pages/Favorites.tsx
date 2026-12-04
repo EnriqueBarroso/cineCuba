@@ -27,12 +27,12 @@ const FavoriteCard = ({ movie, onRemove }: { movie: Movie; onRemove: () => void 
           aria-label="Quitar de favoritos"
           className="absolute top-3 right-3 p-2 rounded-full bg-background/60 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-background/80"
         >
-          <Heart className="w-4 h-4 fill-gold text-gold" />
+          <Heart className="w-4 h-4 fill-turquesa text-turquesa" />
         </button>
       </div>
 
       <div className="mt-4 space-y-1">
-        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-gold transition-colors duration-300 line-clamp-1">
+        <h3 className="font-serif text-lg font-medium text-foreground group-hover:text-turquesa transition-colors duration-300 line-clamp-1">
           {movie.title}
         </h3>
         <div className="flex items-center gap-2 text-sm text-muted-foreground font-light">
@@ -75,7 +75,7 @@ const Favorites = () => {
 
           {/* Cabecera */}
           <div className="mb-12">
-            <span className="text-xs font-sans uppercase tracking-[0.2em] text-gold">
+            <span className="text-xs font-sans uppercase tracking-[0.2em] text-turquesa">
               {user ? 'Tu colección sincronizada' : 'Guardados en este dispositivo'}
             </span>
             <h1 className="font-serif text-4xl md:text-5xl font-medium mt-2">
@@ -116,8 +116,8 @@ const Favorites = () => {
           ) : (
             /* Estado vacío */
             <div className="flex flex-col items-center justify-center py-32 text-center">
-              <div className="w-20 h-20 rounded-full bg-gold/10 flex items-center justify-center mb-6">
-                <Heart className="w-8 h-8 text-gold/30" />
+              <div className="w-20 h-20 rounded-full bg-turquesa/10 flex items-center justify-center mb-6">
+                <Heart className="w-8 h-8 text-turquesa/30" />
               </div>
               <h2 className="font-serif text-2xl font-medium mb-3 text-foreground">
                 Todavía no hay favoritos
@@ -127,7 +127,7 @@ const Favorites = () => {
               </p>
               <Link
                 to="/peliculas"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-gold text-black text-sm font-bold hover:bg-gold/90 transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-turquesa text-black text-sm font-bold hover:bg-turquesa/90 transition-colors"
               >
                 <Film className="w-4 h-4" />
                 Explorar el catálogo
