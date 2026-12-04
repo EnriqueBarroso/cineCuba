@@ -2611,6 +2611,7 @@ const movies2000s: Movie[] = [
       { name: "Jorge Perugorría", role: "Avelino" },
       { name: "Gilda Bello", role: "Miro" },
       { name: "Eman Xor Oña", role: "Yimi" },
+      { name: "Mario Guerra", role: "Chulo" },
       { name: "María Isabel Díaz", role: "Teresa" },
     ],
   },
