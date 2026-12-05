@@ -8,6 +8,16 @@ import { movies, moviesByDecade } from "@/data/movies"; // Importamos los datos 
 // Nº real de películas (ids únicos); entra en la meta description de la home.
 const movieCount = new Set(movies.map((m) => m.id)).size;
 
+// Últimas incorporaciones: las películas con fecha de alta (addedAt) más reciente.
+// Se actualiza sola al añadir una película al catálogo (addedAt es obligatorio si hay vídeo).
+const LATEST_COUNT = 12;
+const latestAdditions = movies
+  .map((movie, index) => ({ movie, index }))
+  .filter(({ movie }) => Boolean(movie.addedAt))
+  .sort((a, b) => b.movie.addedAt!.localeCompare(a.movie.addedAt!) || b.index - a.index) // a igual fecha, desempata por posición
+  .slice(0, LATEST_COUNT)
+  .map(({ movie }) => movie);
+
 const Index = () => {
   return (
     <div className="min-h-screen bg-background">
@@ -20,6 +30,14 @@ const Index = () => {
       <main>
         {/* El Hero Principal (Slider grande) */}
         <HeroSection />
+
+        {/* Últimas incorporaciones: primera fila, justo debajo del hero (como en las plataformas) */}
+        <div className="relative pt-6 md:pt-10">
+          <MovieRow
+            title="Últimas incorporaciones"
+            movies={latestAdditions}
+          />
+        </div>
 
         <section className="container mx-auto px-6 lg:px-12 pt-10 md:pt-14 max-w-4xl">
           <h1 className="font-serif text-3xl md:text-4xl font-semibold text-foreground mb-4">
@@ -89,10 +107,10 @@ const Index = () => {
             />
           )}
           
-          {/* Década de los 2020 (Por si añades nuevas) */}
+          {/* Década de los 2020 */}
           {moviesByDecade['2020s'] && moviesByDecade['2020s'].length > 0 && (
             <MovieRow 
-              title="Estrenos Recientes" 
+              title="Años 2020" 
               movies={moviesByDecade['2020s']} 
             />
           )}
