@@ -1,6 +1,6 @@
 import { useEffect, useState, useRef } from "react";
 import { useParams, Link } from "react-router-dom";
-import { ArrowLeft, Heart, Play, Calendar, Clock, Film, Award, Users } from "lucide-react";
+import { ArrowLeft, Heart, Play, Calendar, Clock, Film, Award, Users, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/Footer";
 import { useFavorites } from "@/hooks/useFavorites";
@@ -9,6 +9,7 @@ import { getDirectorByName } from "@/data/directors";
 import { getActorProfileByName } from "@/data/actors";
 import { SEO } from "@/components/SEO";
 import { useGoBack } from "@/hooks/useBackLink";
+import { useMobilePlayer } from "@/hooks/useMobilePlayer";
 import { VideoJsonLd } from "@/components/VideoJsonLd";
 import { MovieJsonLd } from "@/components/MovieJsonLd";
 import { directorLabel, directorList } from "@/lib/directors";
@@ -120,6 +121,15 @@ const MovieDetail = () => {
     }
   };
 
+  // Móvil: pantalla completa al pulsar «Ver Película» (Android/iPad) y reproductor a pantalla entera al girar.
+  const playerSlotRef = useRef<HTMLDivElement>(null);
+  const playerBoxRef = useRef<HTMLDivElement>(null);
+  const { expanded: playerExpanded, enterFullscreen, dismiss: closeExpandedPlayer } = useMobilePlayer(playerSlotRef, playerBoxRef);
+
+  const watchMovie = () => {
+    if (!enterFullscreen()) scrollToPlayer();
+  };
+
   if (loading) return <div className="min-h-screen bg-black flex items-center justify-center text-turquesa">Cargando...</div>;
   if (!movie) return null;
 
@@ -155,7 +165,26 @@ const MovieDetail = () => {
       {/* === SECCIÓN DEL REPRODUCTOR === */}
       <section ref={playerRef} className="relative pt-24 pb-10 bg-petroleo/25 border-b border-white/10">
         <div className="container mx-auto px-6">
-          <div className="max-w-5xl mx-auto aspect-video bg-black relative rounded-2xl overflow-hidden shadow-2xl shadow-black/60 border border-white/10 group">
+          {/* El hueco conserva su altura aunque el reproductor pase a ocupar la pantalla (sin saltos al volver). */}
+          <div ref={playerSlotRef} className="max-w-5xl mx-auto aspect-video relative">
+          <div
+            ref={playerBoxRef}
+            className={
+              playerExpanded
+                ? "fixed inset-0 z-[70] bg-black"
+                : "absolute inset-0 bg-black rounded-2xl overflow-hidden shadow-2xl shadow-black/60 border border-white/10 group [&:fullscreen]:rounded-none [&:fullscreen]:border-0"
+            }
+          >
+            {playerExpanded && (
+              <button
+                type="button"
+                onClick={closeExpandedPlayer}
+                aria-label="Salir de pantalla completa"
+                className="absolute top-3 left-3 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white backdrop-blur-sm"
+              >
+                <X className="h-5 w-5" aria-hidden="true" />
+              </button>
+            )}
             {showIframe ? (
               <iframe
                 src={movie.videoUrl}
@@ -179,6 +208,7 @@ const MovieDetail = () => {
                 </div>
               </div>
             )}
+          </div>
           </div>
         </div>
       </section>
@@ -243,7 +273,7 @@ const MovieDetail = () => {
               {/* BOTONES */}
               <div className="flex flex-wrap gap-4">
                 {movie.videoUrl ? (
-                  <Button size="lg" variant="cta" className="px-8 h-12 gap-2 text-base" onClick={scrollToPlayer}>
+                  <Button size="lg" variant="cta" className="px-8 h-12 gap-2 text-base" onClick={watchMovie}>
                     <Play className="w-5 h-5 fill-current" /> Ver Película
                   </Button>
                 ) : (
