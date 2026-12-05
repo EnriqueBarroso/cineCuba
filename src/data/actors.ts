@@ -718,6 +718,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'daniel-jano',
+    name: 'Daniel Jano',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'daniel-romero',
     name: 'Daniel Romero',
     nationality: 'Cubano',
@@ -837,6 +844,13 @@ export const actors: Actor[] = [
   {
     id: 'eman-xor-ona',
     name: 'Eman Xor Oña',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'emilio-marino',
+    name: 'Emilio Marino',
     nationality: 'Cubano',
     biography: '',
     awards: [],
@@ -980,6 +994,13 @@ export const actors: Actor[] = [
       "Mejor actuación masculina en cine — por Pon tu pensamiento en mí",
       "Mejor actor de reparto en televisión — por Aire frío",
     ],
+  },
+  {
+    id: 'francisca-mande',
+    name: 'Francisca Mande',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
   },
   {
     id: 'francisco-gattorno',
@@ -1756,6 +1777,20 @@ export const actors: Actor[] = [
     ],
   },
   {
+    id: 'mauricio-renteria',
+    name: 'Mauricio Rentería',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'max-alvarez',
+    name: 'Max Álvarez',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'mayda-limonta',
     name: 'Mayda Limonta',
     nationality: 'Cubana',
@@ -1941,6 +1976,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'nicolas-reynoso',
+    name: 'Nicolás Reynoso',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'noel-garcia',
     name: 'Noel García',
     nationality: 'Cubano',
@@ -1988,6 +2030,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'oneida-hernandez',
+    name: 'Oneida Hernández',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'orlando-casin',
     name: 'Orlando Casín',
     nationality: 'Cubano',
@@ -1995,8 +2044,22 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'oscar-de-los-reyes',
+    name: 'Óscar de los Reyes',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'osvaldo-doimeadios',
     name: 'Osvaldo Doimeadiós',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'pablo-menendez',
+    name: 'Pablo Menéndez',
     nationality: 'Cubano',
     biography: '',
     awards: [],
@@ -2657,6 +2720,13 @@ export const actors: Actor[] = [
     awards: [
       "Premio Nacional de Teatro de Cuba (1999)",
     ],
+  },
+  {
+    id: 'victor-luyundula',
+    name: 'Víctor Luyundula',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
   },
   {
     id: 'vladimir-cruz',

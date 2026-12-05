@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -1506,6 +1506,38 @@ const movies1980s: Movie[] = [
     ],
     notes: "País: Cuba. Producción: ICAIC (los créditos de la copia abren con «El Instituto Cubano del Arte e Industria Cinematográficos presenta» y cierran con Laboratorio icaic-color y © MCMLXXXVI). Productor: Evelio Delgado. Guion: Sergio Giral (Cubacine añade a Gerardo Fulleda); inspirada en la obra teatral Plácido, de Gerardo Fulleda León (créditos de la copia y EcuRed). Música: Sergio Vitier. Fotografía: Raúl Rodríguez. Montaje: Nelson Rodríguez. Año: 1986 según los créditos (MCMLXXXVI) y todas las fuentes. Duración: 91 min en la copia de archive.org, con créditos iniciales y finales completos; EcuRed, Cubacine y TV Guide dan 96 min. La copia tiene una resolución de 640×480 (4:3). Los créditos finales añaden como reparto a Miriam Socarrás, Jorge Cao y Alicia Bustamante, entre otros, sin indicar personajes. Premio Caracol de actuación masculina a Jorge Villazón (Cubacine y EcuRed)."
   },
+  {
+    id: "cabinda-1988",
+    addedAt: "2026-12-05",
+    title: "Cabinda",
+    year: 1988,
+    director: "Jorge Fuentes",
+    poster: posterCabinda,
+    duration: "82 min",
+    genre: ["Bélico", "Drama"],
+    synopsis: "Angola, finales de 1975. Mientras una directora de cine busca el argumento de su próxima película, la CIA prepara una invasión en gran escala contra Cabinda y las tropas cubanas se preparan para enfrentarla. La película reconstruye, con personajes de ficción, aquellos hechos históricos desde los dos lados del conflicto.",
+    videoUrl: "https://archive.org/embed/cabinda-pelicula-190-ano-1987.-carlos-cruz-oscar-de-los-reyes-oneida-hernandez-rene-de-la-cruz",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Carlos Cruz", role: "" },
+      { name: "Óscar de los Reyes", role: "" },
+      { name: "Oneida Hernández", role: "Mónica" },
+      { name: "René de la Cruz", role: "" },
+      { name: "Samuel Claxton", role: "" },
+      { name: "Daniel Jano", role: "" },
+      { name: "Francisca Mande", role: "" },
+      { name: "Max Álvarez", role: "Teniente Gómez" },
+      { name: "Emilio Marino", role: "" },
+      { name: "Tito Junco", role: "" },
+      { name: "Mauricio Rentería", role: "Teniente Alfaro" },
+      { name: "Pablo Menéndez", role: "" },
+      { name: "Víctor Luyundula", role: "" },
+      { name: "Rubén Breñas", role: "Comandante Vázquez" },
+      { name: "Nicolás Reynoso", role: "Sergio" }
+    ],
+    notes: "País: Cuba. Producciones Granma (Estudios Cinematográficos de las FAR); la copia abre con «Una producción Granma». Dirección y guion: Jorge Fuentes (ENDAC y tarjetas de la copia). Música: Silvio Rodríguez. Fotografía: Julio César Rodríguez. Edición: Nelson Ávila. Escenografía: Guillermo Mediavilla y Calixto Manzanares. Dirección de producción: Ramiro Araoz. Sonido: Candelario Montalvo. Asesor militar: Cor. Rafael Vásquez. Asesora dramatúrgica: Miriam Lezcano. Los rótulos iniciales de la copia dicen que los hechos ocurrieron a finales de 1975 en la República Popular de Angola y que se basan en el libro «Misión internacionalista»; los personajes norteamericanos y zairenses son producto de la imaginación. Versión cinematográfica de la serie de televisión homónima (1987). Año: 1988 según ENDAC; 1987 en IMDb, WatchWhatWhere y en el título del item de archive.org, que corresponden a la serie. Duración: 82 min en la copia de archive.org; ENDAC da 90 min (16 mm, color). Resolución de la copia: 320×218, con diálogos en otro idioma subtitulados en español incrustados. Reparto: ENDAC y créditos de la copia; Francisca Mande figura solo en los créditos de la copia."
+  }
 ];
 
 // ══════════════════════════════════════

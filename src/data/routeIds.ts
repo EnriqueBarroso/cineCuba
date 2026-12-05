@@ -60,6 +60,7 @@ export const movieIds: string[] = [
   "tiempo-de-amar-1983",
   "de-tal-pedro-tal-astilla-1985",
   "placido-1986",
+  "cabinda-1988",
   "pajaros-escopeta",
   "se-permuta",
   "vampiros-habana",
