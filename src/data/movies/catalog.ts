@@ -2191,6 +2191,25 @@ const movies1990s: Movie[] = [
     ],
     notes: "País: Cuba, Francia y España (coproducción de ICAIC, SFP, Televisión Española y Yalta Films, según EcuRed y los créditos de la copia, que llevan el © MCMXCII de ICAIC, TV Española y Yalta Film). EcuRed añade Rusia (en la ficha de la película) o Ucrania (en la de Solás); Wikipedia solo cita Cuba y TheTVDB solo Francia. Adaptación, guion y diálogos de Alba de Céspedes, Jean Cassies y Humberto Solás, a partir de la novela de Alejo Carpentier (1962). Fotografía de Livio Delgado; montaje de Nicole Dedieu y Jean Pierre Rogues. Concebida como serie de televisión y con versión para cine. Año: 1992 según las fichas de la película en Wikipedia y EcuRed y el © de la copia; 1991 según la filmografía de Solás en ambas; estreno en Francia en marzo de 1993 según TheTVDB. Duración: 135 min según el archivo de archive.org; 120 min según Wikipedia y EcuRed (versión de cine); 130 min según FilmAffinity; 247 min según TheTVDB (versión francesa). La copia de archive.org tiene una resolución de 490×360 (contenedor 4:3, con la imagen panorámica y bandas negras), con créditos en español; en ellos figuran voces de doblaje para Sofía (Anne Alvaro) y Esteban (Redjep Mitrovitsa). Los actores y sus personajes proceden de Wikipedia, EcuRed y TheTVDB; el premio Pitirre, de Wikipedia y EcuRed. Según Wikipedia y EcuRed, sin confirmar con una tercera fuente independiente: Festival de Gramado 1993, mejor fotografía (Livio Delgado) y mejor dirección artística."
   },
+  {
+    id: "cuarteto-de-la-habana-1999",
+    addedAt: "2026-12-07",
+    title: "Cuarteto de La Habana",
+    year: 1999,
+    director: "Fernando Colomo",
+    poster: "/placeholder.svg", // provisional
+    duration: "101 min",
+    genre: ["Comedia", "Romance"],
+    synopsis: "Walter, un joven músico madrileño, acaba de saber que su novia espera un hijo suyo cuando recibe un vídeo en el que una mujer cubana asegura ser su madre. Decide viajar a La Habana, donde conoce a Lita y a su familia, y allí se desata una cadena de enredos y equívocos sentimentales.",
+    videoUrl: "https://archive.org/embed/cuarteto-de-la-habana",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Mirta Ibarra", role: "Lita" },
+      { name: "Daisy Granados", role: "Nereida" }
+    ],
+    notes: "País: España (rodada en La Habana). Producción: Aurum Producciones, con El Paso Producciones Cinematográficas y StudioCanal; productor: Francisco Ramos. Guion: Julio Carrillo y Fernando Colomo. Fotografía: Livio Delgado. Incluida en el catálogo como excepción por su rodaje en La Habana y su reparto cubano. Otras fuentes dan una duración de 105 y 113 minutos; la copia dura 101."
+  },
 ];
 
 // ============================================================================
