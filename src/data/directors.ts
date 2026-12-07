@@ -885,6 +885,15 @@ export const directors: Director[] = [
     biography: "Jesús Díaz (La Habana, 1941 — Madrid, 2 de mayo de 2002) fue un escritor y cineasta cubano. Su primer libro, Los años duros (1966), obtuvo el Premio Casa de las Américas. En el cine trabajó en el ICAIC como documentalista y guionista: entre sus documentales figuran La sexta parte del mundo (1977, en codirección), Cincuenta y cinco hermanos (1978) y En tierra de Sandino (1978), y fue autor del guion de Clandestinos (1987), la ópera prima de Fernando Pérez. Dirigió dos largometrajes de ficción: Polvo rojo (1982), ambientada en la planta de níquel de Moa, y Lejanía (1985). Como narrador publicó, entre otras obras, Las iniciales de la tierra (1987), Las palabras perdidas (1992) y La piel y la máscara (1996). En los años noventa dejó Cuba y se instaló en España, donde en 1996 fundó la revista Encuentro de la cultura cubana, que publicó textos de autores cubanos del exilio.",
     activeYears: "1966-2002",
     awards: ["Premio Casa de las Américas por Los años duros (1966)"]
+  },
+  {
+    id: "jose-massip",
+    name: "José Massip",
+    birthYear: 1926,
+    deathYear: 2014,
+    nationality: "Cubano",
+    biography: "José Massip (La Habana, 1926 — 2014) fue cineasta y ensayista, una de las figuras fundadoras del cine cubano posterior a 1959. Estudió Filosofía y Letras en la Universidad de La Habana y Sociología en Harvard, y fue uno de los fundadores del ICAIC. Buena parte de su obra mira a la historia y a la figura de José Martí, como el documental Los tiempos del joven Martí (1960), premiado en el Festival de Leipzig en 1961, y el largometraje Páginas del diario de José Martí (1971). Dirigió también Baraguá (1986), película histórica sobre la Protesta de Baraguá, y la serie En silencio ha tenido que ser (1979). En 2012 recibió el Premio Nacional de Cine.",
+    awards: ["Premio Nacional de Cine de Cuba (2012)"]
   }
 ];
 

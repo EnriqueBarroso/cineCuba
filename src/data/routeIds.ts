@@ -243,6 +243,7 @@ export const directorIds: string[] = [
   "steven-soderbergh",
   "laurent-cantet",
   "jesus-diaz",
+  "jose-massip",
 ];
 
 export const eraIds: string[] = [
