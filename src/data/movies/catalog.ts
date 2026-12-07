@@ -4250,6 +4250,25 @@ const movies2010s: Movie[] = [
     ],
     notes: "País: Cuba. Producción: Aurora Film Productions (créditos de la copia y ENDAC), el grupo de producción que Alfredo Ureta creó en 2000 según EcuRed.La copia abre con la tarjeta del ICAIC y lo cita entre los colaboradores, junto a la Oficina Nuevos Realizadores ICAIC, el Movimiento Nacional de Video, la Asociación Hermanos Saíz y Producciones La Isla de Cuba en Montreal; la Fundación del Nuevo Cine Latinoamericano la registra como «Cuba: ICAIC». La descripción del item de archive.org la presenta como coproducción cubano-española; ninguna otra fuente lo confirma. Guion y dirección: Alfredo Ureta (créditos de la copia, ENDAC, EcuRed y FNCL). Producción: Alfredo Ureta y Alexis Yero Pupo; producción ejecutiva: Susel Ochoa y Alfredo Ureta. Fotografía: Alejandro Pérez. Música original: Juan Antonio Leyva y Magda Rosa Galbán. Diseño de banda sonora: Osmani Olivare. Efectos visuales: Abel Milanés. Dedicada «a la memoria de Raúl García». Año: 2010 según ENDAC y la FNCL; IMDb da 2011 (estreno en Cuba el 12 de mayo de 2011) y la biografía del director en EcuRed también la fecha en 2011. Versión: la copia es el montaje del director («director's cut») subido por Enrique y dura 85 min, lo mismo que la FNCL; ninguna fuente consultada explica en qué se diferencia de la versión original. El final incluye imágenes de archivo de balseros y fotografías familiares. Copia en color a 1920×1080."
   },
+  {
+    id: "club-habana-2010",
+    addedAt: "2026-12-07",
+    title: "Club Habana",
+    year: 2010,
+    director: "Jorge Herrera",
+    poster: "/placeholder.svg", // provisional
+    duration: "80 min",
+    genre: ["Drama"],
+    synopsis: "Bárbara, una joven artista plástica, está a punto de viajar a España para presentar una exposición de sus cuadros. La noche antes, un huracán la obliga a refugiarse hasta el amanecer en un club nocturno de La Habana, donde coincide con personas de conflictos e intereses muy distintos. Esa noche la arrastra a un pequeño mundo que funciona como reflejo de la sociedad cubana actual.",
+    videoUrl: "https://archive.org/embed/club-habana-pelicula-cubana-2010",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Luis Alberto García", role: "Barman" },
+      { name: "Enrique Molina", role: "Manolo" }
+    ],
+    notes: "País: Cuba (producción independiente). Producción: Green Line Pictures y Fenix Pictures, en asociación con Producciones de la 5ta Avenida y con la colaboración especial de Teatro El Público. Rodada en La Habana. Filmaffinity la lista como coproducción Ecuador-Alemania-Cuba y Cinando como producción de EE. UU.; los títulos de la copia mencionan a Green Line Pictures, Medaril S.A. y Producciones de la 5ta Avenida. Agradece a la Oficina de Creación Artística del ICAIC y al Festival de Cine Pobre de Gibara."
+  },
 ];
 
 // ============================================================================

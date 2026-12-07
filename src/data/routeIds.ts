@@ -174,6 +174,7 @@ export const movieIds: string[] = [
   "esteban-2016",
   "melaza-2012",
   "la-mirada-2010",
+  "club-habana-2010",
   "el-regreso-2018",
   "el-techo-2016",
   "por-que-lloran-mis-amigas-2018",
