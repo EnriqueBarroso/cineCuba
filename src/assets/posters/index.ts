@@ -19,6 +19,7 @@ export { default as posterUltimaCena } from './la-ultima-cena.jpg';
 export { default as posterRetratoTeresa } from './retrato-de-teresa.jpg';
 export { default as posterNoHaySabadoSinSol } from './no-hay-sabado-sin-sol.jpg';
 export { default as posterMaluala } from './maluala.jpg';
+export { default as posterAquellaLargaNoche } from './aquella-larga-noche.jpg';
 export { default as posterPattyCandela } from './patty-candela.jpg';
 export { default as posterRancheador } from './rancheador.jpg';
 export { default as posterMella } from './mella.jpg';
