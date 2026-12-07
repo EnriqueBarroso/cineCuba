@@ -55,6 +55,8 @@ export const HeroSection = () => {
   const title = saga?.title ?? movieData?.title ?? "";
   const fallbackPoster = saga?.poster || movieData?.poster;
   const visual = movie.image || fallbackPoster;
+  // Punto de enfoque horizontal (focusX, 0–100 %): evita cortar al protagonista en el móvil.
+  const focusX = movie.image && typeof movie.focusX === "number" ? `${movie.focusX}%` : "50%";
 
   const openInfo = () => {
     setInfo(
@@ -111,6 +113,7 @@ export const HeroSection = () => {
                 loading={currentIndex === 0 ? "eager" : "lazy"}
                 fetchPriority="high"
                 className="w-full h-full object-cover object-top"
+                style={{ objectPosition: `${focusX} top` }}
               />
             )}
             {/* Degradado oscuro para que el texto se lea sobre la imagen */}
@@ -172,6 +175,7 @@ export const HeroSection = () => {
                     loading={currentIndex === 0 ? "eager" : "lazy"}
                     fetchPriority="high"
                     className="w-full h-full object-cover"
+                    style={{ objectPosition: `${focusX} center` }}
                   />
                 )}
               </motion.div>

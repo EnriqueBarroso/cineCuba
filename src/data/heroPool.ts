@@ -24,6 +24,17 @@ import {
   heroElpidio,
   heroAlgoMasQueSonar,
   heroNicanor,
+  heroDoceSillas,
+  heroMuerteBurocrata,
+  heroAventurasJuanQuinQuin,
+  heroPrimeraCargaAlMachete,
+  heroElBrigadista,
+  heroSobrevivientes,
+  heroSuiteHabana,
+  heroVivaCuba,
+  heroBoletoAlParaiso,
+  heroInocencia,
+  heroElMundoDeNelsito,
 } from "@/assets/hero";
 
 export interface HeroEntry {
@@ -34,6 +45,12 @@ export interface HeroEntry {
   badge: string;
   // Imagen de escena panorámica (opcional). Si no existe, se usa el póster como fallback.
   image?: string;
+  /**
+   * Punto de enfoque horizontal de la imagen, en % (0 = borde izquierdo, 50 = centro, por defecto).
+   * Sirve sobre todo en el móvil, donde la imagen se recorta en vertical: si el protagonista
+   * está a la izquierda, un valor como 25 evita que se corte.
+   */
+  focusX?: number;
   /** Si es true y HERO_CONFIG.usePinned está activo, aparece siempre en el hero. */
   pinned?: boolean;
 }
@@ -123,10 +140,102 @@ export const HERO_POOL: HeroEntry[] = [
     year: "1979",
     director: "Juan Padrón",
     image: heroElpidio,
-    // TODO (Enrique): escribe la descripción y el badge. Mientras estén vacíos, esta entrada
-    // NO entra en la rotación del hero (así no se muestra una diapositiva sin texto).
-    description: "",
-    badge: ""
+    description: "El coronel mambí más querido de Cuba lucha por la independencia contra el ejército español y el general Resoplez.",
+    badge: "Animación Clásica"
+  },
+  // === Ampliación del carrusel (dic 2026) ===
+  {
+    id: "doce-sillas",
+    year: "1962",
+    director: "Tomás Gutiérrez Alea",
+    image: heroDoceSillas,
+    focusX: 35,
+    description: "Un aristócrata y su antiguo chófer buscan una fortuna escondida en una de doce sillas. Una aventura llena de enredos.",
+    badge: "Comedia Clásica"
+  },
+  {
+    id: "muerte-burocrata",
+    year: "1966",
+    director: "Tomás Gutiérrez Alea",
+    image: heroMuerteBurocrata,
+    description: "Recuperar el carné laboral de su tío recién enterrado parece sencillo. Hasta que la burocracia convierte todo en una pesadilla.",
+    badge: "Comedia Negra"
+  },
+  {
+    id: "aventuras-juan-quin-quin",
+    year: "1967",
+    director: "Julio García Espinosa",
+    image: heroAventurasJuanQuinQuin,
+    description: "Juan Quin Quín pasa de una aventura a otra entre huidas, combates y situaciones disparatadas. Acción y humor a ritmo de cine popular.",
+    badge: "Aventura Clásica"
+  },
+  {
+    id: "primera-carga-al-machete",
+    year: "1969",
+    director: "Manuel Octavio Gómez",
+    image: heroPrimeraCargaAlMachete,
+    description: "La lucha independentista cubana llega a la pantalla con una puesta en escena cruda y una mirada casi documental.",
+    badge: "Drama Histórico"
+  },
+  {
+    id: "el-brigadista",
+    year: "1977",
+    director: "Octavio Cortázar",
+    image: heroElBrigadista,
+    focusX: 38,
+    description: "En 1961, un joven alfabetizador llega a una zona rural para enseñar a leer en plena amenaza de bandas armadas.",
+    badge: "Drama Social"
+  },
+  {
+    id: "sobrevivientes",
+    year: "1979",
+    director: "Tomás Gutiérrez Alea",
+    image: heroSobrevivientes,
+    description: "Una familia burguesa decide encerrarse para sobrevivir a los cambios políticos. El aislamiento acabará transformándolo todo.",
+    badge: "Sátira Social"
+  },
+  {
+    id: "suite-habana-2003",
+    year: "2003",
+    director: "Fernando Pérez",
+    image: heroSuiteHabana,
+    focusX: 15,
+    description: "Un día en La Habana contado a través de sus habitantes. Historias silenciosas, sueños y realidades de una ciudad llena de contrastes.",
+    badge: "Documental Urbano"
+  },
+  {
+    id: "viva-cuba",
+    year: "2005",
+    director: "Juan Carlos Cremata",
+    image: heroVivaCuba,
+    focusX: 42,
+    description: "Malú y Jorgito, amigos inseparables, se escapan para impedir que la madre de Malú se la lleve de Cuba.",
+    badge: "Aventura Familiar"
+  },
+  {
+    id: "boleto-al-paraiso",
+    year: "2010",
+    director: "Gerardo Chijona",
+    image: heroBoletoAlParaiso,
+    focusX: 30,
+    description: "Basada en hechos reales: en 1993, unos jóvenes rockeros buscan refugio en un sanatorio a un precio terrible.",
+    badge: "Drama Juvenil"
+  },
+  {
+    id: "inocencia",
+    year: "2018",
+    director: "Alejandro Gil",
+    image: heroInocencia,
+    description: "La historia de los ocho estudiantes de Medicina fusilados en 1871. Una película sobre la memoria, la injusticia y la dignidad.",
+    badge: "Drama Histórico"
+  },
+  {
+    id: "el-mundo-de-nelsito-2022",
+    year: "2022",
+    director: "Fernando Pérez",
+    image: heroElMundoDeNelsito,
+    description: "Nelsito, un adolescente con autismo, se escapa de casa y su imaginación transforma a cada persona que encuentra.",
+    badge: "Comedia Dramática"
   },
 ];
 
