@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -399,6 +399,24 @@ const movies1960s: Movie[] = [
       { name: "René de la Cruz", role: "" }
     ],
     notes: "País: Cuba. Producción: ICAIC; producción de Juan Vilar. Fotografía: Jorge Haydú. Edición: Mario González. Sonido: Eugenio Vesa y Adalberto Jiménez. Música: Leo Brouwer. Blanco y negro. Primer largometraje de ficción de José Massip y debut cinematográfico de Daisy Granados. Su título de producción fue «Pablo». Otras fuentes dan el año 1963 o 1965 y una duración de 86 minutos."
+  },
+  {
+    id: "un-dia-en-el-solar-1965",
+    addedAt: "2026-12-07",
+    title: "Un día en el solar",
+    year: 1965,
+    director: "Eduardo Manet",
+    poster: posterUnDiaEnElSolar,
+    duration: "85 min",
+    genre: ["Musical", "Comedia"],
+    synopsis: "Película musical que traslada a la pantalla el ballet «El solar» de Alberto Alonso. Durante un día, el filme recorre la vida cotidiana, las costumbres y la música de una casa de vecindad de La Habana, con sus personajes, sus rivalidades y sus fiestas.",
+    videoUrl: "https://archive.org/embed/un-dia-en-el-solar",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Alicia Bustamante", role: "" }
+    ],
+    notes: "País: Cuba. Producción: ICAIC; productor: Miguel Mendoza. Argumento: Lisandro Otero. Guion: Eduardo Manet y Julio García Espinosa, basado en una idea y en el ballet «El solar» de Alberto Alonso. Fotografía: Ramón F. Suárez. Edición: Nelson Rodríguez. Música: Tony Taño. Sonido: Eugenio Vesa y Germinal Hernández. Con la participación del Conjunto Experimental de Danza. En color. Según ENDAC fue el primer largometraje en color del ICAIC. Otras fuentes dan una duración de 86 a 90 minutos."
   },
 ];
 

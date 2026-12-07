@@ -39,6 +39,7 @@ export const movieIds: string[] = [
   "primera-carga-al-machete",
   "el-joven-rebelde-1961",
   "la-decision-1964",
+  "un-dia-en-el-solar-1965",
   "soy-cuba",
   "hombre-maisinicu",
   "de-cierta-manera",

@@ -52,6 +52,7 @@ export { default as posterDeTalPedroTalAstilla } from './de-tal-pedro-tal-astill
 export { default as posterPlacido } from './placido.jpg';
 export { default as posterCabinda } from './cabinda.jpg';
 export { default as posterBaragua } from './baragua.jpg';
+export { default as posterUnDiaEnElSolar } from './un-dia-en-el-solar.jpg';
 export { default as posterLasNochesDeConstantinopla } from './las-noches-de-constantinopla.jpg';
 export { default as posterEnTresYDos } from './en-tres-y-dos.jpg';
 export { default as posterNoviaDavid } from './una-novia-para-david.jpg';
