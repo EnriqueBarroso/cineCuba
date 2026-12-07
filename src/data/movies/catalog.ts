@@ -247,10 +247,10 @@ const movies1960s: Movie[] = [
     year: 1967,
     director: "Julio García Espinosa",
     poster: posterJuanQuinQuin,
-    duration: "110 min",
+    duration: "107 min",
     genre: ["Comedia", "Aventuras"],
     synopsis: "Juan Quin Quín es un guajiro que trabaja en diversos oficios mientras lucha contra la injusticia en la Cuba prerrevolucionaria. Una aventura picaresca con humor y crítica social.",
-    videoUrl: 'https://www.youtube.com/embed/cT3vjbkNY9o',
+    videoUrl: 'https://archive.org/embed/aventuras-de-juan-quin-quin-pelicula-cubana-1967',
     trailerUrl: 'https://www.youtube.com/embed/_HilxAW2dg4',
     awards: [
       { name: "Festival de Karlovy Vary", year: 1967, category: "Premio Especial del Jurado" }
