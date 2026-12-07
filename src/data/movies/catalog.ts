@@ -9,7 +9,7 @@ import type { Movie } from './types';
 // Gracias al archivo index.ts, ahora importamos todo de una sola vez.
 import {
   // 60s
-  posterLucia, posterBurocrata, poster12Sillas, posterJuanQuinQuin, posterMemoriasSub, posterSoyCuba, posterHistoriasRevolucion, posterPrimeraCargaMachete, posterElHuesped,
+  posterLucia, posterBurocrata, poster12Sillas, posterJuanQuinQuin, posterMemoriasSub, posterSoyCuba, posterHistoriasRevolucion, posterPrimeraCargaMachete, posterElHuesped, posterElJovenRebelde,
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
@@ -347,6 +347,35 @@ const movies1960s: Movie[] = [
       { name: "Raúl Pomares", role: "" }
     ],
     notes: "Producida por el ICAIC, en blanco y negro y 35 mm, con motivo del centenario de la Guerra de los Diez Años (1868). Guion: Manuel Octavio Gómez, Alfredo L. del Cueto, Jorge Herrera y Julio García Espinosa. Cámara en mano: Jorge Herrera. Música: Leo Brouwer; canciones de Pablo Milanés. Montaje: Nelson Rodríguez. Vestuario: María Elena Molinet. Su estilo, a medio camino entre el noticiario y la cámara en mano, se ha vinculado al Tercer Cine."
+  },
+  {
+    id: "el-joven-rebelde-1961",
+    addedAt: "2026-12-07",
+    title: "El joven rebelde",
+    year: 1961,
+    director: "Julio García Espinosa",
+    poster: posterElJovenRebelde,
+    duration: "82 min",
+    genre: ["Drama", "Bélico"],
+    synopsis: "Pedro, un joven campesino impetuoso, deja su hogar para unirse al Ejército Rebelde en la Sierra Maestra. Allí choca con sus superiores y con la disciplina de la guerrilla, y entre compañeros de todas partes de la isla empieza a aprender lo que significa ser un combatiente.",
+    videoUrl: "https://archive.org/embed/el-joven-rebelde-1962",
+    trailerUrl: "",
+    awards: [
+      { name: "Festival Internacional de Cine de Karlovy Vary", year: 1962, category: "Premio al Joven Creador" }
+    ],
+    cast: [
+      { name: "Blas Mora", role: "Pedro" },
+      { name: "Wember Bros", role: "Artemisa" },
+      { name: "José Yedra", role: "Habana" },
+      { name: "Carlos Sessano", role: "Guatemala" },
+      { name: "Leonel Allegues", role: "Campuchuela" },
+      { name: "Inocencio Téllez", role: "Manzanillo" },
+      { name: "Rolando Menéndez", role: "Nuevitas" },
+      { name: "Luis Oropesa", role: "Bayamo" },
+      { name: "Reinaldo Miravalles", role: "" },
+      { name: "Ángel Espasande", role: "" }
+    ],
+    notes: "País: Cuba. Producción: ICAIC (créditos de la copia, EcuRed y ENDAC); productor, José Fraga López. Argumento de Cesare Zavattini; guion de Cesare Zavattini, Julio García Espinosa, José Massip, Héctor García Mesa y José Hernández (créditos de la copia, EcuRed y ENDAC). Música: Leo Brouwer (EcuRed y ENDAC; la copia no muestra tarjeta de música). Fotografía: Juan Mariné. Montaje: Mario González. Operador de cámara: Ramón F. Suárez. Escenografía: Pedro G. Espinosa. Sonido: Eugenio Vesa. Año: 1961 según EcuRed, ENDAC e IMDb; MUBI y el título del item de archive.org dan 1962. Duración: 82 min en la copia de archive.org, completa con créditos y «fin»; IMDb y MUBI dan 82-83 min y ENDAC, 87 min. En los créditos, Reinaldo Miravalles y Ángel Espasande figuran como actuación especial, sin personaje. Contiene escenas de combate armado. Copia en blanco y negro a 472×360."
   },
 ];
 

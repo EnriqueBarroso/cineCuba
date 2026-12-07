@@ -37,6 +37,7 @@ export const movieIds: string[] = [
   "lucia-1968",
   "memorias-subdesarrollo",
   "primera-carga-al-machete",
+  "el-joven-rebelde-1961",
   "soy-cuba",
   "hombre-maisinicu",
   "de-cierta-manera",

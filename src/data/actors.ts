@@ -295,6 +295,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'angel-espasande',
+    name: 'Ángel Espasande',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'angel-torano',
     name: 'Ángel Toraño',
     nationality: 'Cubano',
@@ -574,6 +581,13 @@ export const actors: Actor[] = [
   {
     id: 'carlos-luis-gonzalez',
     name: 'Carlos Luis González',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'carlos-sessano',
+    name: 'Carlos Sessano',
     nationality: 'Cubano',
     biography: '',
     awards: [],
@@ -1250,6 +1264,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'inocencio-tellez',
+    name: 'Inocencio Téllez',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'irela-bravo',
     name: 'Irela Bravo',
     birthYear: 1953,
@@ -1521,6 +1542,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'jose-yedra',
+    name: 'José Yedra',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'juan-carlos-rosello',
     name: 'Juan Carlos Roselló',
     nationality: 'Cubano',
@@ -1609,6 +1637,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'leonel-allegues',
+    name: 'Leonel Allegues',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'leonor-arocha',
     name: 'Leonor Arocha',
     nationality: 'Cubana',
@@ -1678,6 +1713,13 @@ export const actors: Actor[] = [
   {
     id: 'luis-manuel-alvarez',
     name: 'Luis Manuel Álvarez',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'luis-oropesa',
+    name: 'Luis Oropesa',
     nationality: 'Cubano',
     biography: '',
     awards: [],
@@ -2449,6 +2491,13 @@ export const actors: Actor[] = [
     ],
   },
   {
+    id: 'rolando-menendez',
+    name: 'Rolando Menéndez',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'rolando-nunez',
     name: 'Rolando Núñez',
     nationality: 'Cubano',
@@ -2811,6 +2860,13 @@ export const actors: Actor[] = [
   {
     id: 'waldo-franco',
     name: 'Waldo Franco',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'wember-bros',
+    name: 'Wember Bros',
     nationality: 'Cubano',
     biography: '',
     awards: [],
