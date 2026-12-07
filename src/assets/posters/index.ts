@@ -177,6 +177,7 @@ export { default as posterYaNoEsAntes } from './ya-no-es-antes.jpg';
 export { default as posterYuli } from './yuli.jpg';
 export { default as posterEsteban } from './esteban.jpg';
 export { default as posterMelaza } from './melaza.jpg';
+export { default as posterLaMirada } from './la-mirada.jpg';
 
 // === 2020s ===
 export { default as posterElMundoDeNelsito } from './el-mundo-de-nelsito.jpg';

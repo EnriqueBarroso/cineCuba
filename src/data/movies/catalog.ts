@@ -19,7 +19,7 @@ import {
   // 2000s
   posterListaEspera, posterAntesAnochezca, posterPataNegra, posterNada, posterVideoDeFamilia, posterHacerseSueco, posterMielOshun, posterEntreCiclones, posterSuite, posterAunqueEstesLejos, posterTresVecesDos, posterPerfectoAmor, posterBailandoCha, posterVivaCuba, posterBarrioCuba, poster90Millas, posterFrutas, posterReyHabana, posterHabanaBlues, posterElBenny, posterPaginasMauricio, posterPersonalBelongings, posterElEdenPerdido, posterCaminoEden, posterCuernoAbundancia, posterCercania, posterChe, posterCheArgentino, posterDiosesRotos,
   // 2010s
-  posterYuli, posterEsteban, posterMelaza, posterYaNoEsAntes, posterInsumisas, posterUltimosDias, posterVuelosProhibidos, posterMarti, posterMemoria, posterChala, posterJuanDeLosMuertos, posterHabanastation, posterSergioSerguei, posterInocencia,
+  posterYuli, posterEsteban, posterMelaza, posterLaMirada, posterYaNoEsAntes, posterInsumisas, posterUltimosDias, posterVuelosProhibidos, posterMarti, posterMemoria, posterChala, posterJuanDeLosMuertos, posterHabanastation, posterSergioSerguei, posterInocencia,
   posterJuliette,
   posterRosaLaChina,
   posterEnfinElMar,
@@ -4154,7 +4154,38 @@ const movies2010s: Movie[] = [
       { name: "Enithzabel Castrellón", role: "Alina" }
     ],
     notes: "País: Cuba, Francia y Panamá. Ópera prima de Carlos Lechuga (dirección y guion). Producciones de la 5ta Avenida, en coproducción con 13 Production–Promenades Films y Jaguar Films, con Arte France Cinéma (que abre la copia con «presenta»; también aparece Ibermedia). Producción: Inti Herrera y Claudia Calviño; coproductores: Paul Saadoun, Cyrille Pérez, Gilles Pérez, Samuel Chauvin y Luis Pacheco (cartel y Habanero Film Sales; EcuRed y IFFR difieren en la lista de productores). Fotografía: Ernesto Calzado y Luis Franco. Montaje: Luis Ernesto Doñas. Música: Jesús Cruz. Diseño de sonido: Rubén Valdés. Dirección de arte: Alain Ortiz. Vestuario: Alicia Arteaga. Estreno mundial en el Festival de La Habana 2012 (competencia de ópera prima) y estreno internacional en el Festival de Róterdam 2013 (sección Bright Future). Duración: 82 min en la copia de archive.org, con créditos finales completos; las fuentes dan 80 min. Resolución de la copia: 846×480 (16:9). Apoyos a la producción: Fundación Hubert Bals (Róterdam), CINERGIA e Ibermedia (cartel y EcuRed); no son premios. Málaga 2013: Biznaga de Plata (Habanero Film Sales y Filmin); EcuRed lo da como «Mejor Película Latinoamericana», categoría que solo cita esa fuente. Otros premios que cita solo Habanero Film Sales: Trinidad & Tobago 2013 (mejor largometraje de ficción), NEFIAC 2013 (mejor película de un cineasta emergente), Mannheim-Heidelberg 2013, Belgrado 2014 (Premio de la Crítica) y Gasparilla 2014."
-  }
+  },
+  {
+    id: "la-mirada-2010",
+    addedAt: "2026-12-07",
+    title: "La mirada",
+    year: 2010,
+    director: "Alfredo Ureta",
+    poster: posterLaMirada,
+    duration: "85 min",
+    genre: ["Drama", "Road Movie"],
+    synopsis: "Un cubano de unos cuarenta años vuelve a la isla después de quince años fuera para asistir a la boda de su hermana en Santa Clara. En el viaje por carretera va dando «botella» a desconocidos, y cada encuentro le devuelve una parte de la realidad del país que dejó atrás.",
+    videoUrl: "https://archive.org/embed/la-mirada-director-s-cut-pelicula-cubana-sobre-un-emigrante-cine-cubano",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Néstor Jiménez", role: "Emigrante" },
+      { name: "Galia González", role: "Muchacha" },
+      { name: "Salvador Palomino", role: "Buscavida" },
+      { name: "Rafael Martínez", role: "Policía" },
+      { name: "Gustavo Miquet", role: "Santero" },
+      { name: "Liset Meléndez", role: "Embarazada" },
+      { name: "Andrés Serrano", role: "Esposo de la embarazada" },
+      { name: "Adrián Melis", role: "Vendedor 1 de guayabas" },
+      { name: "Francisco Estévez", role: "Vendedor 2 de guayabas" },
+      { name: "Gabriela Guerra", role: "Curadora" },
+      { name: "Omar Franco", role: "Voz del buscavidas" },
+      { name: "Eman Xor Oña", role: "Voz del santero" },
+      { name: "Maura Morales Agüero", role: "Locutora de radio" },
+      { name: "Antonio Gómez Seijas", role: "Locutor de radio" }
+    ],
+    notes: "País: Cuba. Producción: Aurora Film Productions (créditos de la copia y ENDAC), el grupo de producción que Alfredo Ureta creó en 2000 según EcuRed.La copia abre con la tarjeta del ICAIC y lo cita entre los colaboradores, junto a la Oficina Nuevos Realizadores ICAIC, el Movimiento Nacional de Video, la Asociación Hermanos Saíz y Producciones La Isla de Cuba en Montreal; la Fundación del Nuevo Cine Latinoamericano la registra como «Cuba: ICAIC». La descripción del item de archive.org la presenta como coproducción cubano-española; ninguna otra fuente lo confirma. Guion y dirección: Alfredo Ureta (créditos de la copia, ENDAC, EcuRed y FNCL). Producción: Alfredo Ureta y Alexis Yero Pupo; producción ejecutiva: Susel Ochoa y Alfredo Ureta. Fotografía: Alejandro Pérez. Música original: Juan Antonio Leyva y Magda Rosa Galbán. Diseño de banda sonora: Osmani Olivare. Efectos visuales: Abel Milanés. Dedicada «a la memoria de Raúl García». Año: 2010 según ENDAC y la FNCL; IMDb da 2011 (estreno en Cuba el 12 de mayo de 2011) y la biografía del director en EcuRed también la fecha en 2011. Versión: la copia es el montaje del director («director's cut») subido por Enrique y dura 85 min, lo mismo que la FNCL; ninguna fuente consultada explica en qué se diferencia de la versión original. El final incluye imágenes de archivo de balseros y fotografías familiares. Copia en color a 1920×1080."
+  },
 ];
 
 // ============================================================================

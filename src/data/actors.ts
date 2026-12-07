@@ -69,6 +69,13 @@ export const actors: Actor[] = [
     ],
   },
   {
+    id: 'adrian-melis',
+    name: 'Adrián Melis',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'adriana-sanchez-estupinan',
     name: 'Adriana Sánchez Estupiñán',
     nationality: 'Cubana',
@@ -281,6 +288,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'andres-serrano',
+    name: 'Andrés Serrano',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'andros-perugorria',
     name: 'Andros Perugorría',
     nationality: 'Cubano',
@@ -319,6 +333,13 @@ export const actors: Actor[] = [
     id: 'antonia-valdes',
     name: 'Antonia Valdés',
     nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'antonio-gomez-seijas',
+    name: 'Antonio Gómez Seijas',
+    nationality: 'Cubano',
     biography: '',
     awards: [],
   },
@@ -1031,6 +1052,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'francisco-estevez',
+    name: 'Francisco Estévez',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'francisco-gattorno',
     name: 'Francisco Gattorno',
     nationality: 'Cubano',
@@ -1083,6 +1111,20 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'gabriela-guerra',
+    name: 'Gabriela Guerra',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'galia-gonzalez',
+    name: 'Galia González',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'gaspar-de-santelices',
     name: 'Gaspar de Santelices',
     nationality: 'Cubano',
@@ -1121,6 +1163,13 @@ export const actors: Actor[] = [
     id: 'gilda-bello',
     name: 'Gilda Bello',
     nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'gustavo-miquet',
+    name: 'Gustavo Miquet',
+    nationality: 'Cubano',
     biography: '',
     awards: [],
   },
@@ -1679,6 +1728,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'liset-melendez',
+    name: 'Liset Meléndez',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'lourdes-fernandez',
     name: 'Lourdes Fernández',
     nationality: 'Cubana',
@@ -1852,6 +1908,13 @@ export const actors: Actor[] = [
       "Premio Nacional del Humor (2016)",
       "Sello 65 Aniversario del ICAIC por la obra de toda la vida (2024)",
     ],
+  },
+  {
+    id: 'maura-morales-aguero',
+    name: 'Maura Morales Agüero',
+    nationality: 'Cubana',
+    biography: '',
+    awards: [],
   },
   {
     id: 'mauricio-renteria',
@@ -2266,6 +2329,13 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'rafael-martinez',
+    name: 'Rafael Martínez',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
     id: 'ramon-brito',
     name: 'Ramón Brito',
     nationality: 'Cubano',
@@ -2542,6 +2612,13 @@ export const actors: Actor[] = [
   {
     id: 'ruben-brenas',
     name: 'Rubén Breñas',
+    nationality: 'Cubano',
+    biography: '',
+    awards: [],
+  },
+  {
+    id: 'salvador-palomino',
+    name: 'Salvador Palomino',
     nationality: 'Cubano',
     biography: '',
     awards: [],
