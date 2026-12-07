@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -1590,7 +1590,29 @@ const movies1980s: Movie[] = [
       { name: "Nicolás Reynoso", role: "Sergio" }
     ],
     notes: "País: Cuba. Producciones Granma (Estudios Cinematográficos de las FAR); la copia abre con «Una producción Granma». Dirección y guion: Jorge Fuentes (ENDAC y tarjetas de la copia). Música: Silvio Rodríguez. Fotografía: Julio César Rodríguez. Edición: Nelson Ávila. Escenografía: Guillermo Mediavilla y Calixto Manzanares. Dirección de producción: Ramiro Araoz. Sonido: Candelario Montalvo. Asesor militar: Cor. Rafael Vásquez. Asesora dramatúrgica: Miriam Lezcano. Los rótulos iniciales de la copia dicen que los hechos ocurrieron a finales de 1975 en la República Popular de Angola y que se basan en el libro «Misión internacionalista»; los personajes norteamericanos y zairenses son producto de la imaginación. Versión cinematográfica de la serie de televisión homónima (1987). Año: 1988 según ENDAC; 1987 en IMDb, WatchWhatWhere y en el título del item de archive.org, que corresponden a la serie. Duración: 82 min en la copia de archive.org; ENDAC da 90 min (16 mm, color). Resolución de la copia: 320×218, con diálogos en otro idioma subtitulados en español incrustados. Reparto: ENDAC y créditos de la copia; Francisca Mande figura solo en los créditos de la copia."
-  }
+  },
+  {
+    id: "baragua-1986",
+    addedAt: "2026-12-07",
+    title: "Baraguá",
+    year: 1986,
+    director: "José Massip",
+    poster: posterBaragua,
+    duration: "106 min",
+    genre: ["Drama", "Histórico"],
+    synopsis: "Reconstruye la Protesta de Baraguá del 15 de marzo de 1878, cuando el general Antonio Maceo se entrevista con el general español Arsenio Martínez Campos y rechaza el Pacto del Zanjón porque no reconoce la independencia de Cuba ni la abolición de la esclavitud. Aquel gesto mantuvo viva la lucha cubana por la independencia.",
+    videoUrl: "https://archive.org/embed/baragua-pelicula-176-ano-1986.-mario-balmaseda-nelson-villagra-sergio-corrieri-rene-de-la-cruz",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Mario Balmaseda", role: "Antonio Maceo" },
+      { name: "José Antonio Rodríguez", role: "Máximo Gómez" },
+      { name: "Nelson Villagra", role: "Arsenio Martínez Campos" },
+      { name: "Sergio Corrieri", role: "Vicente García" },
+      { name: "René de la Cruz", role: "Evaristo Encarnación" }
+    ],
+    notes: "País: Cuba. Producción: ICAIC en colaboración con los Estudios Cinematográficos y de Televisión de las FAR. Producción ejecutiva: Santiago Llapur. Fotografía: Julio Simoneau. Montaje: Roberto Bravo. Sonido: Germinal Hernández. Asesoramiento histórico: Eusebio Leal (Comisión de Historia de las FAR). Otras fuentes dan una duración de 105 y 111 minutos."
+  },
 ];
 
 // ══════════════════════════════════════

@@ -63,6 +63,7 @@ export const movieIds: string[] = [
   "de-tal-pedro-tal-astilla-1985",
   "placido-1986",
   "cabinda-1988",
+  "baragua-1986",
   "pajaros-escopeta",
   "se-permuta",
   "vampiros-habana",
