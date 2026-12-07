@@ -34,6 +34,19 @@ export default defineConfig(({ mode }) => ({
   ssgOptions: {
     script: "async",
     formatting: "minify",
+    // U+FFFD sobrante en el HTML prerenderizado. Causa: React 18.3.1 (renderToPipeableStream) escribe en
+    // bloques de 2048 bytes; cuando el siguiente carácter multibyte (á, «, •…) no cabe en el hueco que
+    // queda, lo pasa entero al bloque siguiente, pero envía el bloque completo con el último byte sin
+    // rellenar (0x00). jsdom, que vite-react-ssg usa después, descarta ese NUL dentro de un texto, pero en
+    // un valor de atributo lo convierte en U+FFFD (p. ej. aria-label="Añadir «Antes de que anochezca�»…").
+    // No se pierde ningún carácter: el U+FFFD es un añadido, así que quitarlo deja el texto correcto.
+    // scripts/check-dist-encoding.ts comprueba después del build que no queda ninguno en dist/.
+    onPageRendered: (route: string, html: string) => {
+      const count = html.split("�").length - 1;
+      if (count === 0) return html;
+      console.warn(`encoding: ${route} → ${count} U+FFFD eliminado${count === 1 ? "" : "s"}`);
+      return html.replaceAll("�", "");
+    },
     includedRoutes: async () => [
       "/",
       "/peliculas",

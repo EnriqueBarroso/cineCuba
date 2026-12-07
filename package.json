@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsx scripts/generate-sitemap.ts && vite-react-ssg build",
+    "build": "tsx scripts/generate-sitemap.ts && vite-react-ssg build && tsx scripts/check-dist-encoding.ts",
     "build:dev": "vite-react-ssg build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",
