@@ -377,6 +377,29 @@ const movies1960s: Movie[] = [
     ],
     notes: "País: Cuba. Producción: ICAIC (créditos de la copia, EcuRed y ENDAC); productor, José Fraga López. Argumento de Cesare Zavattini; guion de Cesare Zavattini, Julio García Espinosa, José Massip, Héctor García Mesa y José Hernández (créditos de la copia, EcuRed y ENDAC). Música: Leo Brouwer (EcuRed y ENDAC; la copia no muestra tarjeta de música). Fotografía: Juan Mariné. Montaje: Mario González. Operador de cámara: Ramón F. Suárez. Escenografía: Pedro G. Espinosa. Sonido: Eugenio Vesa. Año: 1961 según EcuRed, ENDAC e IMDb; MUBI y el título del item de archive.org dan 1962. Duración: 82 min en la copia de archive.org, completa con créditos y «fin»; IMDb y MUBI dan 82-83 min y ENDAC, 87 min. En los créditos, Reinaldo Miravalles y Ángel Espasande figuran como actuación especial, sin personaje. Contiene escenas de combate armado. Copia en blanco y negro a 472×360."
   },
+  {
+    id: "la-decision-1964",
+    addedAt: "2026-12-07",
+    title: "La decisión",
+    year: 1964,
+    director: "José Massip",
+    poster: "/placeholder.svg", // provisional
+    duration: "85 min",
+    genre: ["Drama", "Romance"],
+    synopsis: "Santiago de Cuba, 1956. Pablo, un joven mulato que estudia en la universidad, está enamorado de María, a quien, pese a la buena posición de su familia, los círculos sociales de la ciudad no aceptan por el color de su piel. En plena época de luchas obreras y conspiración contra la dictadura, la pareja se enfrenta a los prejuicios raciales y de clase, y Pablo tiene que decidir entre su amor y su compromiso.",
+    videoUrl: "https://archive.org/embed/la-decision-pelicula-94-ano-1964.-mario-limonta-daisy-granados-miguel-benavides",
+    trailerUrl: "",
+    awards: [
+      { name: "Festival Internacional de Cine de Karlovy Vary", year: 1964, category: "Premio a la dirección de actores" }
+    ],
+    cast: [
+      { name: "Mario Limonta", role: "Pablo" },
+      { name: "Daisy Granados", role: "María" },
+      { name: "Miguel Benavides", role: "" },
+      { name: "René de la Cruz", role: "" }
+    ],
+    notes: "País: Cuba. Producción: ICAIC; producción de Juan Vilar. Fotografía: Jorge Haydú. Edición: Mario González. Sonido: Eugenio Vesa y Adalberto Jiménez. Música: Leo Brouwer. Blanco y negro. Primer largometraje de ficción de José Massip y debut cinematográfico de Daisy Granados. Su título de producción fue «Pablo». Otras fuentes dan el año 1963 o 1965 y una duración de 86 minutos."
+  },
 ];
 
 // ══════════════════════════════════════

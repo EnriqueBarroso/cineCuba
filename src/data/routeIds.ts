@@ -38,6 +38,7 @@ export const movieIds: string[] = [
   "memorias-subdesarrollo",
   "primera-carga-al-machete",
   "el-joven-rebelde-1961",
+  "la-decision-1964",
   "soy-cuba",
   "hombre-maisinicu",
   "de-cierta-manera",
