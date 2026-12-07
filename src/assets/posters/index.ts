@@ -180,6 +180,9 @@ export { default as posterYuli } from './yuli.jpg';
 export { default as posterEsteban } from './esteban.jpg';
 export { default as posterMelaza } from './melaza.jpg';
 export { default as posterLaMirada } from './la-mirada.jpg';
+export { default as posterLaDecision } from './la-decision.jpg';
+export { default as posterClubHabana } from './club-habana.jpg';
+export { default as posterCuartetoDeLaHabana } from './cuarteto-de-la-habana.jpg';
 
 // === 2020s ===
 export { default as posterElMundoDeNelsito } from './el-mundo-de-nelsito.jpg';

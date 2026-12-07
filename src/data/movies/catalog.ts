@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -383,7 +383,7 @@ const movies1960s: Movie[] = [
     title: "La decisión",
     year: 1964,
     director: "José Massip",
-    poster: "/placeholder.svg", // provisional
+    poster: posterLaDecision,
     duration: "85 min",
     genre: ["Drama", "Romance"],
     synopsis: "Santiago de Cuba, 1956. Pablo, un joven mulato que estudia en la universidad, está enamorado de María, a quien, pese a la buena posición de su familia, los círculos sociales de la ciudad no aceptan por el color de su piel. En plena época de luchas obreras y conspiración contra la dictadura, la pareja se enfrenta a los prejuicios raciales y de clase, y Pablo tiene que decidir entre su amor y su compromiso.",
@@ -2238,7 +2238,7 @@ const movies1990s: Movie[] = [
     title: "Cuarteto de La Habana",
     year: 1999,
     director: "Fernando Colomo",
-    poster: "/placeholder.svg", // provisional
+    poster: posterCuartetoDeLaHabana,
     duration: "101 min",
     genre: ["Comedia", "Romance"],
     synopsis: "Walter, un joven músico madrileño, acaba de saber que su novia espera un hijo suyo cuando recibe un vídeo en el que una mujer cubana asegura ser su madre. Decide viajar a La Habana, donde conoce a Lita y a su familia, y allí se desata una cadena de enredos y equívocos sentimentales.",
@@ -4274,7 +4274,7 @@ const movies2010s: Movie[] = [
     title: "Club Habana",
     year: 2010,
     director: "Jorge Herrera",
-    poster: "/placeholder.svg", // provisional
+    poster: posterClubHabana,
     duration: "80 min",
     genre: ["Drama"],
     synopsis: "Bárbara, una joven artista plástica, está a punto de viajar a España para presentar una exposición de sus cuadros. La noche antes, un huracán la obliga a refugiarse hasta el amanecer en un club nocturno de La Habana, donde coincide con personas de conflictos e intereses muy distintos. Esa noche la arrastra a un pequeño mundo que funciona como reflejo de la sociedad cubana actual.",
