@@ -109,6 +109,7 @@ export const movieIds: string[] = [
   "suite-habana-2003",
   "mas-vampiros-en-la-habana-2003",
   "madrigal-2007",
+  "la-noche-de-los-inocentes-2007",
   "aunque-estes-lejos",
   "tres-veces-dos",
   "perfecto-amor-equivocado",

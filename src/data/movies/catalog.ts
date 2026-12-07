@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -3269,6 +3269,28 @@ const movies2000s: Movie[] = [
       { name: "Jorge Molina", role: "" }
     ],
     notes: "País: Cuba y España (coproducción; los créditos de la copia citan a ICAIC y Wanda Vision, la colaboración del Ministerio de Cultura de España, el apoyo del Programa Ibermedia y la financiación del ICO, con la mención «Una producción hispano-cubana»). Guion de Fernando Pérez y Eduardo del Llano. Música de Edesio Alejandro; fotografía de Raúl Pérez Ureta. Presentada en la sección Berlinale Special de la Berlinale de 2007 (función del 15 de febrero) y estrenada en España en marzo de 2007. Año: 2007 según Wikipedia, MUBI y el programa de la Berlinale; 2006 según Cineuropa, el Observatorio Europeo del Audiovisual y los créditos de la propia copia (© MMVI). Duración: 112 min según el archivo de archive.org, Wikipedia, MUBI y la Berlinale; 110 min según Cinemanía. Los premios proceden de Wikipedia y EcuRed. No se asocian actores a personajes: ninguna fuente consultada los atribuye con seguridad."
+  },
+  {
+    id: "la-noche-de-los-inocentes-2007",
+    addedAt: "2026-12-07",
+    title: "La noche de los inocentes",
+    year: 2007,
+    director: "Arturo Sotto",
+    poster: posterLaNocheDeLosInocentes,
+    duration: "105 min",
+    genre: ["Drama", "Comedia"],
+    synopsis: "En la noche del 28 de diciembre, Día de los Inocentes, un joven llega apaleado y abandonado a urgencias de un hospital de La Habana y todos suponen que es un travesti. Una enfermera convence a su exnovio, un expolicía llamado Frank, para que investigue lo ocurrido, y esa noche el caso lo va metiendo en los secretos de una familia cubana.",
+    videoUrl: "https://archive.org/embed/la-noche-de-los-inocentes-2007-eng-subs",
+    trailerUrl: "",
+    awards: [
+      { name: "Festival de Biarritz", year: 2007, category: "Premio Especial del Jurado" }
+    ],
+    cast: [
+      { name: "Jorge Perugorría", role: "" },
+      { name: "Silvia Águila", role: "" },
+      { name: "Susana Pérez", role: "" }
+    ],
+    notes: "País: Cuba. Producción: ICAIC, Giano Produzioni y Fénix P.C.; productores: Camilo Vives, Davide Riondino y Francisco Álvarez. Guion: Arturo Sotto. Fotografía: Ernesto Granado. Edición: Osvaldo Donatién. Música: Ernán López Nussa. Sonido: Ricardo Istueta, Javier Figueroa y Daniel Goldstein. Ambientada en una sola noche, la del 28 de diciembre (Día de los Santos Inocentes). La copia disponible tiene subtítulos en inglés incrustados en la imagen. Otras fuentes dan una duración de 100 minutos."
   }
 ];
 

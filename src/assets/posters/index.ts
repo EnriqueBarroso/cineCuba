@@ -183,6 +183,7 @@ export { default as posterLaMirada } from './la-mirada.jpg';
 export { default as posterLaDecision } from './la-decision.jpg';
 export { default as posterClubHabana } from './club-habana.jpg';
 export { default as posterCuartetoDeLaHabana } from './cuarteto-de-la-habana.jpg';
+export { default as posterLaNocheDeLosInocentes } from './la-noche-de-los-inocentes.jpg';
 
 // === 2020s ===
 export { default as posterElMundoDeNelsito } from './el-mundo-de-nelsito.jpg';
