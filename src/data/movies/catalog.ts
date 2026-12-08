@@ -1558,14 +1558,9 @@ const movies1980s: Movie[] = [
       { name: "Gilberto Reyes", role: "" },
       { name: "Thais Valdés", role: "" },
       { name: "Néstor Rivero", role: "" },
-      { name: "Anabel Leal", role: "" },
       { name: "Hilario Peña", role: "" },
       { name: "Orlando Casín", role: "" },
-      { name: "Tito Junco", role: "" },
-      { name: "Tania Pérez James", role: "" },
-      { name: "Ramón Matos", role: "" },
-      { name: "Sara Rodríguez Lara", role: "" },
-      { name: "Bolito", role: "" }
+      { name: "Tito Junco", role: "" }
     ],
     notes: "País: Cuba. Producción del ICAIC; productor: Ricardo Ávila. Según la comedia musical de Luis F. Bernaza, que parte de su documental Pedro Cero por ciento (1980). Argumento y guion: Luis F. Bernaza y Nelson Dorr, con la colaboración de Ana Viña y Raúl Rivero. Música: Toni Taño y Aneiro Taño; canciones de Alejandro García (Virulo) y Ángel Quintero. Fotografía: Jorge Haydú. Sonido: Ricardo Istueta. Edición: Mirita Lores (todo según los créditos de la copia). Año: 1985 según los créditos (MCMLXXXV), el cartel y ENDAC; EcuRed da 1986 como estreno, y FilmAffinity, TV Guide y Vértigo dan 1987. Duración: 85 min en la copia de archive.org; 90 min según EcuRed y ENDAC y 82 min según FilmAffinity, TV Guide y Vértigo. La copia de archive.org tiene una resolución de 640×480. Los créditos escriben Reynaldo Miravalles."
   },
