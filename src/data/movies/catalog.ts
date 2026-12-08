@@ -4337,6 +4337,7 @@ const movies2010s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
+      { name: "Héctor Medina", role: "Leonardo da Vinci" },
       { name: "Carlos Gonzalvo", role: "" },
       { name: "Fernando Hechavarría", role: "" }
     ],
