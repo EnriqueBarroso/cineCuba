@@ -2610,8 +2610,8 @@ export const actors: Actor[] = [
     ],
   },
   {
-    id: 'ruben-brenas',
-    name: 'Rubén Breñas',
+    id: 'ruben-brena',
+    name: 'Rubén Breña',
     nationality: 'Cubano',
     biography: '',
     awards: [],

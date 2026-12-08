@@ -302,7 +302,7 @@ export const sagas: Saga[] = [
       },
     ],
     cast: [
-      { name: "Alberto Pujols", role: "" },
+      { name: "Alberto Pujol", role: "" },
       { name: "Fidel Pérez Michel", role: "" },
       { name: "Orlando Fundichely", role: "" },
       { name: "César Évora", role: "" },
@@ -442,7 +442,7 @@ export const sagas: Saga[] = [
       },
     ],
     cast: [
-      { name: "Alberto Pujols", role: "" },
+      { name: "Alberto Pujol", role: "" },
       { name: "Jorge Villazón", role: "" },
       { name: "César Évora", role: "" },
       { name: "Sirio Soto", role: "" },

@@ -1698,7 +1698,7 @@ const movies1980s: Movie[] = [
       { name: "Mauricio Rentería", role: "Teniente Alfaro" },
       { name: "Pablo Menéndez", role: "" },
       { name: "Víctor Luyundula", role: "" },
-      { name: "Rubén Breñas", role: "Comandante Vázquez" },
+      { name: "Rubén Breña", role: "Comandante Vázquez" },
       { name: "Nicolás Reynoso", role: "Sergio" }
     ],
     notes: "País: Cuba. Producciones Granma (Estudios Cinematográficos de las FAR); la copia abre con «Una producción Granma». Dirección y guion: Jorge Fuentes (ENDAC y tarjetas de la copia). Música: Silvio Rodríguez. Fotografía: Julio César Rodríguez. Edición: Nelson Ávila. Escenografía: Guillermo Mediavilla y Calixto Manzanares. Dirección de producción: Ramiro Araoz. Sonido: Candelario Montalvo. Asesor militar: Cor. Rafael Vásquez. Asesora dramatúrgica: Miriam Lezcano. Los rótulos iniciales de la copia dicen que los hechos ocurrieron a finales de 1975 en la República Popular de Angola y que se basan en el libro «Misión internacionalista»; los personajes norteamericanos y zairenses son producto de la imaginación. Versión cinematográfica de la serie de televisión homónima (1987). Año: 1988 según ENDAC; 1987 en IMDb, WatchWhatWhere y en el título del item de archive.org, que corresponden a la serie. Duración: 82 min en la copia de archive.org; ENDAC da 90 min (16 mm, color). Resolución de la copia: 320×218, con diálogos en otro idioma subtitulados en español incrustados. Reparto: ENDAC y créditos de la copia; Francisca Mande figura solo en los créditos de la copia."
@@ -1749,7 +1749,7 @@ const movies1990s: Movie[] = [
       { name: "Reinaldo Miravalles", role: "Juventino" },
       { name: "Rosita Fornés", role: "Dora" },
       { name: "Raúl Pomares", role: "Nato" },
-      { name: "Litico Rodríguez", role: "Berto" },
+      { name: "José Manuel (Lítico) Rodríguez", role: "Berto" },
       { name: "Marta Farré", role: "Dulce Azucena / María" },
       { name: "Sally Ramos", role: "Lérida" }
     ],
@@ -1824,7 +1824,7 @@ const movies1990s: Movie[] = [
       { name: "Carlos Fuentes", role: "" },
       { name: "Gretel Pequeño", role: "" },
       { name: "Álvaro de Luna", role: "" },
-      { name: "Rubén Breñas", role: "" },
+      { name: "Rubén Breña", role: "" },
       { name: "José Raúl Cruz", role: "" },
       { name: "Luis Alberto García", role: "" },
       { name: "Aramis Delgado", role: "" },
@@ -2059,7 +2059,7 @@ const movies1990s: Movie[] = [
       { name: "Alfredo Ávila", role: "Tirso" },
       { name: "José Manuel (Lítico) Rodríguez", role: "Benito" },
       { name: "Jorge Losada", role: "Leonel" },
-      { name: "Rubén Breñas", role: "Rivero" },
+      { name: "Rubén Breña", role: "Rivero" },
       { name: "Hilario Peña", role: "Mario" },
       { name: "Paula Alí", role: "Paula" },
       { name: "Jesús Terry", role: "Luis" },
@@ -2434,7 +2434,7 @@ const movies2000s: Movie[] = [
       { name: "Doren Granados", role: "Claudia" },
       { name: "Camila García", role: "Wendy" },
       { name: "Coralia Veloz", role: "Alicia" },
-      { name: "Rubén Breñas", role: "Julio César" },
+      { name: "Rubén Breña", role: "Julio César" },
       { name: "Paula Alí", role: "Cristina" }
     ],
     notes: "Una de las comedias cubanas más queridas del nuevo milenio."
@@ -2641,7 +2641,7 @@ const movies2000s: Movie[] = [
       { name: "Natasha Díaz", role: "" },
       { name: "Jorge Alí", role: "" },
       { name: "Hilario Peña", role: "" },
-      { name: "Rubén Breñas", role: "" },
+      { name: "Rubén Breña", role: "" },
       { name: "Paul Menéndez", role: "" },
       { name: "Omar Irigoyen", role: "" }
     ],
@@ -2978,7 +2978,7 @@ const movies2000s: Movie[] = [
       { name: "Caleb Casas", role: "Ernesto" },
       { name: "Heidi García", role: "Ana" },
       { name: "Osvaldo Doimeadiós", role: "Alberto" },
-      { name: "Rubén Breñas", role: "El doctor" },
+      { name: "Rubén Breña", role: "El doctor" },
       { name: "Roly Peña", role: "Leo" },
       { name: "Jazz Vilá", role: "Mayito" },
       { name: "Caridad Herrera", role: "Balsera n.º 1" }
