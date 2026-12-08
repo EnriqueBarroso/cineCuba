@@ -1366,14 +1366,14 @@ const movies1980s: Movie[] = [
     year: 1988,
     director: "Juan Carlos Tabío",
     poster: posterPlaff,
-    duration: "100 min",
+    duration: "87 min",
     genre: ["Comedia", "Sátira"],
     synopsis: "Concha, una viuda hipocondríaca y supersticiosa, vive atormentada por misteriosos huevos que caen sobre ella. Una comedia negra que satiriza los miedos irracionales.",
     awards: [
       { name: "Festival de La Habana", year: 1988, category: "Premio Coral a la Comedia" },
       { name: "Festival de Bogotá", year: 1989, category: "Mejor Película" }
     ],
-    videoUrl: "https://www.youtube.com/embed/v-shMw0bZug",
+    videoUrl: "https://archive.org/embed/plaff-pelicula-cubana.",
     trailerUrl: "https://www.youtube.com/embed/7toSR5w4YEE",
     cast: [
       { name: "Daisy Granados", role: "Concha" },
@@ -1390,7 +1390,7 @@ const movies1980s: Movie[] = [
       { name: "Néstor Jiménez", role: "" },
       { name: "Jacqueline Arenal", role: "" }
     ],
-    notes: "Título onomatopéyico que representa el sonido de los huevos al caer."
+    notes: "Título onomatopéyico que representa el sonido de los huevos al caer. Las fuentes dan duraciones de entre 90 y 110 minutos; la copia disponible dura 87 minutos."
   },
   {
     id: "bella-alhambra",
