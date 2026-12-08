@@ -1227,7 +1227,6 @@ const movies1980s: Movie[] = [
     genre: ["Comedia", "Drama", "Deportivo"],
     synopsis: "Una comedia deportiva que sigue las peripecias de un equipo de béisbol cubano y su entrenador. La película captura con humor y sensibilidad el mundo del deporte nacional cubano.",
     videoUrl: 'https://archive.org/embed/en.-tres.-y.-dos',
-    trailerUrl: 'https://www.youtube.com/embed/g5AQB02LdVw',
     awards: [
       { name: "Festival de La Habana", year: 1985, category: "Premio del Público" }
     ],
@@ -1994,7 +1993,6 @@ const movies1990s: Movie[] = [
       { name: "Festival de La Habana", year: 1994, category: "Premio del Público" }
     ],
     videoUrl: "https://archive.org/embed/el-elefante-y-la-bicicleta",
-    trailerUrl: "https://www.youtube.com/embed/RueAO8A7rdw",
     cast: [
       { name: "Luis Alberto García", role: "Jefe del pueblo" },
       { name: "Lilliam Vega", role: "Personaje" }
@@ -3946,7 +3944,6 @@ const movies2010s: Movie[] = [
     duration: "112 min",
     genre: ["Drama", "Experimental"],
     synopsis: "Un intelectual cubano en el exilio vive desconectado de la sociedad. Un collage visual sobre la alienación.",
-    trailerUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ",
     awards: [
       { name: "Festival de Tribeca", year: 2010, category: "Mejor Película (New York)" }
     ],
