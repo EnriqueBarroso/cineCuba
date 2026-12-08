@@ -189,6 +189,7 @@ export { default as posterVinci } from './vinci.jpg';
 export { default as posterCumbite } from './cumbite.jpg';
 export { default as posterOmerta } from './omerta.jpg';
 export { default as posterElOtroFrancisco } from './el-otro-francisco.jpg';
+export { default as posterAcorazado } from './acorazado.jpg';
 
 // === 2020s ===
 export { default as posterElMundoDeNelsito } from './el-mundo-de-nelsito.jpg';
