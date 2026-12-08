@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio, posterVinci, posterCumbite, posterOmerta, posterElOtroFrancisco, posterAcorazado,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio, posterVinci, posterCumbite, posterOmerta, posterElOtroFrancisco, posterAcorazado, posterManana,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -3386,7 +3386,7 @@ const movies2000s: Movie[] = [
     title: "Mañana",
     year: 2006,
     director: "Alejandro Moya (Iskánder)",
-    poster: "/placeholder.svg", // provisional
+    poster: posterManana, // tarjeta provisional de CineCuba (sin cartel original); sustituir si aparece uno
     duration: "100 min",
     genre: ["Drama"],
     synopsis: "Tony, un joven habanero de veinticinco años, vive con sus padres, su hermana y su cuñado una vida despreocupada, vanidosa y centrada en los placeres. El día de su cumpleaños acepta ayudar a un amigo a mover un viejo refrigerador en su coche, y una cadena de sucesos casuales en pocas horas cambia de golpe su vida y la de su familia. Una película sobre la irresponsabilidad, la intolerancia y las consecuencias de nuestros actos.",
