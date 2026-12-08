@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio, posterVinci,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio, posterVinci, posterCumbite,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -424,7 +424,7 @@ const movies1960s: Movie[] = [
     title: "Cumbite",
     year: 1964,
     director: "Tomás Gutiérrez Alea",
-    poster: "/placeholder.svg", // provisional
+    poster: posterCumbite,
     duration: "80 min",
     genre: ["Drama"],
     synopsis: "Manuel regresa a su aldea natal en Haití después de quince años trabajando en Cuba y se encuentra con una comunidad castigada por la sequía y dividida por viejas rencillas. Basada en la novela «Gobernadores del rocío», del escritor haitiano Jacques Roumain, la película retrata con un tono casi documental los rituales y la vida del campesinado haitiano.",
