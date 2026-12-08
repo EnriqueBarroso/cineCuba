@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio, posterVinci,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -4322,6 +4322,25 @@ const movies2010s: Movie[] = [
       { name: "Enrique Molina", role: "Manolo" }
     ],
     notes: "País: Cuba (producción independiente). Producción: Green Line Pictures y Fenix Pictures, en asociación con Producciones de la 5ta Avenida y con la colaboración especial de Teatro El Público. Rodada en La Habana. Filmaffinity la lista como coproducción Ecuador-Alemania-Cuba y Cinando como producción de EE. UU.; los títulos de la copia mencionan a Green Line Pictures, Medaril S.A. y Producciones de la 5ta Avenida. Agradece a la Oficina de Creación Artística del ICAIC y al Festival de Cine Pobre de Gibara."
+  },
+  {
+    id: "vinci-2011",
+    addedAt: "2026-12-08",
+    title: "Vinci",
+    year: 2011,
+    director: "Eduardo del Llano",
+    poster: posterVinci,
+    duration: "61 min",
+    genre: ["Drama", "Histórico"],
+    synopsis: "A los 24 años, Leonardo da Vinci es acusado de un delito grave y encerrado en una celda de Florencia junto a delincuentes comunes. La película imagina ese episodio de su juventud como una experiencia que lo marca y reflexiona sobre el sentido y la función del arte como única arma de un joven para sobrevivir en un entorno hostil.",
+    videoUrl: "https://archive.org/embed/vinci-2011",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Carlos Gonzalvo", role: "" },
+      { name: "Fernando Hechavarría", role: "" }
+    ],
+    notes: "País: Cuba. Producción: ICAIC; productoras: Gricel González e Isabel Prendes. Guion: Eduardo del Llano, inspirado en parte en una secuencia de su guion «Leonardo». Fotografía: Raúl Pérez Ureta. Montaje: José Lemuel (Pepito). Música: Osvaldo Montes (Ars Longa). Dirección de arte: Carlos Urdanivia. Dibujos: Roberto Fabelo. Ópera prima de Eduardo del Llano. Algunas fuentes dan 2012 como año de estreno y 62 minutos de duración."
   },
 ];
 
