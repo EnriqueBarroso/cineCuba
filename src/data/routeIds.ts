@@ -254,6 +254,7 @@ export const directorIds: string[] = [
   "laurent-cantet",
   "jesus-diaz",
   "jose-massip",
+  "carlos-lechuga",
 ];
 
 export const eraIds: string[] = [

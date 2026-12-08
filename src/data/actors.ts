@@ -834,8 +834,10 @@ export const actors: Actor[] = [
   {
     id: 'edith-massola',
     name: 'Edith Massola',
+    birthYear: 1967,
+    birthPlace: 'La Habana, Cuba',
     nationality: 'Cubana',
-    biography: '',
+    biography: "Actriz y presentadora cubana nacida en La Habana en 1967. Estudió danza y ha desarrollado su carrera en el teatro, la televisión y el cine; en la pantalla grande ha participado en títulos como Nada (2001), El cuerno de la abundancia (2008) y El mundo de Nelsito (2022).",
     awards: [],
   },
   {
@@ -1488,9 +1490,13 @@ export const actors: Actor[] = [
   {
     id: 'jorge-losada',
     name: 'Jorge Losada',
+    birthYear: 1933,
+    deathYear: 2026,
     nationality: 'Cubano',
-    biography: '',
-    awards: [],
+    biography: "Actor cubano de cine, teatro, radio y televisión, nacido en 1933 y fallecido en La Habana en 2026. Fue subdirector del Estudio Lírico de La Habana y recibió la Orden por la Cultura Nacional. Su carrera cinematográfica comenzó en 1964 con Soy Cuba y continuó con títulos como Maluala (1979), No hay sábado sin sol (1979) y Guantanamera (1995).",
+    awards: [
+      'Orden por la Cultura Nacional',
+    ],
   },
   {
     id: 'jorge-luis-alvarez',
@@ -2200,8 +2206,10 @@ export const actors: Actor[] = [
   {
     id: 'osvaldo-doimeadios',
     name: 'Osvaldo Doimeadiós',
+    birthYear: 1964,
+    birthPlace: 'Holguín, Cuba',
     nationality: 'Cubano',
-    biography: '',
+    biography: "Actor, humorista y director cubano nacido en Holguín en 1964. Estudió actuación en el Instituto Superior de Arte de La Habana y, siendo aún estudiante, fundó el grupo humorístico Sala-Manca, con el que trabajó desde su graduación en 1987. Es conocido por personajes como Margot y combina el teatro, la televisión y el cine; en la pantalla grande ha participado en títulos como Amor vertical (1997) y Personal Belongings (2006). Es el padre de la actriz Andrea Doimeadiós.",
     awards: [],
   },
   {
@@ -2612,9 +2620,15 @@ export const actors: Actor[] = [
   {
     id: 'ruben-brena',
     name: 'Rubén Breña',
+    birthYear: 1953,
+    birthPlace: 'Pinar del Río, Cuba',
+    deathYear: 2023,
     nationality: 'Cubano',
-    biography: '',
-    awards: [],
+    biography: "Actor cubano nacido en Pinar del Río en 1953 y fallecido en La Habana en 2023. Tuvo una destacada trayectoria en la radio, la televisión, el cine y el teatro, y es recordado sobre todo por sus telenovelas, entre ellas Tierra Brava (1997). En 2019 recibió el Premio ACTUAR por la Obra de la Vida. En el cine participó en títulos como Guantanamera (1995), Lista de espera (2000) y Las noches de Constantinopla (2001).",
+    awards: [
+      'Premio ACTUAR por la Obra de la Vida (2019)',
+      'Premio Mariposa por Tierra Brava',
+    ],
   },
   {
     id: 'salvador-palomino',
@@ -2682,9 +2696,13 @@ export const actors: Actor[] = [
   {
     id: 'serafin-garcia',
     name: 'Serafín García',
+    birthYear: 1947,
+    birthPlace: 'Placetas, Villa Clara, Cuba',
     nationality: 'Cubano',
-    biography: '',
-    awards: [],
+    biography: "Actor cubano de radio, televisión, teatro y cine, nacido en Placetas en 1947. En 2019 recibió el Premio ACTUAR por la Obra de la Vida. En el cine ha participado en títulos como Derecho de asilo (1993), Lista de espera (2000) y El cuerno de la abundancia (2008).",
+    awards: [
+      'Premio ACTUAR por la Obra de la Vida (2019)',
+    ],
   },
   {
     id: 'sergio-corrieri',

@@ -894,6 +894,14 @@ export const directors: Director[] = [
     nationality: "Cubano",
     biography: "José Massip (La Habana, 1926 — 2014) fue cineasta y ensayista, una de las figuras fundadoras del cine cubano posterior a 1959. Estudió Filosofía y Letras en la Universidad de La Habana y Sociología en Harvard, y fue uno de los fundadores del ICAIC. Buena parte de su obra mira a la historia y a la figura de José Martí, como el documental Los tiempos del joven Martí (1960), premiado en el Festival de Leipzig en 1961, y el largometraje Páginas del diario de José Martí (1971). Dirigió también Baraguá (1986), película histórica sobre la Protesta de Baraguá, y la serie En silencio ha tenido que ser (1979). En 2012 recibió el Premio Nacional de Cine.",
     awards: ["Premio Nacional de Cine de Cuba (2012)"]
+  },
+  {
+    id: "carlos-lechuga",
+    name: "Carlos Lechuga",
+    birthYear: 1983,
+    nationality: "Cubano",
+    biography: "Director y guionista cubano nacido en La Habana en 1983. Estudió en el Instituto Superior de Arte de La Habana y se especializó en guion en la Escuela Internacional de Cine y Televisión de San Antonio de los Baños. Su primer largometraje, Melaza (2012), ganó la Biznaga de Plata en el Festival de Málaga; después dirigió Santa y Andrés (2016). Ha escrito además los guiones de películas como Club Habana (2010), El Edén perdido (2007) y Penumbras (2012).",
+    awards: ["Biznaga de Plata, Festival de Málaga (2013) — Melaza", "Premio SGAE de Guion Julio Alejandro (2014)"]
   }
 ];
 
