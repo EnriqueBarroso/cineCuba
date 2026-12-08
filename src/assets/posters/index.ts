@@ -187,6 +187,7 @@ export { default as posterLaNocheDeLosInocentes } from './la-noche-de-los-inocen
 export { default as posterOperacionFangio } from './operacion-fangio.jpg';
 export { default as posterVinci } from './vinci.jpg';
 export { default as posterCumbite } from './cumbite.jpg';
+export { default as posterOmerta } from './omerta.jpg';
 
 // === 2020s ===
 export { default as posterElMundoDeNelsito } from './el-mundo-de-nelsito.jpg';
