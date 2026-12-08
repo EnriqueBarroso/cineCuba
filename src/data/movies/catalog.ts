@@ -895,6 +895,33 @@ const movies1970s: Movie[] = [
     ],
     notes: "País: Cuba. Producción: ICAIC. Guion: Sergio Giral, con la colaboración de Julio García Espinosa y Tomás Gutiérrez Alea, a partir de la novela «Francisco» (1839) de Anselmo Suárez y Romero. Fotografía: Livio Delgado (blanco y negro). Alguna fuente la fecha en 1974. La copia disponible tiene resolución baja (320×224)."
   },
+  {
+    id: "un-dia-de-noviembre-1972",
+    addedAt: "2026-12-08",
+    title: "Un día de noviembre",
+    year: 1972,
+    director: "Humberto Solás",
+    poster: "/placeholder.svg", // provisional
+    duration: "93 min",
+    genre: ["Drama"],
+    synopsis: "Esteban, un revolucionario que participó en la lucha clandestina, recibe un diagnóstico que parece mortal y se ve empujado a repasar su vida militante y sus relaciones personales. Ni el reencuentro con antiguos compañeros ni el nuevo vínculo amoroso que inicia le dan las respuestas que busca, hasta que una conversación con un combatiente herido le devuelve cierta claridad.",
+    videoUrl: "https://archive.org/embed/un-dia-de-noviembre-pelicula-121-ano-1972.-raquel-revuelta-gildo-torres-eslinda-nunez-omar-valdes",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Gildo Torres", role: "Esteban" },
+      { name: "Eslinda Núñez", role: "" },
+      { name: "Raquel Revuelta", role: "" },
+      { name: "Silvia Planas", role: "" },
+      { name: "Alicia Bustamante", role: "" },
+      { name: "Miguel Benavides", role: "" },
+      { name: "Omar Valdés", role: "" },
+      { name: "Miriam Learra", role: "" },
+      { name: "Luis Otaño", role: "" },
+      { name: "Jorge Fraga", role: "" }
+    ],
+    notes: "País: Cuba. Producción: ICAIC. Guion: Humberto Solás y Nelson Rodríguez. Fotografía: Pablo Martínez (blanco y negro). Música: Leo Brouwer. Montaje: Nelson Rodríguez. Sonido: Jerónimo Labrada. Otras fuentes dan una duración de 110 minutos; la copia disponible dura 93 minutos."
+  },
 ];
 
 // ══════════════════════════════════════

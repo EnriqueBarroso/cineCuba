@@ -54,6 +54,7 @@ export const movieIds: string[] = [
   "sobrevivientes",
   "aquella-larga-noche-1979",
   "el-otro-francisco-1975",
+  "un-dia-de-noviembre-1972",
   "el-brigadista",
   "elpidio-valdes-film",
   "cecilia",
