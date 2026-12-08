@@ -92,8 +92,10 @@ export const actors: Actor[] = [
   {
     id: 'alejandro-lugo',
     name: 'Alejandro Lugo',
+    birthYear: 1915,
+    deathYear: 1996,
     nationality: 'Cubano',
-    biography: '',
+    biography: "Actor cubano nacido en 1915 y fallecido en 1996. Se hizo popular en los años cuarenta por sus personajes en la radio, entre ellos las aventuras radiales de Tarzán, y trabajó también en el teatro y en la televisión desde sus primeros años. Dirigió una escuela de actuación creada por el Instituto Cubano de Radio y Televisión y diseñó su programa de estudios. En el cine participó en títulos como Mella, Retrato de Teresa, No hay sábado sin sol y Cecilia.",
     awards: [],
   },
   {
@@ -1218,7 +1220,7 @@ export const actors: Actor[] = [
     id: 'hilario-pena',
     name: 'Hilario Peña',
     nationality: 'Cubano',
-    biography: '',
+    biography: "Actor cubano conocido sobre todo por su trabajo en televisión, donde interpretó a El Señor Juez en el programa humorístico ¿Jura decir la verdad? En el cine ha participado en títulos como Guantanamera (1995), Las noches de Constantinopla (2001) y El soñador (2004).",
     awards: [],
   },
   {
@@ -1554,8 +1556,10 @@ export const actors: Actor[] = [
     id: 'jorge-villazon',
     name: 'Jorge Villazón',
     nationality: 'Cubano',
-    biography: '',
-    awards: [],
+    biography: "Actor cubano que ha participado en títulos del catálogo de CineCuba como El brigadista (1977), Plácido (1986) y la serie Su propia guerra (1990-1991). Por Plácido recibió el Premio Caracol de la UNEAC a la mejor actuación masculina.",
+    awards: [
+      'Premio Caracol a la Mejor Actuación Masculina — UNEAC, por Plácido (1987)',
+    ],
   },
   {
     id: 'jorgito-milo',
@@ -2150,8 +2154,10 @@ export const actors: Actor[] = [
     id: 'omar-franco',
     name: 'Omar Franco',
     nationality: 'Cubano',
-    biography: '',
-    awards: [],
+    biography: "Actor y humorista cubano. Se graduó como ingeniero electrónico, profesión que ejerció durante cuatro años antes de dedicarse a la actuación. Con más de tres décadas de trayectoria en el teatro, el cine y la televisión, es especialmente popular por interpretar a Ruperto en el programa Vivir del cuento. En el cine ha participado en títulos como El cuerno de la abundancia (2008), Pablo (2012) y Penumbras (2012); por Pablo recibió el premio al mejor actor de reparto en el Festival Internacional de Cine de Nueva York.",
+    awards: [
+      'Premio al Mejor Actor de Reparto — Festival Internacional de Cine de Nueva York, por Pablo (2013)',
+    ],
   },
   {
     id: 'omar-irigoyen',
@@ -2762,7 +2768,7 @@ export const actors: Actor[] = [
     id: 'sirio-soto',
     name: 'Sirio Soto',
     nationality: 'Cubano',
-    biography: '',
+    biography: "Actor cubano que ha participado en títulos del catálogo de CineCuba como Tiempo de amar (1983), la serie Su propia guerra (1990-1991) y Zafiros, locura azul (1997).",
     awards: [],
   },
   {
