@@ -184,6 +184,7 @@ export { default as posterLaDecision } from './la-decision.jpg';
 export { default as posterClubHabana } from './club-habana.jpg';
 export { default as posterCuartetoDeLaHabana } from './cuarteto-de-la-habana.jpg';
 export { default as posterLaNocheDeLosInocentes } from './la-noche-de-los-inocentes.jpg';
+export { default as posterOperacionFangio } from './operacion-fangio.jpg';
 
 // === 2020s ===
 export { default as posterElMundoDeNelsito } from './el-mundo-de-nelsito.jpg';

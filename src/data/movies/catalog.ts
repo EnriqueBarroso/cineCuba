@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -2250,6 +2250,25 @@ const movies1990s: Movie[] = [
       { name: "Daisy Granados", role: "Nereida" }
     ],
     notes: "País: España (rodada en La Habana). Producción: Aurum Producciones, con El Paso Producciones Cinematográficas y StudioCanal; productor: Francisco Ramos. Guion: Julio Carrillo y Fernando Colomo. Fotografía: Livio Delgado. Incluida en el catálogo como excepción por su rodaje en La Habana y su reparto cubano. Otras fuentes dan una duración de 105 y 113 minutos; la copia dura 101."
+  },
+  {
+    id: "operacion-fangio-1999",
+    addedAt: "2026-12-08",
+    title: "Operación Fangio",
+    year: 1999,
+    director: "Alberto Lecchi",
+    poster: posterOperacionFangio,
+    duration: "93 min",
+    genre: ["Histórico", "Thriller"],
+    synopsis: "La Habana, febrero de 1958. El piloto argentino Juan Manuel Fangio, cinco veces campeón del mundo, llega a Cuba para correr el II Gran Premio Automovilístico Internacional de la ciudad, con el apoyo entusiasta del gobierno de Batista. Pero el Movimiento 26 de Julio tiene otros planes para él: la película reconstruye la operación con la que se quiso llamar la atención del mundo sobre la situación del país.",
+    videoUrl: "https://archive.org/embed/operacion-fangio-alberto-lecchi-1999_202612",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Néstor Jiménez", role: "" },
+      { name: "Susana Pérez", role: "" }
+    ],
+    notes: "País: Argentina, España y Cuba (coproducción). Producción: ICAIC (Cuba); Hasta la Victoria S.A., El Puente Producciones y Aleph Producciones (Argentina); El Paso Producciones y Televisión Española (España). Guion: Claudia Furiati, Claudio Pustelnik y Manuel Pérez Paredes. Rodada en La Habana. Basada en el secuestro del piloto Juan Manuel Fangio en febrero de 1958. Incluida en el catálogo como excepción por su producción conjunta con el ICAIC, su rodaje en La Habana y su reparto cubano. La copia dura 93 minutos; otras fuentes dan 105."
   },
 ];
 

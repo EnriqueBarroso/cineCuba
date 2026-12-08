@@ -96,6 +96,7 @@ export const movieIds: string[] = [
   "un-paraiso-bajo-estrellas",
   "el-siglo-de-las-luces-1992",
   "cuarteto-de-la-habana-1999",
+  "operacion-fangio-1999",
   "hello-hemingway",
   "lista-espera",
   "antes-que-anochezca",
