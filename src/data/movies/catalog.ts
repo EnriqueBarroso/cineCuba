@@ -2683,7 +2683,6 @@ const movies2000s: Movie[] = [
     genre: ["Documental"],
     synopsis: "Un retrato poético y silencioso de La Habana a través de las vidas cotidianas de sus habitantes. Sin diálogos, una sinfonía visual sobre la realidad cubana.",
     videoUrl: "https://archive.org/embed/suite-havana/Suite%20Havana.mp4",
-    trailerUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ",
     awards: [
       { name: "Festival de San Sebastián", year: 2003, category: "Premio SIGNIS" },
       { name: "Festival de La Habana", year: 2003, category: "Gran Premio Coral" },
