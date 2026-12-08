@@ -4417,6 +4417,33 @@ const movies2010s: Movie[] = [
     ],
     notes: "País: Cuba. Producción: ICAIC; productoras: Gricel González e Isabel Prendes. Guion: Eduardo del Llano, inspirado en parte en una secuencia de su guion «Leonardo». Fotografía: Raúl Pérez Ureta. Montaje: José Lemuel (Pepito). Música: Osvaldo Montes (Ars Longa). Dirección de arte: Carlos Urdanivia. Dibujos: Roberto Fabelo. Ópera prima de Eduardo del Llano. Algunas fuentes dan 2012 como año de estreno y 62 minutos de duración."
   },
+  {
+    id: "acorazado-2010",
+    addedAt: "2026-12-08",
+    title: "Acorazado",
+    year: 2010,
+    director: "Álvaro Curiel",
+    poster: "/placeholder.svg", // provisional
+    duration: "98 min",
+    genre: ["Comedia"],
+    synopsis: "Silverio, un sindicalista veracruzano al que nada le sale bien, transforma su viejo taxi en una balsa improvisada y se echa al mar rumbo a Florida. Su plan es hacerse pasar por un cubano que huye del comunismo para obtener asilo, pero el viento y su propia ignorancia le preparan otro destino. Una comedia absurda y mordaz sobre la emigración, la identidad y los discursos políticos de ambos lados del Golfo.",
+    videoUrl: "https://archive.org/embed/acorazado-pelicula",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Silverio Palacios", role: "Silverio" },
+      { name: "Laura de la Uz", role: "Lucía" },
+      { name: "Salvador Sánchez", role: "Alacrán" },
+      { name: "Camille Natta", role: "Camille" },
+      { name: "Enrique Molina", role: "Alberto" },
+      { name: "Luis Alberto García", role: "" },
+      { name: "Azalia Ortiz", role: "Conchita" },
+      { name: "Juan Carlos Colombo", role: "" },
+      { name: "Santiago Alfonso", role: "" },
+      { name: "Marius Biegai", role: "Turista alemán" }
+    ],
+    notes: "País: México y Cuba (coproducción). Producción: Charivari Films, Jaibol Films y Lemon Films, con apoyo de FIDECINE. Guion: Álvaro Curiel, sobre una idea de Alejandro Lozano. Fotografía: Germán Lammers. Música: Ricardo Martín. Las fuentes dan duraciones de entre 90 y 102 minutos; la copia disponible dura 98 minutos."
+  },
 ];
 
 // ============================================================================
