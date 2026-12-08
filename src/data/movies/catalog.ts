@@ -987,7 +987,7 @@ const movies1980s: Movie[] = [
       { name: "María de los Ángeles Santana", role: "" },
       { name: "Parmenia Silva", role: "" },
       { name: "Juan Carlos Romero", role: "" },
-      { name: "Alberto Pujol", role: "" },
+      { name: "Alberto Pujols", role: "" },
       { name: "Lili Rentería", role: "" },
       { name: "Annia Linares", role: "" }
     ],
@@ -2691,7 +2691,6 @@ const movies2000s: Movie[] = [
     cast: [
       { name: "Francisquito Cardet", role: "Él mismo" },
       { name: "Amanda Gautier", role: "Ella misma" },
-      { name: "Francisco Cardet", role: "" },
       { name: "Norma Pérez", role: "" },
       { name: "Waldo Morales", role: "" },
       { name: "Iván Carbonell", role: "" },
@@ -3597,7 +3596,7 @@ const movies2010s: Movie[] = [
   cast: [
     { name: "Yadier Fernández", role: "Esteban" },
     { name: "Daisy Quintana", role: "Laura" },
-    { name: "Alberto Pujol", role: "Diego" },
+    { name: "Alberto Pujols", role: "Diego" },
     { name: "Adria Santana", role: "Onelia" },
     { name: "Susana Tejera", role: "Dalia" },
     { name: "Isabel Santos", role: "Flora" },
