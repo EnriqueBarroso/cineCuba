@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio, posterVinci, posterCumbite, posterOmerta, posterElOtroFrancisco, posterAcorazado, posterManana,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio, posterVinci, posterCumbite, posterOmerta, posterElOtroFrancisco, posterAcorazado, posterManana, posterUnDiaDeNoviembre,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -901,7 +901,7 @@ const movies1970s: Movie[] = [
     title: "Un día de noviembre",
     year: 1972,
     director: "Humberto Solás",
-    poster: "/placeholder.svg", // provisional
+    poster: posterUnDiaDeNoviembre,
     duration: "93 min",
     genre: ["Drama"],
     synopsis: "Esteban, un revolucionario que participó en la lucha clandestina, recibe un diagnóstico que parece mortal y se ve empujado a repasar su vida militante y sus relaciones personales. Ni el reencuentro con antiguos compañeros ni el nuevo vínculo amoroso que inicia le dan las respuestas que busca, hasta que una conversación con un combatiente herido le devuelve cierta claridad.",

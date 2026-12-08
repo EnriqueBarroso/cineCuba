@@ -191,6 +191,7 @@ export { default as posterOmerta } from './omerta.jpg';
 export { default as posterElOtroFrancisco } from './el-otro-francisco.jpg';
 export { default as posterAcorazado } from './acorazado.jpg';
 export { default as posterManana } from './manana.jpg';
+export { default as posterUnDiaDeNoviembre } from './un-dia-de-noviembre.jpg';
 
 // === 2020s ===
 export { default as posterElMundoDeNelsito } from './el-mundo-de-nelsito.jpg';
