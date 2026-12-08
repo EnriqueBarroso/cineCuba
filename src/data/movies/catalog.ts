@@ -418,6 +418,30 @@ const movies1960s: Movie[] = [
     ],
     notes: "País: Cuba. Producción: ICAIC; productor: Miguel Mendoza. Argumento: Lisandro Otero. Guion: Eduardo Manet y Julio García Espinosa, basado en una idea y en el ballet «El solar» de Alberto Alonso. Fotografía: Ramón F. Suárez. Edición: Nelson Rodríguez. Música: Tony Taño. Sonido: Eugenio Vesa y Germinal Hernández. Con la participación del Conjunto Experimental de Danza. En color. Según ENDAC fue el primer largometraje en color del ICAIC. Otras fuentes dan una duración de 86 a 90 minutos."
   },
+  {
+    id: "cumbite-1964",
+    addedAt: "2026-12-08",
+    title: "Cumbite",
+    year: 1964,
+    director: "Tomás Gutiérrez Alea",
+    poster: "/placeholder.svg", // provisional
+    duration: "80 min",
+    genre: ["Drama"],
+    synopsis: "Manuel regresa a su aldea natal en Haití después de quince años trabajando en Cuba y se encuentra con una comunidad castigada por la sequía y dividida por viejas rencillas. Basada en la novela «Gobernadores del rocío», del escritor haitiano Jacques Roumain, la película retrata con un tono casi documental los rituales y la vida del campesinado haitiano.",
+    videoUrl: "https://archive.org/embed/cumbite-1964-aka-coumbite-subs-english-espanol_202612",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Teté Vergara", role: "" },
+      { name: "Lorenzo Louiz", role: "" },
+      { name: "Martha Evans", role: "" },
+      { name: "Luis Varela", role: "" },
+      { name: "Rafael Sosa", role: "" },
+      { name: "Polinise Jean", role: "" },
+      { name: "Ambroise Macombe", role: "" }
+    ],
+    notes: "País: Cuba. Ambientada en Haití. Basada en la novela «Gobernadores del rocío», de Jacques Roumain. Guion: Tomás Gutiérrez Alea y Onelio Jorge Cardoso. Producción: Margarita Alexandre. Fotografía: Ramón F. Suárez. Algunas fuentes dan una duración de 82 minutos; la copia disponible dura 80 minutos. El ítem indica subtítulos en inglés y español."
+  },
 ];
 
 // ══════════════════════════════════════
