@@ -3379,6 +3379,37 @@ const movies2000s: Movie[] = [
       { name: "Ulyk Anello", role: "" }
     ],
     notes: "País: Cuba y España (coproducción del ICAIC con Abra Producciones y TVE). Guion: Pavel Giroud. Producción: Camilo Vives y Joxe Portela. Fotografía: Luis Najmias Jr. Música: Pascal Gaigne. La copia disponible tiene resolución baja (416×240)."
+  },
+  {
+    id: "manana-2006",
+    addedAt: "2026-12-08",
+    title: "Mañana",
+    year: 2006,
+    director: "Alejandro Moya (Iskánder)",
+    poster: "/placeholder.svg", // provisional
+    duration: "100 min",
+    genre: ["Drama"],
+    synopsis: "Tony, un joven habanero de veinticinco años, vive con sus padres, su hermana y su cuñado una vida despreocupada, vanidosa y centrada en los placeres. El día de su cumpleaños acepta ayudar a un amigo a mover un viejo refrigerador en su coche, y una cadena de sucesos casuales en pocas horas cambia de golpe su vida y la de su familia. Una película sobre la irresponsabilidad, la intolerancia y las consecuencias de nuestros actos.",
+    videoUrl: "https://archive.org/embed/film-cubano-manana-producida-por-el-instituto-cubano-de-cine",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Rafael Ernesto Hernández", role: "" },
+      { name: "Violeta Rodríguez", role: "" },
+      { name: "Hugo Reyes", role: "" },
+      { name: "Adria Santana", role: "" },
+      { name: "Enrique Molina", role: "" },
+      { name: "David González", role: "" },
+      { name: "Lieter Ledesma", role: "" },
+      { name: "Amanda Sánchez", role: "" },
+      { name: "Leonardo Benítez", role: "" },
+      { name: "Daina Molina", role: "" },
+      { name: "Mario Balmaseda", role: "" },
+      { name: "Coralia Veloz", role: "" },
+      { name: "Serafín García", role: "" },
+      { name: "Dianelis Brito", role: "" }
+    ],
+    notes: "País: Cuba. Producción independiente de Adriana Moya, con el respaldo del ICAIC. Guion, dirección y dirección de arte: Alejandro Moya (Iskánder), en su debut como director. Fotografía: Ángel Alderete. Edición: Carlos Alberto Carnero. Sonido: Esteban Vázquez. Rodada en MiniDV. Las fuentes dan una duración de 105 minutos; la copia disponible dura 100 minutos."
   }
 ];
 

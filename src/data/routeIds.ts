@@ -114,6 +114,7 @@ export const movieIds: string[] = [
   "madrigal-2007",
   "la-noche-de-los-inocentes-2007",
   "omerta-2008",
+  "manana-2006",
   "aunque-estes-lejos",
   "tres-veces-dos",
   "perfecto-amor-equivocado",
