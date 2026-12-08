@@ -870,6 +870,31 @@ const movies1970s: Movie[] = [
     ],
     notes: "País: Cuba. Producción: ICAIC (EcuRed y ENDAC). Guion: Ambrosio Fornet y Enrique Pineda Barnet según EcuRed y ENDAC; la web del Festival de San Sebastián acredita en cambio a Antonio Benítez Rojo, Constante Diego y Tomás Gutiérrez Alea (la tarjeta de guion no se ha visto en la copia). Según los créditos de la copia: fotografía de Raúl Rodríguez Cabrera; música de Carlos Fariñas; edición de Gloria Argüelles; jefe de producción, Humberto Hernández; dramaturgia de Gloria Parrado; asistentes de dirección: Mario Crespo, Guillermo Torres y Tania Carvajal; escenografía de Luis Lacosta; vestuario de Jimy Torres; sonido de Ricardo Istueta (grafía que también dan EcuRed y ENDAC). Seleccionada en la sección oficial del Festival de San Sebastián 1979 (solo la web del festival). Duración: 100 min en la copia de archive.org; EcuRed y ENDAC dan 102 min, y San Sebastián y TV Guide, 110 min. Roberto Bertrand (Reinaldo), que figura en los créditos de la copia pero no en el reparto de esta ficha, aparece como Roberto en los créditos finales, el cartel y ENDAC, y como Norberto Bertrand en las tarjetas de apertura, San Sebastián, EcuRed y TV Guide. Contiene escenas de captura, tortura y muerte. Resolución de la copia: 320×240, con rótulos publicitarios de terceros incrustados. Reparto: los créditos finales de la copia listan unos 60 intérpretes con personaje; la ficha recoge solo a los principales."
   },
+  {
+    id: "el-otro-francisco-1975",
+    addedAt: "2026-12-08",
+    title: "El otro Francisco",
+    year: 1975,
+    director: "Sergio Giral",
+    poster: "/placeholder.svg", // provisional
+    duration: "97 min",
+    genre: ["Drama", "Histórico"],
+    synopsis: "Basada en la novela «Francisco», de Anselmo Suárez y Romero, la película parte del destino del esclavo Francisco para contar su amor por una esclava doméstica, deseada también por el amo. A la vez, revisa críticamente el texto original y muestra cómo la esclavitud en la Cuba del siglo XIX estaba sostenida por una estructura de clases que el relato romántico dejaba en segundo plano.",
+    videoUrl: "https://archive.org/embed/el-otro-francisco-pelicula-126-ano-1975-miguel-benavides-susana-perez-armando-bianchi-ramon-veloz",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Miguel Benavides", role: "Francisco" },
+      { name: "Alina Sánchez", role: "" },
+      { name: "Ramón Veloz", role: "" },
+      { name: "Adolfo Llauradó", role: "" },
+      { name: "Margarita Balboa", role: "" },
+      { name: "Susana Pérez", role: "" },
+      { name: "Armando Bianchi", role: "" },
+      { name: "Alden Knight", role: "" }
+    ],
+    notes: "País: Cuba. Producción: ICAIC. Guion: Sergio Giral, con la colaboración de Julio García Espinosa y Tomás Gutiérrez Alea, a partir de la novela «Francisco» (1839) de Anselmo Suárez y Romero. Fotografía: Livio Delgado (blanco y negro). Alguna fuente la fecha en 1974. La copia disponible tiene resolución baja (320×224)."
+  },
 ];
 
 // ══════════════════════════════════════
