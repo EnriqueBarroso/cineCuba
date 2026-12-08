@@ -3329,6 +3329,31 @@ const movies2000s: Movie[] = [
       { name: "Susana Pérez", role: "" }
     ],
     notes: "País: Cuba. Producción: ICAIC, Giano Produzioni y Fénix P.C.; productores: Camilo Vives, Davide Riondino y Francisco Álvarez. Guion: Arturo Sotto. Fotografía: Ernesto Granado. Edición: Osvaldo Donatién. Música: Ernán López Nussa. Sonido: Ricardo Istueta, Javier Figueroa y Daniel Goldstein. Ambientada en una sola noche, la del 28 de diciembre (Día de los Santos Inocentes). La copia disponible tiene subtítulos en inglés incrustados en la imagen. Otras fuentes dan una duración de 100 minutos."
+  },
+  {
+    id: "omerta-2008",
+    addedAt: "2026-12-08",
+    title: "Omertá",
+    year: 2008,
+    director: "Pavel Giroud",
+    poster: "/placeholder.svg", // provisional
+    duration: "82 min",
+    genre: ["Drama", "Thriller"],
+    synopsis: "La Habana, 1960. Rolo Santos fue durante toda su vida guardaespaldas del gánster más temido de Cuba y ahora es un anciano que ve pasar el triunfo de la Revolución sin saber muy bien dónde queda su lugar. Su antiguo jefe, obligado a huir del país, vuelve a llamarlo para una última misión: custodiar el oro que dejó enterrado en su mansión.",
+    videoUrl: "https://archive.org/embed/omerta-cuba-2008-pavel-giroud",
+    trailerUrl: "",
+    awards: [
+      { name: "Festival Internacional del Nuevo Cine Latinoamericano de La Habana", year: 2008, category: "Premio Vigía" }
+    ],
+    cast: [
+      { name: "Manuel Porto", role: "Rolo Santos" },
+      { name: "Kike Quiñones", role: "" },
+      { name: "Yadier Fernández", role: "" },
+      { name: "Teresa Calo", role: "" },
+      { name: "José Ramón Argoitia", role: "" },
+      { name: "Ulyk Anello", role: "" }
+    ],
+    notes: "País: Cuba y España (coproducción del ICAIC con Abra Producciones y TVE). Guion: Pavel Giroud. Producción: Camilo Vives y Joxe Portela. Fotografía: Luis Najmias Jr. Música: Pascal Gaigne. La copia disponible tiene resolución baja (416×240)."
   }
 ];
 
