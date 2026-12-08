@@ -485,10 +485,10 @@ const movies1970s: Movie[] = [
     year: 1971,
     director: "Tomás Gutiérrez Alea",
     poster: posterPeleaCubanaDemonios,
-    duration: "130 min",
+    duration: "119 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Región de Remedios, siglo XVII. Los demonios se desatan cuando un cura, respondiendo a sus propios intereses, pretende que la comunidad se traslade de lugar. Ni el temor a los ataques piratas ni las bondades que el cura atribuye al nuevo asentamiento convencen a los habitantes. La cruzada oscurantista provoca la muerte y la destrucción.",
-    videoUrl: "https://www.youtube.com/embed/9W23P-uY70o",
+    videoUrl: "https://archive.org/embed/una-pelea-cubana-contra-los-demonios-1972-subs-english-espanol",
     trailerUrl: "",
     awards: [
       { name: "Festival Internacional de Cine de Karlovy Vary, Checoslovaquia", year: 1972, category: "Premio CIDALC" }
@@ -505,7 +505,7 @@ const movies1970s: Movie[] = [
       { name: "Pancho García", role: "" },
       { name: "Ada Nocetti", role: "" }
     ],
-    notes: "Guion de Tomás Gutiérrez Alea, con la colaboración de José Triana, Vicente Revuelta y Miguel Barnet, inspirado en el libro 'Historia de una pelea cubana contra los demonios' del antropólogo Fernando Ortiz. En 2016 fue restaurada por la Academy Film Archive (Academia de Artes y Ciencias Cinematográficas de Hollywood) en colaboración con el ICAIC, bajo supervisión de Josef Lindner. Producción ICAIC, fotografía en blanco y negro."
+    notes: "Guion de Tomás Gutiérrez Alea, con la colaboración de José Triana, Vicente Revuelta y Miguel Barnet, inspirado en el libro 'Historia de una pelea cubana contra los demonios' del antropólogo Fernando Ortiz. En 2016 fue restaurada por la Academy Film Archive (Academia de Artes y Ciencias Cinematográficas de Hollywood) en colaboración con el ICAIC, bajo supervisión de Josef Lindner. Producción ICAIC, fotografía en blanco y negro. Algunas fuentes dan una duración de 130 minutos y otras de 120; la copia disponible dura 119 minutos. El ítem indica subtítulos en inglés y español."
   },
   {
     id: "hombre-maisinicu",
