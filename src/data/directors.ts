@@ -902,6 +902,71 @@ export const directors: Director[] = [
     nationality: "Cubano",
     biography: "Director y guionista cubano nacido en La Habana en 1983. Estudió en el Instituto Superior de Arte de La Habana y se especializó en guion en la Escuela Internacional de Cine y Televisión de San Antonio de los Baños. Su primer largometraje, Melaza (2012), ganó la Biznaga de Plata en el Festival de Málaga; después dirigió Santa y Andrés (2016). Ha escrito además los guiones de películas como Club Habana (2010), El Edén perdido (2007) y Penumbras (2012).",
     awards: ["Biznaga de Plata, Festival de Málaga (2013) — Melaza", "Premio SGAE de Guion Julio Alejandro (2014)"]
+  },
+  {
+    id: "iciar-bollain",
+    name: "Icíar Bollaín",
+    birthYear: 1967,
+    nationality: "Española",
+    biography: "Directora, guionista y actriz española nacida en Madrid en 1967. Debutó de adolescente como actriz en El sur (1983), de Víctor Erice, y pasó después a la dirección con Hola, ¿estás sola? (1995) y Flores de otro mundo (1999). Con Te doy mis ojos (2003) obtuvo siete premios Goya, entre ellos los de mejor dirección y mejor guion original. Dirigió después También la lluvia (2010) y Yuli (2018), que forma parte del catálogo de CineCuba.",
+    awards: ["Goya a la Mejor Dirección — Academia de las Artes y las Ciencias Cinematográficas de España, por Te doy mis ojos"]
+  },
+  {
+    id: "julio-medem",
+    name: "Julio Medem",
+    birthYear: 1958,
+    nationality: "Español",
+    biography: "Director español nacido en San Sebastián en 1958. Licenciado en Medicina, empezó rodando cortometrajes en super 8 y debutó en el largometraje con Vacas (1992), a la que siguieron La ardilla roja (1993), Tierra (1996), Los amantes del círculo polar (1998) y Lucía y el sexo (2001). En el catálogo de CineCuba figura su participación en la película colectiva 7 días en La Habana (2012).",
+    awards: []
+  },
+  {
+    id: "gaspar-noe",
+    name: "Gaspar Noé",
+    birthYear: 1963,
+    nationality: "Argentino-Francés",
+    biography: "Director argentino-francés nacido en Buenos Aires en 1963. Hijo del pintor Luis Felipe Noé, vive y trabaja en Francia desde la adolescencia. Entre sus películas están Seul contre tous, Irréversible, Enter the Void, Love, Climax, Lux Æterna y Vortex. En el catálogo de CineCuba figura su participación en la película colectiva 7 días en La Habana (2012).",
+    awards: []
+  },
+  {
+    id: "pablo-trapero",
+    name: "Pablo Trapero",
+    birthYear: 1971,
+    nationality: "Argentino",
+    biography: "Director argentino nacido en San Justo (provincia de Buenos Aires) en 1971. Debutó con Mundo grúa (1999) y firmó después El bonaerense, Leonera, Carancho y El clan (2015), por la que recibió el León de Plata a la mejor dirección en el Festival de Venecia. En el catálogo de CineCuba figura su participación en la película colectiva 7 días en La Habana (2012).",
+    awards: ["León de Plata a la Mejor Dirección — Festival de Venecia, por El clan (2015)"]
+  },
+  {
+    id: "elia-suleiman",
+    name: "Elia Suleiman",
+    birthYear: 1960,
+    nationality: "Palestino",
+    biography: "Director palestino nacido en Nazaret en 1960. Vivió en Nueva York entre 1981 y 1993; después se instaló en Jerusalén y trabajó en el Departamento de Cine y Medios de la Universidad de Birzeit. Dirigió Intervención divina (2002), que obtuvo el Premio del Jurado y el Premio FIPRESCI en Cannes, El tiempo que queda (2009) e It Must Be Heaven (2019). En el catálogo de CineCuba figura su participación en 7 días en La Habana (2012).",
+    awards: ["Premio del Jurado — Festival de Cannes, por Intervención divina (2002)", "Premio FIPRESCI — Festival de Cannes, por Intervención divina (2002)"]
+  },
+  {
+    id: "bigas-luna",
+    name: "Bigas Luna",
+    birthYear: 1946,
+    deathYear: 2013,
+    nationality: "Español",
+    biography: "Director, diseñador industrial y de interiores español, nacido en Barcelona en 1946 y fallecido en 2013. En 1969 fundó con Carlos Riart el Estudio Gris, antes de dedicarse al cine. Con Jamón, jamón (1992), que obtuvo el León de Plata en Venecia, dio protagonismo a Javier Bardem y Penélope Cruz. En el catálogo de CineCuba figura Bámbola (1996).",
+    awards: ["León de Plata — Festival de Venecia, por Jamón, jamón (1992)"]
+  },
+  {
+    id: "fernando-colomo",
+    name: "Fernando Colomo",
+    birthYear: 1946,
+    nationality: "Español",
+    biography: "Director español nacido en Madrid en 1946. Arquitecto de formación, estudió en la Escuela Oficial de Cine e impulsó la comedia madrileña con títulos como Tigres de papel (1977). En el catálogo de CineCuba figura Cuarteto de La Habana (1999).",
+    awards: []
+  },
+  {
+    id: "paddy-breathnach",
+    name: "Paddy Breathnach",
+    birthYear: 1964,
+    nationality: "Irlandés",
+    biography: "Director irlandés nacido en Dublín en 1964. Empezó con documentales de naturaleza y firmó después Ailsa (1994), I Went Down (1997), Viva (2015) y Rosie (2018). Viva, ambientada en La Habana, forma parte del catálogo de CineCuba.",
+    awards: ["Premio al Mejor Nuevo Director — Festival de San Sebastián, por I Went Down (1997)", "IFTA a la Mejor Dirección, por Rosie (2020)"]
   }
 ];
 

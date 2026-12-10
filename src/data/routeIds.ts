@@ -256,6 +256,14 @@ export const directorIds: string[] = [
   "jesus-diaz",
   "jose-massip",
   "carlos-lechuga",
+  "iciar-bollain",
+  "julio-medem",
+  "gaspar-noe",
+  "pablo-trapero",
+  "elia-suleiman",
+  "bigas-luna",
+  "fernando-colomo",
+  "paddy-breathnach",
 ];
 
 export const eraIds: string[] = [
