@@ -122,7 +122,7 @@ export { default as posterHabanaBlues } from './habana-blues.jpg';
 export { default as posterDiosesRotos } from './los-dioses-rotos.jpg';
 export { default as posterHacerseSueco } from './hacerse-el-sueco.jpg';
 export { default as posterMielOshun } from './miel-para-oshun.jpg';
-export { default as posterAunqueEstesLejos } from './poster-aunque-estes-lejos.jpg';
+export { default as posterAunqueEstesLejos } from './aunque-estes-lejos.jpg';
 export { default as posterAfinidades } from './afinidades.jpg';
 export { default as posterBoletoAlParaiso } from './boleto-al-paraiso.jpg';
 export { default as posterCasaVieja } from './casa-vieja.jpg';
