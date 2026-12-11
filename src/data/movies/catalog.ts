@@ -4497,6 +4497,35 @@ const movies2010s: Movie[] = [
     ],
     notes: "País: México y Cuba (coproducción). Producción: Charivari Films, Jaibol Films y Lemon Films, con apoyo de FIDECINE. Guion: Álvaro Curiel, sobre una idea de Alejandro Lozano. Fotografía: Germán Lammers. Música: Ricardo Martín. Las fuentes dan duraciones de entre 90 y 102 minutos; la copia disponible dura 98 minutos."
   },
+  {
+    id: "vientos-de-la-habana-2016",
+    addedAt: "2026-12-11",
+    title: "Vientos de La Habana",
+    year: 2016,
+    director: "Félix Viscarret",
+    poster: "/placeholder.svg", // provisional
+    duration: "96 min",
+    genre: ["Crimen", "Thriller", "Drama"],
+    synopsis: "En la Cuaresma de 1989, mientras unos vientos cálidos barren La Habana, el teniente Mario Conde investiga el asesinato de Lissette Núñez, una joven profesora del preuniversitario donde él mismo estudió. La pista lo lleva a un negocio de drogas que toca de cerca su pasado, al mismo tiempo que se deja atrapar por Karina, una mujer enigmática. Basada en la novela de Leonardo Padura.",
+    videoUrl: "https://archive.org/embed/four-seasons-in-havana-cap.-01",
+    awards: [],
+    cast: [
+      { name: "Jorge Perugorría", role: "Teniente Mario Conde" },
+      { name: "Juana Acosta", role: "Karina" },
+      { name: "Carlos Enrique Almirante", role: "Sargento Manuel Palacios" },
+      { name: "Luis Alberto García", role: "Carlos «el Flaco»" },
+      { name: "Enrique Molina", role: "Mayor Antonio Rangel" },
+      { name: "Vladimir Cruz", role: "Fabricio" },
+      { name: "Mariam Hernández", role: "Lissette Núñez" },
+      { name: "Mario Guerra", role: "Candito «el Rojo»" },
+      { name: "Laura Ramos", role: "Tamara" },
+      { name: "Héctor Medina", role: "" },
+      { name: "Yoima Valdés", role: "" },
+      { name: "Alexis Díaz", role: "" },
+      { name: "Pilar Mayo", role: "" }
+    ],
+    notes: "País: España y Cuba (coproducción). Basada en la novela «Vientos de Cuaresma», de Leonardo Padura. Guion: Félix Viscarret y Lucía López Coll. Se incluye como excepción por su reparto cubano y su rodaje en La Habana. Además de estrenarse en cines, es el primer capítulo de la miniserie «Cuatro estaciones en La Habana» (2016). La versión de cine dura 104 minutos; la copia disponible es la del capítulo, de 96 minutos."
+  },
 ];
 
 // ============================================================================
