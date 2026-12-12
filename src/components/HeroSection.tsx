@@ -1,27 +1,58 @@
 import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { Play, Info, ChevronRight, ChevronLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { isFirstPageLoad } from "@/components/PageTransition";
 import { getMovieById } from "@/data/movies";
 import { getSagaById } from "@/data/sagas";
 import { MovieInfoModal, movieToInfo, sagaToInfo, type MovieInfo } from "@/components/MovieInfoModal";
-import { HERO_ELIGIBLE, HERO_CONFIG } from "@/data/heroPool";
-import { selectHeroEntries } from "@/lib/heroRotation";
+import { HERO_ELIGIBLE, HERO_INITIAL, shuffleHeroPool, type HeroEntry } from "@/data/heroPool";
 
 /**
- * Destacadas de esta semana (rotación semanal determinista, ver src/lib/heroRotation.ts).
+ * Destacadas del hero: híbrido prerender + barajado por visita.
  *
- * IMPORTANTE: __HERO_WEEK__ lo fija vite.config.ts en el BUILD. El HTML prerenderizado y el JS
- * del cliente salen del mismo build, así que la selección es idéntica en servidor y cliente
- * (sin error de hidratación ni salto visual). Consecuencia: la rotación avanza con cada
- * despliegue; si no se despliega en una semana, el hero mantiene la selección del último build.
+ *  1. El prerender y el primer render del cliente usan HERO_INITIAL (lista fija y determinista), así que el
+ *     HTML de "/" trae una diapositiva completa (imagen, título, texto) y no hay error de hidratación.
+ *  2. Ya hidratado, un efecto baraja HERO_ELIGIBLE con Math.random y sustituye la lista por 8 entradas al
+ *     azar. Si la primera barajada no es la prerenderizada, se precarga su imagen antes del cambio; si no
+ *     está lista a los 2 s, se conserva la prerenderizada como primera y las barajadas van detrás.
+ *  3. El autoplay no arranca hasta que la lista barajada está en pantalla.
  */
-const HERO_MOVIES = selectHeroEntries(HERO_ELIGIBLE, __HERO_WEEK__, HERO_CONFIG);
+const PRELOAD_TIMEOUT_MS = 2000;
+
+/** Imagen que muestra una entrada: su escena, o el póster de la película/saga si no tiene. */
+const getHeroVisual = (entry: HeroEntry): string | undefined =>
+  entry.image || getSagaById(entry.id)?.poster || getMovieById(entry.id)?.poster;
+
+/** Precarga y decodifica la imagen. Resuelve true si está lista a tiempo; false si falla o vence el timeout. */
+const preloadImage = (src: string | undefined): Promise<boolean> =>
+  new Promise((resolve) => {
+    if (!src) return resolve(false);
+    const timer = setTimeout(() => resolve(false), PRELOAD_TIMEOUT_MS);
+    const img = new Image();
+    img.src = src;
+    img.decode().then(
+      () => { clearTimeout(timer); resolve(true); },
+      () => { clearTimeout(timer); resolve(false); }
+    );
+  });
+
+interface HeroState {
+  slides: HeroEntry[];
+  index: number;
+  /** false hasta que la lista barajada está en pantalla; con false el autoplay no corre. */
+  ready: boolean;
+}
 
 export const HeroSection = () => {
-  const [currentIndex, setCurrentIndex] = useState(0);
+  // slides, índice y ready en un solo estado: al sustituir la lista el índice vuelve a 0 en el mismo render,
+  // así los indicadores nunca muestran un punto que no corresponde a la lista nueva.
+  const [hero, setHero] = useState<HeroState>({ slides: HERO_INITIAL, index: 0, ready: false });
+  const { slides, index: currentIndex, ready } = hero;
+  const reduceMotion = useReducedMotion();
+  // Con prefers-reduced-motion los cambios de diapositiva son instantáneos.
+  const dur = (seconds: number) => (reduceMotion ? 0 : seconds);
   const [skipFirstEntrance] = useState(isFirstPageLoad);
   // "Más Info": el modal guarda su propia copia de la película activa al abrirse,
   // así que sigue mostrando la misma aunque el carrusel avance.
@@ -29,23 +60,46 @@ export const HeroSection = () => {
   const [info, setInfo] = useState<MovieInfo | null>(null);
   const infoButtonRef = useRef<HTMLButtonElement>(null);
 
+  // Barajado por visita, solo tras hidratar (Math.random durante el render rompería la hidratación).
   useEffect(() => {
-    if (infoOpen) return; // autoplay en pausa mientras el modal está abierto
+    let cancelled = false;
+    const shuffled = shuffleHeroPool(HERO_ELIGIBLE);
+    const prerendered = HERO_INITIAL[0];
+    const show = (list: HeroEntry[]) => {
+      if (!cancelled && list.length > 0) setHero({ slides: list, index: 0, ready: true });
+    };
+
+    if (shuffled.length === 0 || !prerendered || shuffled[0] === prerendered) {
+      // La primera ya es la que se ve (o no hay nada que barajar): se sustituye el resto sin cambio visible.
+      show(shuffled.length > 0 ? shuffled : HERO_INITIAL);
+      return () => { cancelled = true; };
+    }
+
+    preloadImage(getHeroVisual(shuffled[0])).then((loaded) => {
+      if (loaded) return show(shuffled);
+      // Imagen no lista a tiempo: la prerenderizada sigue primera y detrás van las barajadas (sin repetirla).
+      show([prerendered, ...shuffled.filter((e) => e !== prerendered)].slice(0, shuffled.length));
+    });
+    return () => { cancelled = true; };
+  }, []);
+
+  useEffect(() => {
+    if (!ready || infoOpen) return; // autoplay en pausa hasta que hay lista barajada y mientras el modal está abierto
     const timer = setInterval(() => {
       handleNext();
     }, 8000);
     return () => clearInterval(timer);
-  }, [currentIndex, infoOpen]);
+  }, [currentIndex, infoOpen, ready]);
 
   const handleNext = () => {
-    setCurrentIndex((prev) => (prev + 1) % HERO_MOVIES.length);
+    setHero((h) => ({ ...h, index: (h.index + 1) % h.slides.length }));
   };
 
   const handlePrev = () => {
-    setCurrentIndex((prev) => (prev - 1 + HERO_MOVIES.length) % HERO_MOVIES.length);
+    setHero((h) => ({ ...h, index: (h.index - 1 + h.slides.length) % h.slides.length }));
   };
 
-  const movie = HERO_MOVIES[currentIndex];
+  const movie = slides[currentIndex];
   if (!movie) return null; // pool vacío: no se pinta el hero (no debería ocurrir)
   const saga = getSagaById(movie.id);
   const isSaga = Boolean(saga);
@@ -53,8 +107,7 @@ export const HeroSection = () => {
   const movieData = getMovieById(movie.id);
   // El título sale siempre de los datos (película o saga): una única fuente de verdad.
   const title = saga?.title ?? movieData?.title ?? "";
-  const fallbackPoster = saga?.poster || movieData?.poster;
-  const visual = movie.image || fallbackPoster;
+  const visual = getHeroVisual(movie);
   // Punto de enfoque horizontal (focusX, 0–100 %): evita cortar al protagonista en el móvil.
   const focusX = movie.image && typeof movie.focusX === "number" ? `${movie.focusX}%` : "50%";
 
@@ -97,11 +150,11 @@ export const HeroSection = () => {
           las siguientes diapositivas y las visitas posteriores a la portada animan como siempre. */}
       <AnimatePresence mode="wait" initial={skipFirstEntrance ? false : undefined}>
         <motion.div
-          key={currentIndex}
+          key={movie.id}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: dur(0.8) }}
           className="relative"
         >
           {/* IMAGEN MÓVIL: a sangre, detrás del texto */}
@@ -126,7 +179,7 @@ export const HeroSection = () => {
             <motion.div
               initial={{ y: 20, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: 0.3, duration: 0.5 }}
+              transition={{ delay: dur(0.3), duration: dur(0.5) }}
               className="relative z-10 w-full lg:w-[52%] space-y-5 lg:space-y-6"
             >
               <div className="flex flex-wrap items-center gap-3">
@@ -165,7 +218,7 @@ export const HeroSection = () => {
               <motion.div
                 initial={{ opacity: 0, x: 40 }}
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 0.15, duration: 0.6 }}
+                transition={{ delay: dur(0.15), duration: dur(0.6) }}
                 className="relative w-full max-w-xl aspect-[4/3] rounded-2xl overflow-hidden border border-white/10 shadow-2xl shadow-black/60"
               >
                 {visual && (
@@ -199,11 +252,11 @@ export const HeroSection = () => {
 
       {/* Indicadores */}
       <div className="order-1 flex items-center gap-2 z-20 md:order-none md:absolute md:bottom-8 md:left-1/2 md:-translate-x-1/2">
-        {HERO_MOVIES.map((_, idx) => (
+        {slides.map((_, idx) => (
           <button
             key={idx}
-            onClick={() => setCurrentIndex(idx)}
-            aria-label={`Ir a la destacada ${idx + 1} de ${HERO_MOVIES.length}`}
+            onClick={() => setHero((h) => ({ ...h, index: idx }))}
+            aria-label={`Ir a la destacada ${idx + 1} de ${slides.length}`}
             aria-current={idx === currentIndex ? "true" : undefined}
             className="py-2 rounded-full"
           >

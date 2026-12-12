@@ -3,7 +3,7 @@
  *
  * Para añadir una destacada basta con añadir un objeto a HERO_POOL con su imagen apaisada
  * (guárdala en src/assets/hero/ y expórtala en src/assets/hero/index.ts).
- * No hace falta tocar nada más: la rotación semanal la incluye sola.
+ * No hace falta tocar nada más: el barajado por visita la incluye sola.
  *
  * Una entrada solo entra en la rotación si tiene `description` y `badge` (no vacíos)
  * y su `id` existe como película o saga. Si no tiene `image`, el hero usa el póster.
@@ -12,7 +12,6 @@
  */
 import { getMovieById } from "@/data/movies";
 import { getSagaById } from "@/data/sagas";
-import type { HeroRotationConfig } from "@/lib/heroRotation";
 import {
   heroMemorias,
   heroLucia,
@@ -51,16 +50,12 @@ export interface HeroEntry {
    * está a la izquierda, un valor como 25 evita que se corte.
    */
   focusX?: number;
-  /** Si es true y HERO_CONFIG.usePinned está activo, aparece siempre en el hero. */
-  pinned?: boolean;
 }
 
-export const HERO_CONFIG: HeroRotationConfig = {
-  /** Nº de destacadas que se muestran cada semana. */
-  count: 6,
-  /** Entradas "fijas" siempre presentes (campo `pinned`). Desactivado por defecto. */
-  usePinned: false,
-};
+export const HERO_CONFIG = {
+  /** Nº de destacadas que muestra el carrusel en cada visita. */
+  count: 8,
+} as const;
 
 export const HERO_POOL: HeroEntry[] = [
   {
@@ -246,3 +241,24 @@ export const HERO_ELIGIBLE: HeroEntry[] = HERO_POOL.filter(
     e.badge.trim() !== "" &&
     Boolean(getSagaById(e.id) || getMovieById(e.id))
 );
+
+/**
+ * Lista del PRERENDER (y del primer render del cliente): las primeras `count` entradas aptas, en su orden.
+ * Es determinista a propósito: servidor y cliente deben pintar exactamente lo mismo para no provocar
+ * errores de hidratación, y el HTML de "/" conserva imagen y texto de una película (LCP, SEO y usuarios sin JS).
+ */
+export const HERO_INITIAL: HeroEntry[] = HERO_ELIGIBLE.slice(0, HERO_CONFIG.count);
+
+/**
+ * Elige `count` entradas al azar de `pool` (Fisher–Yates con Math.random). No modifica el original.
+ * Solo debe llamarse en el cliente, tras hidratar (en un useEffect): usar Math.random durante el render
+ * rompería la hidratación. Si el pool tiene menos de `count` entradas, las devuelve todas barajadas.
+ */
+export function shuffleHeroPool<T>(pool: readonly T[], count: number = HERO_CONFIG.count): T[] {
+  const arr = pool.slice();
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr.slice(0, count);
+}
