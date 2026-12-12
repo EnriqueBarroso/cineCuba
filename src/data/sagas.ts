@@ -47,14 +47,17 @@ export const sagas: Saga[] = [
         id: "monte-rouge",
         titulo: "Monte Rouge",
         anio: 2004,
+        duracionMinutos: 15,
         sinopsis:
           "Unos agentes de la Seguridad del Estado llegan al apartamento de Nicanor para instalar micrófonos, llegando al absurdo de pedirle colaboración por falta de presupuesto.",
-        videoUrl: "https://archive.org/download/domino-new-complete-episode-of-nicanor-o-27-donnell-tales-by-eduardo-del-llano-2-c-fea/Cortometraje_cubano_MONTE_ROUGE_-_Eduardo_del_Llano_-__con_Luis_Alberto_Garcia_e.mp4",
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/Cortometraje_cubano_MONTE_ROUGE_-_Eduardo_del_Llano_-__con_Luis_Alberto_Garcia_e.mp4",
       },
       {
         id: "high-tech",
         titulo: "High Tech",
         anio: 2005,
+        duracionMinutos: 24,
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/Nicanor%20O%27Donnell%20-%20High%20Tech.mp4",
       },
       {
         id: "photoshop",
@@ -72,19 +75,22 @@ export const sagas: Saga[] = [
         id: "intermezzo",
         titulo: "Intermezzo",
         anio: 2008,
-        videoUrl: "https://www.youtube.com/embed/sN1uxY_EJSo",
+        duracionMinutos: 12,
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/Nicanor%20O%27Donnell%20en%20Intermezzo%20Episodio%205%20d%20Los%20Cuentos%20de%20Nicanor%20ODonnell%20con%20Luis%20Alberto%20Garcia.mp4",
       },
       {
         id: "brainstorm",
         titulo: "Brainstorm",
         anio: 2009,
-        videoUrl: "https://www.youtube.com/embed/Ut-GB-8_y8U",
+        duracionMinutos: 27,
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/Nicanor_O_27Donnell_-_Brainstorm.mp4",
       },
       {
         id: "pas-de-quatre",
         titulo: "Pas de Quatre",
         anio: 2009,
-        videoUrl: "https://archive.org/download/domino-new-complete-episode-of-nicanor-o-27-donnell-tales-by-eduardo-del-llano-2-c-fea/Nicanor_O_27Donnell_-_Pas_de_Quatre.mp4",
+        duracionMinutos: 21,
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/Nicanor_O_27Donnell_-_Pas_de_Quatre.mp4",
       },
       {
         id: "ache",
@@ -96,7 +102,8 @@ export const sagas: Saga[] = [
         id: "pravda",
         titulo: "Pravda",
         anio: 2010,
-        videoUrl: "https://www.youtube.com/embed/D_ebNArkQVE",
+        duracionMinutos: 16,
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/Episodio%209.%20Nicanor%20O%C2%B4Donnell%20-%20Pravda%20%282010%2C%20Cuba%29%20pintor%20de%20graffity%20slogans%20Eduardo%20del%20Llano.mp4",
       },
       {
         id: "exit",
@@ -108,25 +115,31 @@ export const sagas: Saga[] = [
         id: "arte",
         titulo: "Arte",
         anio: 2015,
-        videoUrl:"https://archive.org/download/domino-new-complete-episode-of-nicanor-o-27-donnell-tales-by-eduardo-del-llano-2-c-fea/ARTE_Episodio_11_corto_de__Nicanor%2C_Los_Cuentos_de_Nicanor_O_Donnell_comedia_cub.mp4"
+        duracionMinutos: 23,
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/ARTE_Episodio_11_corto_de__Nicanor%2C_Los_Cuentos_de_Nicanor_O_Donnell_comedia_cub.mp4",
       },
       {
         id: "epica",
         titulo: "Épica",
         anio: 2015,
+        duracionMinutos: 25,
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/E%CC%81pica.%20Nicanor%20viaja%20por%20el%20tiempo%20al%201960%20se%20reune%20con%20Virgilio%20Pi%C3%B1era%20y%20le%20muestra%20la%20Cuba%20de%20hoy.mp4",
       },
       {
         id: "domino",
         titulo: "Dominó",
         anio: 2017,
+        duracionMinutos: 23,
         sinopsis:
           "Nicanor y sus amigos debaten qué pasaría si un jeque árabe comprara Cuba por 5.000 millones de dólares.",
-          videoUrl:"https://archive.org/download/domino-new-complete-episode-of-nicanor-o-27-donnell-tales-by-eduardo-del-llano-2-c-fea/DOMINO_new_complete_episode_of_NICANOR_O_27DONNELL_TALES_by_Eduardo_del_Llano_2C_fea.mp4"
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/DOMINO_new_complete_episode_of_NICANOR_O_27DONNELL_TALES_by_Eduardo_del_Llano_2C_fea.mp4",
       },
       {
         id: "rallame-la-zanahoria",
         titulo: "Rállame la zanahoria",
         anio: 2018,
+        duracionMinutos: 24,
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/%E3%80%8ENicanor%20O%E2%80%99Donnell%EF%BC%9A%20R%C3%A1llame%20La%20Zanahoria%E3%80%8F%282018%29.mp4",
       },
       {
         id: "dos-veteranos",
@@ -135,6 +148,7 @@ export const sagas: Saga[] = [
         duracionMinutos: 22,
         sinopsis:
           "Historia de ciencia ficción en un futuro cercano, grabada enteramente en croma con efectos visuales destacados. Capítulo final de la saga principal.",
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/%E3%80%8ENicanor%20O%E2%80%99Donnell%EF%BC%9A%20Dos%20Veteranos%E3%80%8F%282019%29.mp4",
       },
     ],
     cast: [
