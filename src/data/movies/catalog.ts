@@ -85,7 +85,7 @@ const movies1960s: Movie[] = [
     duration: "101 min",
     genre: ["Comedia"],
     synopsis: "Una familia de un pueblo cubano prepara el bautizo de un bebé e invita a parientes, amigos y vecinos. La celebración se convierte en el escenario de una serie de situaciones enredadas.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-el-bautizo",
+    videoUrl: "https://archive.org/download/pelicula-cubana-el-bautizo/Pel%C3%ADcula%20cubana%20EL%20BAUTIZO.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -105,7 +105,7 @@ const movies1960s: Movie[] = [
     duration: "68 min",
     genre: ["Drama", "Romance"],
     synopsis: "Melodrama sobre una familia acomodada de provincias en los primeros años de la Revolución. La hija se enamora de un hombre que en realidad busca su dinero para poder salir de la isla. La película retrata, de paso, la incertidumbre de la aristocracia local en aquel momento.",
-    videoUrl: "https://archive.org/embed/el-huesped-pelicula-193-ano-1966.-raquel-revuelta-enrique-almirante-luisa-maria-guell",
+    videoUrl: "https://archive.org/download/el-huesped-pelicula-193-ano-1966.-raquel-revuelta-enrique-almirante-luisa-maria-guell/El%20hu%C3%A9sped%2C%20Pel%C3%ADcula%20%23193%20A%C3%B1o%201966.%20Raquel%20Revuelta%2C%20Enrique%20Almirante%2C%20Luisa%20Mar%C3%ADa%20G%C3%BCell.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -125,7 +125,7 @@ const movies1960s: Movie[] = [
     duration: "81 min",
     genre: ["Drama", "Histórico", "Bélico"],
     synopsis: "Largometraje en tres episodios sobre la lucha contra la dictadura de Fulgencio Batista: la resistencia clandestina en La Habana («El herido»), la guerrilla en la Sierra Maestra («Rebeldes») y la toma de Santa Clara por el Ejército Rebelde («La batalla de Santa Clara»). Primer largometraje de ficción del ICAIC y primer largo de Tomás Gutiérrez Alea, retrata los episodios más recientes de la insurrección que precedió al triunfo de enero de 1959.",
-    videoUrl: "https://archive.org/embed/historias-de-la-revolucion-1960",
+    videoUrl: "https://archive.org/download/historias-de-la-revolucion-1960/Historias_de_la_Revolucion_1960.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Moscú", year: 1961, category: "Premio de la Unión de Escritores de la URSS" },
@@ -157,7 +157,7 @@ const movies1960s: Movie[] = [
     duration: "97 min",
     genre: ["Comedia", "Aventuras"],
     synopsis: "Cuba, comienzos de los sesenta. Antes de morir, una mujer de la antigua burguesía confiesa a su yerno, Hipólito Garrigó, que escondió las joyas de la familia en una de las doce sillas del comedor. El problema es que la Revolución confiscó el mobiliario y lo subastó por separado, y cada silla ha acabado en unas manos distintas. Hipólito, que apenas comprende el país que lo rodea, se alía con Óscar, antiguo chófer de la casa, y juntos recorren la isla tras el tesoro mientras compiten con un cura que también conoce el secreto. Adaptación de la novela de Ilf y Petrov, la comedia mezcla humor de cine mudo, slapstick, animación y retrato social.",
-    videoUrl: 'https://archive.org/embed/las-12-sillas',
+    videoUrl: 'https://archive.org/download/las-12-sillas/Las%2012%20Sillas.mp4',
     trailerUrl: 'https://www.youtube.com/embed/T3vdlz6Qfz8',
     awards: [
       { name: "Festival de Karlovy Vary", year: 1963, category: "Mención Especial" }
@@ -222,7 +222,7 @@ const movies1960s: Movie[] = [
     duration: "85 min",
     genre: ["Comedia", "Sátira"],
     synopsis: "Sátira genial donde un sobrino intenta exhumar el cadáver de su tío para recuperar su carnet laboral, enfrentándose a un laberinto de trámites absurdos.",
-    videoUrl: 'https://archive.org/embed/la-muerte-de-un-burocrata',
+    videoUrl: 'https://archive.org/download/la-muerte-de-un-burocrata/La%20Muerte%20De%20Un%20Bur%C3%B3crata.mp4',
     trailerUrl: 'https://www.youtube.com/embed/ZqjeKGGE1Z4',
     awards: [
       { name: "Festival de Karlovy Vary", year: 1966, category: "Premio Especial del Jurado" },
@@ -250,7 +250,7 @@ const movies1960s: Movie[] = [
     duration: "107 min",
     genre: ["Comedia", "Aventuras"],
     synopsis: "Juan Quin Quín es un guajiro que trabaja en diversos oficios mientras lucha contra la injusticia en la Cuba prerrevolucionaria. Una aventura picaresca con humor y crítica social.",
-    videoUrl: 'https://archive.org/embed/aventuras-de-juan-quin-quin-pelicula-cubana-1967',
+    videoUrl: 'https://archive.org/download/aventuras-de-juan-quin-quin-pelicula-cubana-1967/%EF%BC%82Aventuras%20de%20Juan%20Quin%20Quin%EF%BC%82%20Pel%C3%ADcula%20%23Cubana%201967.mp4',
     trailerUrl: 'https://www.youtube.com/embed/_HilxAW2dg4',
     awards: [
       { name: "Festival de Karlovy Vary", year: 1967, category: "Premio Especial del Jurado" }
@@ -306,7 +306,7 @@ const movies1960s: Movie[] = [
     duration: "97 min",
     genre: ["Drama"],
     synopsis: "La Habana, 1961-1962. Sergio, un intelectual burgués y aspirante a escritor que vive de las rentas de sus propiedades nacionalizadas, se queda en Cuba cuando su mujer y sus padres se marchan a Miami. Desde su ático, entre la desgana y la lucidez, observa cómo se derrumba el mundo en el que creció, intenta comprender un país que no se parece al suyo y se enreda con Elena, una joven que sueña con ser actriz, y con otras mujeres, mientras la ciudad se prepara para la Crisis de Octubre. La película, adaptación de la novela de Edmundo Desnoes, entrelaza la ficción con imágenes documentales de la época, discursos de Kennedy y de Fidel Castro, milicianos y baterías antiaéreas, en un montaje de collage que Gutiérrez Alea relacionó con Eisenstein, el neorrealismo italiano y el cinéma vérité. Está considerada por buena parte de la crítica como la película más importante del cine cubano.",
-    videoUrl: "https://archive.org/embed/memorias-del-subdesarrollo_202610",
+    videoUrl: "https://archive.org/download/memorias-del-subdesarrollo_202610/Memorias_del_Subdesarrollo.mp4",
     trailerUrl: "https://www.youtube.com/embed/yFXqq4KuJ3w",
     awards: [
       { name: "Festival de Karlovy Vary", year: 1968, category: "Premio FIPRESCI" },
@@ -336,7 +336,7 @@ const movies1960s: Movie[] = [
     duration: "84 min",
     genre: ["Drama", "Histórico", "Bélico"],
     synopsis: "1868, comienzo de la Guerra de los Diez Años. Como si un equipo de reporteros hubiera estado allí hace cien años, la cámara recorre la Cuba del levantamiento contra el dominio colonial español e interroga a soldados de los dos ejércitos y a gente corriente sobre si los cubanos pueden vencer con machetes a un ejército armado. Con un lenguaje de noticiario en blanco y negro de alto contraste y cámara en mano, y con diálogos tomados de documentos, discursos y cartas de la época, la película convierte en protagonista al machete, una herramienta de trabajo que se hizo arma de rebelión. Hecha con motivo del centenario de la guerra, es una de las películas más singulares del cine cubano de los sesenta.",
-    videoUrl: "https://archive.org/embed/la-primera-carga-al-machete-1969",
+    videoUrl: "https://archive.org/download/la-primera-carga-al-machete-1969/La_primera_carga_al_machete_1969.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -358,7 +358,7 @@ const movies1960s: Movie[] = [
     duration: "82 min",
     genre: ["Drama", "Bélico"],
     synopsis: "Pedro, un joven campesino impetuoso, deja su hogar para unirse al Ejército Rebelde en la Sierra Maestra. Allí choca con sus superiores y con la disciplina de la guerrilla, y entre compañeros de todas partes de la isla empieza a aprender lo que significa ser un combatiente.",
-    videoUrl: "https://archive.org/embed/el-joven-rebelde-1962",
+    videoUrl: "https://archive.org/download/el-joven-rebelde-1962/El%20joven%20rebelde%20(1962).mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival Internacional de Cine de Karlovy Vary", year: 1962, category: "Premio al Joven Creador" }
@@ -387,7 +387,7 @@ const movies1960s: Movie[] = [
     duration: "85 min",
     genre: ["Drama", "Romance"],
     synopsis: "Santiago de Cuba, 1956. Pablo, un joven mulato que estudia en la universidad, está enamorado de María, a quien, pese a la buena posición de su familia, los círculos sociales de la ciudad no aceptan por el color de su piel. En plena época de luchas obreras y conspiración contra la dictadura, la pareja se enfrenta a los prejuicios raciales y de clase, y Pablo tiene que decidir entre su amor y su compromiso.",
-    videoUrl: "https://archive.org/embed/la-decision-pelicula-94-ano-1964.-mario-limonta-daisy-granados-miguel-benavides",
+    videoUrl: "https://archive.org/download/la-decision-pelicula-94-ano-1964.-mario-limonta-daisy-granados-miguel-benavides/La%20decisi%C3%B3n%2C%20Pel%C3%ADcula%20%2394%20A%C3%B1o%201964.%20Mario%20Limonta%2C%20Daisy%20Granados%2C%20Miguel%20Benavides.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival Internacional de Cine de Karlovy Vary", year: 1964, category: "Premio a la dirección de actores" }
@@ -410,7 +410,7 @@ const movies1960s: Movie[] = [
     duration: "85 min",
     genre: ["Musical", "Comedia"],
     synopsis: "Película musical que traslada a la pantalla el ballet «El solar» de Alberto Alonso. Durante un día, el filme recorre la vida cotidiana, las costumbres y la música de una casa de vecindad de La Habana, con sus personajes, sus rivalidades y sus fiestas.",
-    videoUrl: "https://archive.org/embed/un-dia-en-el-solar",
+    videoUrl: "https://archive.org/download/un-dia-en-el-solar/Un%20d%C3%ADa%20en%20el%20solar.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -428,7 +428,7 @@ const movies1960s: Movie[] = [
     duration: "80 min",
     genre: ["Drama"],
     synopsis: "Manuel regresa a su aldea natal en Haití después de quince años trabajando en Cuba y se encuentra con una comunidad castigada por la sequía y dividida por viejas rencillas. Basada en la novela «Gobernadores del rocío», del escritor haitiano Jacques Roumain, la película retrata con un tono casi documental los rituales y la vida del campesinado haitiano.",
-    videoUrl: "https://archive.org/embed/cumbite-1964-aka-coumbite-subs-english-espanol_202612",
+    videoUrl: "https://archive.org/download/cumbite-1964-aka-coumbite-subs-english-espanol_202612/Cumbite%20(1964)%20aka%20Coumbite%20%5BSubs%EF%BC%9A%20English%2C%20Espa%C3%B1ol%5D.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -488,7 +488,7 @@ const movies1970s: Movie[] = [
     duration: "119 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Región de Remedios, siglo XVII. Los demonios se desatan cuando un cura, respondiendo a sus propios intereses, pretende que la comunidad se traslade de lugar. Ni el temor a los ataques piratas ni las bondades que el cura atribuye al nuevo asentamiento convencen a los habitantes. La cruzada oscurantista provoca la muerte y la destrucción.",
-    videoUrl: "https://archive.org/embed/una-pelea-cubana-contra-los-demonios-1972-subs-english-espanol",
+    videoUrl: "https://archive.org/download/una-pelea-cubana-contra-los-demonios-1972-subs-english-espanol/Una%20pelea%20cubana%20contra%20los%20demonios%20(1972)%20%5BSubs%EF%BC%9A%20English%2C%20Espa%C3%B1ol%5D.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival Internacional de Cine de Karlovy Vary, Checoslovaquia", year: 1972, category: "Premio CIDALC" }
@@ -517,7 +517,7 @@ const movies1970s: Movie[] = [
     duration: "100 min",
     genre: ["Drama", "Histórico", "Thriller"],
     synopsis: "Basada en hechos reales, narra la historia de Alberto Delgado, un agente de la Seguridad del Estado que se infiltra entre los bandidos del Escambray haciéndose pasar por contrarrevolucionario.",
-    videoUrl: 'https://archive.org/embed/el-hombre-de-maisinicu',
+    videoUrl: 'https://archive.org/download/el-hombre-de-maisinicu/El%20hombre%20de%20Maisinicu.mp4',
     trailerUrl: 'https://www.youtube.com/watch?v=PoKUHKXj3Co&list=RDPoKUHKXj3Co&start_radio=1',
     awards: [
       { name: "Festival de Karlovy Vary", year: 1974, category: "Premio Especial" }
@@ -548,7 +548,7 @@ const movies1970s: Movie[] = [
     duration: "73 min",
     genre: ["Drama", "Documental"],
     synopsis: "Una maestra de origen burgués comienza a trabajar en un barrio marginal de La Habana y se enamora de un obrero. La película mezcla ficción y documental para explorar las tensiones de clase, género y los desafíos de la transformación social revolucionaria.",
-    videoUrl: 'https://archive.org/embed/de-cierta-manera',
+    videoUrl: 'https://archive.org/download/de-cierta-manera/De%20cierta%20Manera.mp4',
     trailerUrl: 'https://www.youtube.com/embed/csNWvMxNVXo',
     awards: [
       { name: "Festival de Leipzig", year: 1977, category: "Mención Especial" }
@@ -573,7 +573,7 @@ const movies1970s: Movie[] = [
     duration: "120 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Un conde hacendado del siglo XVIII decide recrear la Última Cena con doce de sus esclavos, ofreciéndoles libertad. Sin embargo, cuando su promesa no se cumple, estalla una rebelión que tendrá consecuencias trágicas.",
-    videoUrl: 'https://archive.org/embed/a-ultima-ceia-1976',
+    videoUrl: 'https://archive.org/download/a-ultima-ceia-1976/A%20%C3%9Altima%20Ceia%20(1976).mp4',
     trailerUrl: 'https://www.youtube.com/embed/lfluvDZsqms',
     awards: [
       { name: "Festival de Taormina", year: 1977, category: "Mejor Película" },
@@ -604,7 +604,7 @@ const movies1970s: Movie[] = [
     duration: "113 min",
     genre: ["Drama", "Histórico"],
     synopsis: "En 1961, durante la Campaña de Alfabetización, un joven brigadista de la ciudad viaja a una zona rural pobre para enseñar a leer y escribir a los campesinos. Debe ganarse la confianza de unos vecinos que desconfían de su juventud, adaptarse a un entorno desconocido y enfrentarse a bandas armadas que apoyan una invasión mercenaria.",
-    videoUrl: "https://archive.org/embed/el-brigadista-1977",
+    videoUrl: "https://archive.org/download/el-brigadista-1977/EL%20BRIGADISTA%20%20(1977).mp4",
     trailerUrl: 'https://www.youtube.com/embed/sM9WoGomm_E',
     awards: [
       { name: "Festival de Berlín", year: 1978, category: "Oso de Plata a la contribución artística destacada" }
@@ -661,7 +661,7 @@ const movies1970s: Movie[] = [
     duration: "130 min",
     genre: ["Drama", "Sátira"],
     synopsis: "Una familia aristocrática decide encerrarse en su mansión creyendo que la Revolución será algo pasajero. Aislados del mundo, comienzan a involucionar hacia el salvajismo.",
-    videoUrl: 'https://archive.org/embed/los-sobrevivientes',
+    videoUrl: 'https://archive.org/download/los-sobrevivientes/Los%20Sobrevivientes.mp4',
     trailerUrl: 'https://www.youtube.com/embed/7qKSk9fpF8M',
     awards: [
       { name: "Festival de San Sebastián", year: 1979, category: "Premio Especial del Jurado" }
@@ -688,7 +688,7 @@ const movies1970s: Movie[] = [
     genre: ["Drama"],
     synopsis: "Teresa es una trabajadora textil, esposa y madre que participa activamente en actividades culturales. Cuando su marido exige que abandone sus actividades para dedicarse exclusivamente al hogar, ella se niega, desencadenando un conflicto sobre los roles de género en la Cuba revolucionaria.",
     trailerUrl: 'https://www.youtube.com/embed/ff5SpRmTrng',
-    videoUrl: "https://archive.org/embed/retrato-de-teresa-pelicula-140-ano-1979.-daisy-granados-adolfo-llaurado-idalia-anreus-elsa-gay",
+    videoUrl: "https://archive.org/download/retrato-de-teresa-pelicula-140-ano-1979.-daisy-granados-adolfo-llaurado-idalia-anreus-elsa-gay/Retrato%20de%20Teresa%2C%20Pel%C3%ADcula%20%23140%20A%C3%B1o%201979.%20Daisy%20Granados%2C%20Adolfo%20Llaurad%C3%B3%2C%20Idalia%20Anreus%2C%20Elsa%20Gay.mp4",
     awards: [
       { name: "Festival de La Habana", year: 1979, category: "Gran Premio Coral" },
       { name: "Festival de Karlovy Vary", year: 1980, category: "Premio del Público" }
@@ -856,7 +856,7 @@ const movies1970s: Movie[] = [
     duration: "100 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Lidia Doce y Clodomira Acosta, dos combatientes clandestinas, son mensajeras y abastecedoras de la guerrilla de la Sierra Maestra: llevan mensajes y recursos entre las montañas y la ciudad. Con una estructura que va y viene en la memoria, la película reconstruye su historia y la de quienes las rodearon, hasta la larga noche en que son capturadas.",
-    videoUrl: "https://archive.org/embed/aquella-larga-noche",
+    videoUrl: "https://archive.org/download/aquella-larga-noche/Aquella%20larga%20noche.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -880,7 +880,7 @@ const movies1970s: Movie[] = [
     duration: "97 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Basada en la novela «Francisco», de Anselmo Suárez y Romero, la película parte del destino del esclavo Francisco para contar su amor por una esclava doméstica, deseada también por el amo. A la vez, revisa críticamente el texto original y muestra cómo la esclavitud en la Cuba del siglo XIX estaba sostenida por una estructura de clases que el relato romántico dejaba en segundo plano.",
-    videoUrl: "https://archive.org/embed/el-otro-francisco-pelicula-126-ano-1975-miguel-benavides-susana-perez-armando-bianchi-ramon-veloz",
+    videoUrl: "https://archive.org/download/el-otro-francisco-pelicula-126-ano-1975-miguel-benavides-susana-perez-armando-bianchi-ramon-veloz/El%20otro%20Francisco%2C%20Pel%C3%ADcula%20%23126%20A%C3%B1o%201975%20Miguel%20Benavides%20Susana%20P%C3%A9rez%20Armando%20Bianchi%20Ram%C3%B3n%20Veloz.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -905,7 +905,7 @@ const movies1970s: Movie[] = [
     duration: "93 min",
     genre: ["Drama"],
     synopsis: "Esteban, un revolucionario que participó en la lucha clandestina, recibe un diagnóstico que parece mortal y se ve empujado a repasar su vida militante y sus relaciones personales. Ni el reencuentro con antiguos compañeros ni el nuevo vínculo amoroso que inicia le dan las respuestas que busca, hasta que una conversación con un combatiente herido le devuelve cierta claridad.",
-    videoUrl: "https://archive.org/embed/un-dia-de-noviembre-pelicula-121-ano-1972.-raquel-revuelta-gildo-torres-eslinda-nunez-omar-valdes",
+    videoUrl: "https://archive.org/download/un-dia-de-noviembre-pelicula-121-ano-1972.-raquel-revuelta-gildo-torres-eslinda-nunez-omar-valdes/Un%20d%C3%ADa%20de%20noviembre%2C%20Pel%C3%ADcula%20%23121%20A%C3%B1o%201972.%20Raquel%20Revuelta%2C%20Gildo%20Torres%20Eslinda%20Nu%C3%B1ez%20Omar%20Vald%C3%A9s.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -939,7 +939,7 @@ const movies1980s: Movie[] = [
     duration: "120 min",
     genre: ["Drama", "Bélico"],
     synopsis: "Un grupo de jóvenes reclutas de las fuerzas armadas cubanas es destinado a defender una posición estratégica en el norte de la isla. Su relación tensa con el sargento cambia cuando descubren su lado humano durante el entrenamiento y aprenden la disciplina en las duras condiciones del puesto.",
-    videoUrl: "https://archive.org/embed/guardafronteras-1980-pelicula-cubana",
+    videoUrl: "https://archive.org/download/guardafronteras-1980-pelicula-cubana/GUARDAFRONTERAS%20(1980)%20%E2%A7%B8%20PELICULA%20CUBANA.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -959,7 +959,7 @@ const movies1980s: Movie[] = [
     duration: "80 min",
     genre: ["Drama"], // género por verificar
     synopsis: "Película cubana dirigida por Rolando Díaz y estrenada en 1989, protagonizada por Tony Cortés, María de los Ángeles Santana y Lavinia Castro.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-la-vida-en-rosa",
+    videoUrl: "https://archive.org/download/pelicula-cubana-la-vida-en-rosa/Pelicula%20Cubana%20La%20Vida%20En%20Rosa.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -980,7 +980,7 @@ const movies1980s: Movie[] = [
     duration: "82 min",
     genre: ["Comedia", "Romance"],
     synopsis: "Versión cinematográfica de la obra teatral homónima de Nicolás Dorr, concebida por su director como una comedia sentimental que busca más la sonrisa que la risa.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-una-casa-colonial",
+    videoUrl: "https://archive.org/download/pelicula-cubana-una-casa-colonial/Peli%CC%81cula%20Cubana%20Una%20Casa%20Colonial.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1003,7 +1003,7 @@ const movies1980s: Movie[] = [
     duration: "92 min",
     genre: ["Drama", "Romance", "Histórico"],
     synopsis: "Cuba, 1913. Dos jóvenes tímidos que se gustan contratan a un poeta para que escriba las cartas de amor que ellos no se atreven a escribir. El poeta, como Cyrano, acaba atrapado en un triángulo amoroso. Basada en un relato original de Gabriel García Márquez.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-cartas-del-parque",
+    videoUrl: "https://archive.org/download/pelicula-cubana-cartas-del-parque/Peli%CC%81cula%20Cubana%20Cartas%20del%20parque.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1028,7 +1028,7 @@ const movies1980s: Movie[] = [
     duration: "80 min",
     genre: ["Drama"],
     synopsis: "Cheo se reencuentra con Manolo, un viejo amigo al que hacía mucho que no veía. Entre copas lo celebran, recuerdan su pasado juntos y repasan lo que ha sido la Revolución, mientras ambos hacen balance de sus vidas.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-la-inutil-muerte-de-mi-socio-manolo",
+    videoUrl: "https://archive.org/download/pelicula-cubana-la-inutil-muerte-de-mi-socio-manolo/Peli%CC%81cula%20Cubana%20La%20inu%CC%81til%20muerte%20de%20mi%20socio%20Manolo.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1048,7 +1048,7 @@ const movies1980s: Movie[] = [
     duration: "129 min",
     genre: ["Drama", "Histórico"],
     synopsis: "En 1916, Manuel, un adolescente gallego, emigra de su aldea a Cuba en busca de una vida mejor. La película sigue su trayectoria hasta los años sesenta y, a través de él, retrata a los miles de españoles que cruzaron el Atlántico y contribuyeron a dar forma a la isla, que acaba convirtiéndose en su segunda patria.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-gallego",
+    videoUrl: "https://archive.org/download/pelicula-cubana-gallego/Peli%CC%81cula%20Cubana%20Gallego.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1079,7 +1079,7 @@ const movies1980s: Movie[] = [
     duration: "94 min",
     genre: ["Comedia", "Musical", "Fantasía"],
     synopsis: "Fábula musical que traslada a la Cuba socialista contemporánea a los dioses del panteón yoruba. Shangó, seductor y holgazán encantador, vive con Candelaria pero desea a Caridad, la novia de Oggún, un tractorista ejemplar de una granja colectiva. Basada en los patakines —las fábulas de la tradición yoruba—, la película mezcla el musical hollywoodense de los años cincuenta, la herencia del teatro bufo cubano y una música de aire cercano a la bossa nova, con una mirada crítica y humorística sobre el machismo cubano.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-patakin_202611",
+    videoUrl: "https://archive.org/download/pelicula-cubana-patakin_202611/Peli%CC%81cula%20Cubana%20Patakin.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1104,7 +1104,7 @@ const movies1980s: Movie[] = [
       { name: "Festival de Cartagena", year: 1983, category: "Mejor Película" }
     ],
     trailerUrl: 'https://www.youtube.com/embed/xg8Fbj4nA1I',
-    videoUrl: 'https://archive.org/embed/cecilia_202601',
+    videoUrl: 'https://archive.org/download/cecilia_202601/Cecilia.mp4',
     cast: [
       { name: "Daisy Granados", role: "Cecilia Valdés" },
       { name: "Imanol Arias", role: "Leonardo Gamboa" },
@@ -1146,7 +1146,7 @@ const movies1980s: Movie[] = [
       { name: "Festival de Cine Iberoamericano de Huelva", year: 1983, category: "Premio de Actuación — Eslinda Núñez" },
       { name: "UNEAC", year: 1983, category: "Premio de Actuación — Eslinda Núñez" },
     ],
-    videoUrl: "https://archive.org/embed/amada_202601",
+    videoUrl: "https://archive.org/download/amada_202601/Amada.mp4",
     trailerUrl: "",
     cast: [
       { name: "Eslinda Núñez", role: "Amada" },
@@ -1171,7 +1171,7 @@ const movies1980s: Movie[] = [
     duration: "90 min",
     genre: ["Comedia", "Romance"],
     synopsis: "Dos jóvenes enamorados intentan impedir el romance entre el padre de él y la madre de ella. Una comedia clásica cubana que invierte los conflictos generacionales habituales.",
-    videoUrl: 'https://archive.org/embed/los-pajaros-tirandole-a-la-escopeta',
+    videoUrl: 'https://archive.org/download/los-pajaros-tirandole-a-la-escopeta/Los%20pajaros%20tirandole%20a%20la%20escopeta.mp4',
     trailerUrl: 'https://www.youtube.com/embed/yUUzGFLx7jY',
     awards: [
       { name: "Festival de Comedia de Peñíscola", year: 1985, category: "Mejor Película" }
@@ -1200,7 +1200,7 @@ const movies1980s: Movie[] = [
     genre: ["Comedia", "Sátira"],
     synopsis: "Gloria vive en un apartamento pequeño en Centro Habana y sueña con mudarse a un lugar mejor. A través de una cadena de permutas de viviendas, la película satiriza la burocracia y las aspiraciones de la clase media cubana.",
     trailerUrl: 'https://www.youtube.com/embed/2-0en0M6YCA',
-    videoUrl: 'https://archive.org/embed/1983-se-permuta',
+    videoUrl: 'https://archive.org/download/1983-se-permuta/1983_Se%20Permuta.mp4',
     awards: [
       { name: "Festival de La Habana", year: 1984, category: "Premio del Público" }
     ],
@@ -1226,7 +1226,7 @@ const movies1980s: Movie[] = [
     duration: "100 min",
     genre: ["Comedia", "Drama", "Deportivo"],
     synopsis: "Una comedia deportiva que sigue las peripecias de un equipo de béisbol cubano y su entrenador. La película captura con humor y sensibilidad el mundo del deporte nacional cubano.",
-    videoUrl: 'https://archive.org/embed/en.-tres.-y.-dos',
+    videoUrl: 'https://archive.org/download/en.-tres.-y.-dos/En.Tres.Y.Dos.mp4',
     awards: [
       { name: "Festival de La Habana", year: 1985, category: "Premio del Público" }
     ],
@@ -1251,7 +1251,7 @@ const movies1980s: Movie[] = [
     duration: "103 min",
     genre: ["Comedia", "Romance"],
     synopsis: "David busca novia y se debate entre Olga, espectacular pero superficial, y Ofelia, su compañera intelectual con quien tiene una conexión profunda.",
-    videoUrl: "https://archive.org/embed/una-novia-para-david",
+    videoUrl: "https://archive.org/download/una-novia-para-david/Una%20Novia%20Para%20David.mp4",
     trailerUrl: "https://www.youtube.com/embed/-G-2kTjx25M",
     awards: [
       { name: "Festival de La Habana", year: 1985, category: "Premio de la Popularidad" }
@@ -1275,7 +1275,7 @@ const movies1980s: Movie[] = [
     duration: "69 min",
     genre: ["Animación", "Comedia"],
     synopsis: "Cuba, años treinta. Joseph Amadeus von Drácula, «Pepito», vive en La Habana junto a su tío Werner, un científico que ha creado una fórmula que protege a los vampiros de la luz del sol. Las dos grandes organizaciones vampíricas del mundo, la mafia de Chicago de Johnny Terrori y el Grupo Vampiro europeo, se lanzan a por ella: unos quieren comercializarla como «Vampisol», otros destruirla para proteger su negocio. Con el tío asesinado, Pepito huye de gánsteres, vampiros europeos y policías del régimen de Machado hasta que encuentra la forma de que la fórmula deje de ser negocio de nadie. Es una comedia de animación para adultos con carga política.",
-    videoUrl: "https://archive.org/embed/vampiros-en-la-habana-4-k-high-definition-j-8iq-ucmp-dko",
+    videoUrl: "https://archive.org/download/vampiros-en-la-habana-4-k-high-definition-j-8iq-ucmp-dko/Vampiros%20En%20La%20Habana%204K%20High%20Definition%20%5Bj8iqUcmpDKo%5D.mp4",
     trailerUrl: 'https://www.youtube.com/embed/g5AQB02LdVw',
     awards: [
       { name: "Encuesta Noticine.com", year: 2009, category: "Top 100 Mejores Películas Iberoamericanas" },
@@ -1312,7 +1312,7 @@ const movies1980s: Movie[] = [
       { name: "Festival de La Habana", year: 1986, category: "Premio Coral" },
       { name: "Festival de Biarritz", year: 1987, category: "Premio del Público" }
     ],
-    videoUrl: "https://archive.org/embed/un-hombre-de-exito",
+    videoUrl: "https://archive.org/download/un-hombre-de-exito/Un%20Hombre%20De%20%C3%89xito.mp4",
     cast: [
       { name: "César Évora", role: "Javier" },
       { name: "Daisy Granados", role: "Julia" },
@@ -1344,7 +1344,7 @@ const movies1980s: Movie[] = [
       { name: "Festival de Tashkent", year: 1988, category: "Mejor primera película" },
       { name: "Festival de San Juan (Puerto Rico)", year: 1988, category: "Mejor guion" }
     ],
-    videoUrl: "https://archive.org/embed/clandestinos-01",
+    videoUrl: "https://archive.org/download/clandestinos-01/Clandestinos01.mp4",
     trailerUrl: "https://www.youtube.com/embed/E5UI-pav-Xo",
     cast: [
       { name: "Luis Alberto García", role: "Ernesto" },
@@ -1372,7 +1372,7 @@ const movies1980s: Movie[] = [
       { name: "Festival de La Habana", year: 1988, category: "Premio Coral a la Comedia" },
       { name: "Festival de Bogotá", year: 1989, category: "Mejor Película" }
     ],
-    videoUrl: "https://archive.org/embed/plaff-pelicula-cubana.",
+    videoUrl: "https://archive.org/download/plaff-pelicula-cubana./Plaff%20-%20Pel%C3%ADcula%20cubana..mp4",
     trailerUrl: "https://www.youtube.com/embed/7toSR5w4YEE",
     cast: [
       { name: "Daisy Granados", role: "Concha" },
@@ -1405,7 +1405,7 @@ const movies1980s: Movie[] = [
       { name: "Premio Goya", year: 1990, category: "Mejor Película Extranjera de Habla Hispana" },
       { name: "Festival de La Habana", year: 1989, category: "Gran Premio Coral" }
     ],
-    videoUrl: "https://archive.org/embed/la-bella-del-alhambra-vcd",
+    videoUrl: "https://archive.org/download/la-bella-del-alhambra-vcd/La%20Bella%20del%20Alhambra%20VCD.mp4",
     trailerUrl: "https://www.youtube.com/embed/xWEimAgTGic",
     cast: [
       { name: "Beatriz Valdés", role: "Rachel" },
@@ -1432,7 +1432,7 @@ const movies1980s: Movie[] = [
     awards: [
       { name: "Festival de La Habana", year: 1989, category: "Premio Coral" }
     ],
-    videoUrl: "https://archive.org/embed/papeles-secundarios",
+    videoUrl: "https://archive.org/download/papeles-secundarios/Papeles%20Secundarios.mp4",
     trailerUrl: "",
     cast: [
       { name: "Luisa Pérez Nieto", role: "Mirtha" },
@@ -1469,7 +1469,7 @@ const movies1980s: Movie[] = [
     duration: "103 min",
     genre: ["Drama"],
     synopsis: "Laura Durán es psiquiatra y confía en su trabajo y en sus papeles de esposa y madre. Su estabilidad se resquebraja cuando descubre que una joven paciente mantiene una relación con su marido, lo que afecta a su vida personal y profesional: su trato con colegas, pacientes y familia.",
-    videoUrl: "https://archive.org/embed/habanera-pelicula-cubana-1984-c-daisy-granados-y-dirigida-p-pastor-vega",
+    videoUrl: "https://archive.org/download/habanera-pelicula-cubana-1984-c-daisy-granados-y-dirigida-p-pastor-vega/%EF%BC%82HABANERA%EF%BC%82%20Pel%C3%ADcula%20Cubana%201984%20c%E2%A7%B8Daisy%20Granados%20y%20dirigida%20p%E2%A7%B8Pastor%20Vega.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1492,7 +1492,7 @@ const movies1980s: Movie[] = [
     duration: "85 min",
     genre: ["Biopic", "Drama", "Romance"],
     synopsis: "En 1925, el campeón cubano de ajedrez José Raúl Capablanca viaja a Moscú para disputar un torneo, en plena dictadura de Machado. La película sigue sus rivalidades con Lasker, Tartakower y Bogoliúbov, su amor imposible con la bailarina del Bolshói Sasha Mozhaeva y su derrota ante un jovencísimo Mijaíl Botvinnik en una partida simultánea.",
-    videoUrl: "https://archive.org/embed/capablanca-pelicula-cubana-1986",
+    videoUrl: "https://archive.org/download/capablanca-pelicula-cubana-1986/Capablanca%20Pelicula%20cubana%201986.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1517,7 +1517,7 @@ const movies1980s: Movie[] = [
     duration: "112 min",
     genre: ["Drama", "Romance"],
     synopsis: "Un director de teatro comienza una relación con una trabajadora del puerto, pero su machismo complica la historia. La película explora los roles de género en Cuba y el choque entre el machismo y la imagen idealizada de la mujer liberada por la Revolución.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-completa-hasta-cierto-punto",
+    videoUrl: "https://archive.org/download/pelicula-cubana-completa-hasta-cierto-punto/PELICULA%20CUBANA%20(%20COMPLETA%20)%20Hasta%20Cierto%20Punto.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1540,7 +1540,7 @@ const movies1980s: Movie[] = [
     duration: "107 min",
     genre: ["Drama"],
     synopsis: "En los primeros años de la Revolución, en el pueblo minero de Moa, en el oriente de Cuba, la planta de níquel levantada por los estadounidenses queda inactiva tras su nacionalización y muchos técnicos cubanos abandonan el país. Un ingeniero logra ponerla en marcha. Entre trabajadores e ingenieros, la película retrata los conflictos individuales y la lucha de clases de aquellos años.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-polvo-rojo-revolucion-y-conflicto-en-moa",
+    videoUrl: "https://archive.org/download/pelicula-cubana-polvo-rojo-revolucion-y-conflicto-en-moa/Pel%C3%ADcula%20cubana%20-%20Polvo%20Rojo%20%EF%BD%9C%20Revoluci%C3%B3n%20y%20Conflicto%20en%20Moa.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1565,7 +1565,7 @@ const movies1980s: Movie[] = [
     duration: "90 min",
     genre: ["Drama"],
     synopsis: "Brasil, 1964. Un intelectual de izquierda ve cerca su detención durante el golpe de Estado contra el presidente João Goulart. Mientras su mundo se derrumba, un enfrentamiento con su esposa lo deja al descubierto.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-amor-en-campo-minado-la-historia-de-amor",
+    videoUrl: "https://archive.org/download/pelicula-cubana-amor-en-campo-minado-la-historia-de-amor/Pel%C3%ADcula%20cubana%20-%20Amor%20en%20Campo%20Minado%20%EF%BD%9C%20La%20historia%20de%20amor.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1586,7 +1586,7 @@ const movies1980s: Movie[] = [
     duration: "85 min",
     genre: ["Drama", "Romance"],
     synopsis: "Octubre de 1962. El amor de Darío y Elena queda interrumpido cuando la Crisis de los Misiles obliga a la pareja a separarse y él es movilizado. Su historia avanza en paralelo a la de un grupo de milicianos, en un país que se prepara para lo peor.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-tiempo-de-amar",
+    videoUrl: "https://archive.org/download/pelicula-cubana-tiempo-de-amar/Pel%C3%ADcula%20cubana%20-%20Tiempo%20de%20amar.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1618,7 +1618,7 @@ const movies1980s: Movie[] = [
     duration: "85 min",
     genre: ["Comedia", "Romance"],
     synopsis: "En las montañas del Escambray, el ganadero Pedro Quijano compite con otro criador por los mejores resultados de su rebaño. La rivalidad desemboca en una comedia de enredos cuando los hijos de ambos se enamoran.",
-    videoUrl: "https://archive.org/embed/de-tal-pedro-tal-astilla",
+    videoUrl: "https://archive.org/download/de-tal-pedro-tal-astilla/De%20tal%20Pedro%2C%20tal%20astilla.mp4",
     trailerUrl: "",
     awards: [
       { name: "Premios Caracol (UNEAC)", year: 1986, category: "Mejor Dirección" },
@@ -1649,7 +1649,7 @@ const movies1980s: Movie[] = [
     duration: "91 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Matanzas, 1844. Gabriel de la Concepción Valdés, Plácido, poeta mulato de origen humilde, se debate entre las contradicciones raciales, políticas y humanas de su tiempo mientras las autoridades coloniales reprimen la llamada Conspiración de la Escalera, una supuesta conspiración de esclavos y libertos contra el gobierno español.",
-    videoUrl: "https://archive.org/embed/placido-pelicula-180-ano-1986.-jorge-villazon-mirtha-ibarra-rosita-fornes-miguel-benavides",
+    videoUrl: "https://archive.org/download/placido-pelicula-180-ano-1986.-jorge-villazon-mirtha-ibarra-rosita-fornes-miguel-benavides/Pl%C3%A1cido%2C%20Pel%C3%ADcula%20%23180%20A%C3%B1o%201986.%20Jorge%20Villaz%C3%B3n%2C%20Mirtha%20Ibarra%2C%20Rosita%20Forn%C3%A9s%2C%20Miguel%20Benavides.mp4",
     trailerUrl: "",
     awards: [
       { name: "Premios Caracol (UNEAC)", year: 1987, category: "Mejor Actuación Masculina (Jorge Villazón)" }
@@ -1680,7 +1680,7 @@ const movies1980s: Movie[] = [
     duration: "82 min",
     genre: ["Bélico", "Drama"],
     synopsis: "Angola, finales de 1975. Mientras una directora de cine busca el argumento de su próxima película, la CIA prepara una invasión en gran escala contra Cabinda y las tropas cubanas se preparan para enfrentarla. La película reconstruye, con personajes de ficción, aquellos hechos históricos desde los dos lados del conflicto.",
-    videoUrl: "https://archive.org/embed/cabinda-pelicula-190-ano-1987.-carlos-cruz-oscar-de-los-reyes-oneida-hernandez-rene-de-la-cruz",
+    videoUrl: "https://archive.org/download/cabinda-pelicula-190-ano-1987.-carlos-cruz-oscar-de-los-reyes-oneida-hernandez-rene-de-la-cruz/Cabinda%2C%20Pel%C3%ADcula%20%23190%20A%C3%B1o%201987.%20Carlos%20Cruz%2C%20Oscar%20de%20los%20Reyes%2C%20Oneida%20Hern%C3%A1ndez%2C%20Ren%C3%A9%20de%20la%20Cruz.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1712,7 +1712,7 @@ const movies1980s: Movie[] = [
     duration: "106 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Reconstruye la Protesta de Baraguá del 15 de marzo de 1878, cuando el general Antonio Maceo se entrevista con el general español Arsenio Martínez Campos y rechaza el Pacto del Zanjón porque no reconoce la independencia de Cuba ni la abolición de la esclavitud. Aquel gesto mantuvo viva la lucha cubana por la independencia.",
-    videoUrl: "https://archive.org/embed/baragua-pelicula-176-ano-1986.-mario-balmaseda-nelson-villagra-sergio-corrieri-rene-de-la-cruz",
+    videoUrl: "https://archive.org/download/baragua-pelicula-176-ano-1986.-mario-balmaseda-nelson-villagra-sergio-corrieri-rene-de-la-cruz/Baragu%C3%A1%2C%20Pel%C3%ADcula%20%23176%20A%C3%B1o%201986.%20Mario%20Balmaseda%2C%20Nelson%20Villagra%2C%20Sergio%20Corrieri%2C%20Ren%C3%A9%20de%20la%20Cruz.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1741,7 +1741,7 @@ const movies1990s: Movie[] = [
     duration: "53 min",
     genre: ["Comedia", "Fantasía", "Drama"],
     synopsis: "Juventino y dos amigos están atracando un banco cuando estalla la Revolución. Treinta y cinco años después recibe un bolso de una mujer que se parece a su primer amor. Dentro hay dinero, y él la busca sin descanso hasta acabar consultando a una vidente. Una historia que mezcla fantasía y realidad.",
-    videoUrl: "https://archive.org/embed/quiereme-y-veras-pelicula-258-ano-1995.-reynaldo-miravalles-rosita-fornes-raul-pomares",
+    videoUrl: "https://archive.org/download/quiereme-y-veras-pelicula-258-ano-1995.-reynaldo-miravalles-rosita-fornes-raul-pomares/Qui%C3%A9reme%20y%20Ver%C3%A1s%2C%20Pel%C3%ADcula%20%23258%20A%C3%B1o%201995.%20Reynaldo%20Miravalles%2C%20Rosita%20Forn%C3%A9s%2C%20Ra%C3%BAl%20Pomares.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1764,7 +1764,7 @@ const movies1990s: Movie[] = [
     duration: "102 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Un hombre se refugia en la embajada de un país latinoamericano imaginario para pedir asilo. Dentro de ese espacio cerrado, entre la astucia, la pasión y la intriga, sus actos van marcando su destino.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-derecho-de-asilo",
+    videoUrl: "https://archive.org/download/pelicula-cubana-derecho-de-asilo/Peli%CC%81cula%20Cubana%20%20Derecho%20de%20asilo.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1791,7 +1791,7 @@ const movies1990s: Movie[] = [
     duration: "95 min",
     genre: ["Drama", "Comedia"],
     synopsis: "Reina es una viuda anciana que vive sola con su único compañero, un perrito negro llamado Rey. Cuando el perro desaparece, empieza a cuestionarse su propia existencia. Sus antiguos patrones, que dejaron Cuba veinte años atrás, vuelven una semana a Miami y tratan de convencerla de irse con ellos. Tras pasar un tiempo a su lado, Reina concluye que su vida tranquila y más solitaria es mejor y decide quedarse en Cuba.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-reina-y-rey",
+    videoUrl: "https://archive.org/download/pelicula-cubana-reina-y-rey/Peli%CC%81cula%20Cubana%20Reina%20y%20Rey.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1816,7 +1816,7 @@ const movies1990s: Movie[] = [
     duration: "102 min",
     genre: ["Bélico", "Drama", "Histórico"],
     synopsis: "Cuba, Guerra de Independencia (1895-1898). Goyo, un joven canario, es reclutado por el ejército español para combatir a los mambises. En la isla visita a sus tíos, que en secreto apoyan a la insurgencia, y se enamora de Ofelia, quien sin que él lo sepa lo utiliza para hacer llegar mensajes a los rebeldes. Goyo deserta y se une a los guerrilleros cubanos, que aprovechan su oficio de cabuquero.",
-    videoUrl: "https://archive.org/embed/mambi-cine-cubano",
+    videoUrl: "https://archive.org/download/mambi-cine-cubano/Mamb%C3%AD%20(Cine%20cubano).mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -1842,7 +1842,7 @@ const movies1990s: Movie[] = [
     duration: "100 min",
     genre: ["Bélico", "Aventuras"],
     synopsis: "Durante la guerra de Angola, una caravana militar cubana debe abastecer un puente aislado, enfrentándose a emboscadas y tensiones internas.",
-    videoUrl: 'https://archive.org/embed/caravana-1990',
+    videoUrl: 'https://archive.org/download/caravana-1990/Caravana_1990.mp4',
     trailerUrl: 'https://www.youtube.com/embed/L8xKX7DaJYQ',
     awards: [],
     cast: [
@@ -1868,7 +1868,7 @@ const movies1990s: Movie[] = [
     awards: [
       { name: "Festival de La Habana", year: 1990, category: "Primer Premio Coral" }
     ],
-    videoUrl:"https://archive.org/embed/hello-hemingway",
+    videoUrl:"https://archive.org/download/hello-hemingway/Hello%20Hemingway.mp4",
     cast: [
       { name: "Laura de la Uz", role: "Larita" },
       { name: "Raúl Paz", role: "Víctor" },
@@ -1889,7 +1889,7 @@ const movies1990s: Movie[] = [
     duration: "111 min",
     genre: ["Drama", "Romance"],
     synopsis: "Ambientada en los años 50. María Antonia es una mujer indomable cuya vida está marcada por la religión afrocubana y una pasión destructiva por un boxeador.",
-    videoUrl: 'https://archive.org/embed/maria-antonia-1990',
+    videoUrl: 'https://archive.org/download/maria-antonia-1990/Maria%20Antonia%201990.mp4',
     trailerUrl: '',
     awards: [
       { name: "Festival de La Habana", year: 1990, category: "Premio Coral a la Mejor Fotografía" }
@@ -1914,7 +1914,7 @@ const movies1990s: Movie[] = [
     duration: "108 min",
     genre: ["Comedia", "Romance"],
     synopsis: "Nancy es una aspirante a actriz que sobrevive en La Habana del Período Especial. Cuando conoce a un extranjero que la confunde con una actriz famosa, decide seguir el juego.",
-    videoUrl: "https://archive.org/embed/adorables-mentiras-cubana_202608/Adorables%20Mentiras%20%20Cubana.mp4",
+    videoUrl: "https://archive.org/download/adorables-mentiras-cubana_202608/Adorables%20Mentiras%20%20Cubana.mp4",
     awards: [
       { name: "Festival de La Habana", year: 1991, category: "Premio del Público" }
     ],
@@ -1941,7 +1941,7 @@ const movies1990s: Movie[] = [
     duration: "93 min",
     genre: ["Sátira", "Comedia"],
     synopsis: "Una instructora de teatro llega a un pueblo donde ocurren sucesos absurdos y burocráticos. Una sátira mordaz sobre la sociedad cubana.",
-    videoUrl: 'https://archive.org/embed/alicia-en-el-pueblo-de-maravillas',
+    videoUrl: 'https://archive.org/download/alicia-en-el-pueblo-de-maravillas/Alicia%20en%20el%20pueblo%20de%20Maravillas.mp4',
     trailerUrl: 'https://www.youtube.com/embed/DYtGWXBJEU0',
     awards: [{ name: "Festival de Berlín", year: 1991, category: "Premio Caligari" }],
     cast: [
@@ -1963,7 +1963,7 @@ const movies1990s: Movie[] = [
     genre: ["Drama", "Comedia", "LGBT"],
     synopsis: "En La Habana de los años 90, Diego, un artista homosexual y culto, entabla una amistad inesperada con David, un joven militante comunista heterosexual. La película explora temas de tolerancia y libertad.",
     trailerUrl: "https://www.youtube.com/embed/ygR1OTyVr7I",
-    videoUrl: "https://archive.org/embed/fresa-y-chocolate-1993",
+    videoUrl: "https://archive.org/download/fresa-y-chocolate-1993/Fresa-y-chocolate-1993.mp4",
     awards: [
       { name: "Oso de Plata - Festival de Berlín", year: 1994, category: "Gran Premio del Jurado" },
       { name: "Premio Goya", year: 1995, category: "Mejor Película Extranjera de Habla Hispana" },
@@ -1992,7 +1992,7 @@ const movies1990s: Movie[] = [
     awards: [
       { name: "Festival de La Habana", year: 1994, category: "Premio del Público" }
     ],
-    videoUrl: "https://archive.org/embed/el-elefante-y-la-bicicleta",
+    videoUrl: "https://archive.org/download/el-elefante-y-la-bicicleta/El%20Elefante%20y%20la%20Bicicleta.mp4",
     cast: [
       { name: "Luis Alberto García", role: "Jefe del pueblo" },
       { name: "Lilliam Vega", role: "Personaje" }
@@ -2013,7 +2013,7 @@ const movies1990s: Movie[] = [
       { name: "Festival de La Habana", year: 1994, category: "Premio Coral" },
       { name: "Festival de Gramado", year: 1994, category: "Mejor Película" }
     ],
-    videoUrl: 'https://archive.org/embed/madagascar_202601',
+    videoUrl: 'https://archive.org/download/madagascar_202601/Madagascar.mp4',
     cast: [
       { name: "Laura de la Uz", role: "Laura" },
       { name: "Zaida Castellanos", role: "Laura madre" },
@@ -2033,7 +2033,7 @@ const movies1990s: Movie[] = [
     duration: "101 min",
     genre: ["Comedia", "Road Movie", "Sátira"],
     synopsis: "Un cortejo fúnebre atraviesa Cuba de punta a punta para trasladar el cadáver de la tía Yoyita, enfrentando los absurdos de la burocracia cubana.",
-    videoUrl: "https://archive.org/embed/guantanamera-1995_202601",
+    videoUrl: "https://archive.org/download/guantanamera-1995_202601/Guantanamera%20(1995).mp4",
     trailerUrl: "https://www.youtube.com/embed/RueAO8A7rdw",
     awards: [
       { name: "Festival de Berlín", year: 1995, category: "Nominación al Oso de Oro" },
@@ -2077,7 +2077,7 @@ const movies1990s: Movie[] = [
     duration: "102 min",
     genre: ["Drama"],
     synopsis: "Filmada en blanco y negro, cuenta la historia de Gustavo, un joven comunista devoto que comienza a cuestionar sus ideales al enfrentarse a las duras realidades de la vida en La Habana.",
-    videoUrl: "https://archive.org/embed/azucar-amarga-bitter-sugar-1996-ichaso-spanish-eng-sub-dvd",
+    videoUrl: "https://archive.org/download/azucar-amarga-bitter-sugar-1996-ichaso-spanish-eng-sub-dvd/Az%C3%BAcar%20Amarga%20%5BBitter%20Sugar%5D%20(1996%2C%20Ichaso%2C%20Spanish%2C%20Eng%20sub%2C%20DVD).mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2096,7 +2096,7 @@ const movies1990s: Movie[] = [
     duration: "95 min",
     genre: ["Drama", "Romance"],
     synopsis: "Un drama erótico y pasional donde Jorge Perugorría interpreta a Furio. Aunque es una producción europea, marcó la expansión internacional de los actores cubanos tras el éxito de Fresa y Chocolate.",
-    videoUrl: "https://archive.org/embed/bambola_202601",
+    videoUrl: "https://archive.org/download/bambola_202601/Bambola.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2114,7 +2114,7 @@ const movies1990s: Movie[] = [
     duration: "100 min",
     genre: ["Comedia", "Romance"],
     synopsis: "Estela y Ernesto intentan consumar su amor, pero no tienen dónde hacerlo. Una comedia sobre la falta de vivienda y la intimidad.",
-    videoUrl: "https://archive.org/embed/amor-vertical",
+    videoUrl: "https://archive.org/download/amor-vertical/Amor%20vertical.mp4",
     trailerUrl: "https://www.youtube.com/embed/9oO-5y0fldc",
     awards: [
       { name: "Premios Goya", year: 1998, category: "Nominada a Mejor Película Extranjera" }
@@ -2151,7 +2151,7 @@ const movies1990s: Movie[] = [
   duration: "91 min",
   synopsis: "Yuliet, una adolescente cubana, y Fabiola, una modelo mexicana, se cruzan en La Habana. El director Carlos Marcovich las sigue en un vibrante collage visual que explora sus vidas, sueños y las realidades contrastantes de sus mundos.",
   poster: posterJuliette,
-  videoUrl: "https://archive.org/embed/quien-diablos-es-juliette-marcovich-1997/Quien%20Diablos%20Es%20Juliette-Marcovich%201997.mp4",
+  videoUrl: "https://archive.org/download/quien-diablos-es-juliette-marcovich-1997/Quien%20Diablos%20Es%20Juliette-Marcovich%201997.mp4",
   awards: [{ name: "Premio Ariel", year: 1998, category: "Mejor Ópera Prima" }],
   cast: [
     { name: "Yuliet Ortega", role: "Ella misma" },
@@ -2168,7 +2168,7 @@ const movies1990s: Movie[] = [
     duration: "115 min",
     genre: ["Drama", "Musical", "Biopic"],
     synopsis: "La historia real del cuarteto vocal 'Los Zafiros', su ascenso meteórico en los 60 y su trágica caída, envuelta en su inolvidable música.",
-    videoUrl: "https://archive.org/embed/zafiros-locura-azul",
+    videoUrl: "https://archive.org/download/zafiros-locura-azul/Zafiros%20Locura%20Azul.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de La Habana", year: 1997, category: "Premio del Público" }
@@ -2190,7 +2190,7 @@ const movies1990s: Movie[] = [
     duration: "106 min",
     genre: ["Drama", "Fantasía"],
     synopsis: "Tres personajes buscan la felicidad en una Habana surrealista, cruzándose con la misteriosa figura de Santa Bárbara.",
-    videoUrl: "https://archive.org/embed/la-vida-es-silvar",
+    videoUrl: "https://archive.org/download/la-vida-es-silvar/La%20Vida%20es%20Silvar.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Sundance", year: 1999, category: "Premio a la Libertad de Expresión" },
@@ -2220,7 +2220,7 @@ const movies1990s: Movie[] = [
     duration: "115 min",
     genre: ["Comedia", "Crimen", "Sátira"],
     synopsis: "Un turista alemán aparece muerto vestido con plumas de cabaret. Una sátira policiaca llena de humor negro y choques culturales.",
-    videoUrl: "https://archive.org/embed/kleines-tropikana",
+    videoUrl: "https://archive.org/download/kleines-tropikana/Kleines%20Tropikana.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2239,7 +2239,7 @@ const movies1990s: Movie[] = [
     duration: "90 min",
     genre: ["Drama", "Fantasía"],
     synopsis: "Amanda tiene el don de ver el futuro, pero esto no le sirve para resolver los conflictos de su propia vida y familia.",
-    videoUrl: "https://archive.org/embed/las-profecias-de-amanda",
+    videoUrl: "https://archive.org/download/las-profecias-de-amanda/Las%20Profecias%20De%20Amanda.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Huelva", year: 1999, category: "Colón de Plata a la Mejor Actriz (Daisy Granados)" }
@@ -2260,7 +2260,7 @@ const movies1990s: Movie[] = [
     genre: ["Comedia", "Romance", "Musical"],
     synopsis: "En el cabaret Tropicana de La Habana, Sissy sueña con bailar en el mismo escenario donde brilló su madre, pero su padre, Cándido, un antiguo cantante que ahora conduce un camión, se lo prohíbe por una vieja rivalidad con Armando, el empresario y coreógrafo del cabaret. Todo se enreda cuando Cándido y su amigo Promedio conocen a Sergito, un joven con una marca de nacimiento en forma de estrella idéntica a la de Cándido. Entre Sissy y Sergito nace un romance que amenaza con convertirse en un lío familiar. Comedia de equívocos, música, baile y color, que retrata la vida cotidiana en la Cuba de los noventa.",
     awards: [],
-    videoUrl: "https://archive.org/embed/un-paraiso-bajo-las-estrellas",
+    videoUrl: "https://archive.org/download/un-paraiso-bajo-las-estrellas/Un%20Paraiso%20Bajo%20Las%20Estrellas.mp4",
     trailerUrl: "",
     cast: [
       { name: "Thais Valdés", role: "Sissy" },
@@ -2285,7 +2285,7 @@ const movies1990s: Movie[] = [
     duration: "135 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Adaptación de la novela homónima de Alejo Carpentier. A finales del siglo XVIII, tres jóvenes de una familia criolla de La Habana (Sofía, Carlos y Esteban) conocen al francés Víctor Hugues, que los acerca a las ideas de la Ilustración y a la Revolución francesa. La película sigue cómo los arrastra el torbellino revolucionario que sacude Europa y el Caribe.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-el-siglo-de-las-luces_202611",
+    videoUrl: "https://archive.org/download/pelicula-cubana-el-siglo-de-las-luces_202611/Pelicula%20cubana%20EL%20SIGLO%20DE%20LAS%20LUCES.mp4",
     trailerUrl: "",
     awards: [
       { name: "Cinemafest (San Juan, Puerto Rico)", year: 1993, category: "Premio Pitirre a la mejor película" }
@@ -2311,7 +2311,7 @@ const movies1990s: Movie[] = [
     duration: "101 min",
     genre: ["Comedia", "Romance"],
     synopsis: "Walter, un joven músico madrileño, acaba de saber que su novia espera un hijo suyo cuando recibe un vídeo en el que una mujer cubana asegura ser su madre. Decide viajar a La Habana, donde conoce a Lita y a su familia, y allí se desata una cadena de enredos y equívocos sentimentales.",
-    videoUrl: "https://archive.org/embed/cuarteto-de-la-habana",
+    videoUrl: "https://archive.org/download/cuarteto-de-la-habana/Cuarteto%20de%20la%20Habana.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2330,7 +2330,7 @@ const movies1990s: Movie[] = [
     duration: "93 min",
     genre: ["Histórico", "Thriller"],
     synopsis: "La Habana, febrero de 1958. El piloto argentino Juan Manuel Fangio, cinco veces campeón del mundo, llega a Cuba para correr el II Gran Premio Automovilístico Internacional de la ciudad, con el apoyo entusiasta del gobierno de Batista. Pero el Movimiento 26 de Julio tiene otros planes para él: la película reconstruye la operación con la que se quiso llamar la atención del mundo sobre la situación del país.",
-    videoUrl: "https://archive.org/embed/operacion-fangio-alberto-lecchi-1999_202612",
+    videoUrl: "https://archive.org/download/operacion-fangio-alberto-lecchi-1999_202612/Operaci%C3%B3n%20Fangio%20(Alberto%20Lecchi%2C%201999).mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2356,7 +2356,7 @@ const movies2000s: Movie[] = [
     duration: "101 min",
     genre: ["Drama", "Deportivo"],
     synopsis: "Héctor es un joven campesino cubano que sueña con ser campeón de béisbol. En la búsqueda de su destino, se enfrenta a obstáculos aparentemente imposibles de superar, como la enfermedad, la envidia, el odio y el más intenso amor, que harán de su vida un verdadero desafío, tanto dentro como fuera del campo de béisbol. Es la historia de un hombre que, en lugar de aceptar la realidad, transforma su vida para lograr su anhelado sueño. Ambientada en Cuba, donde el béisbol es más que un deporte — es un elemento fundamental que se combina con las escenas de la vida cotidiana.",
-    videoUrl: "https://archive.org/embed/el-sonador_202608",
+    videoUrl: "https://archive.org/download/el-sonador_202608/el%20sonador.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2381,7 +2381,7 @@ const movies2000s: Movie[] = [
     duration: "97 min",
     genre: ["Bélico", "Drama", "Histórico"],
     synopsis: "África, República Popular de Angola, agosto de 1983. Miles de efectivos de la UNITA —entrenados y armados por el régimen sudafricano del apartheid— lanzan una violenta ofensiva contra fuerzas de las FAPLA, leales al gobierno angolano, y un grupo de asesores cubanos, combatientes de las FAR, estacionados en Cangamba, un pequeño poblado situado al sur del país. Durante más de una semana se desarrolla una desigual batalla que también golpea a la población civil inocente. Basada en hechos reales de la Batalla de Cangamba (1983), en la provincia de Moxico.",
-    videoUrl: "https://archive.org/embed/kangamba_202608",
+    videoUrl: "https://archive.org/download/kangamba_202608/Kangamba.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2410,7 +2410,7 @@ const movies2000s: Movie[] = [
       { name: "Festival de La Habana", year: 2000, category: "Gran Premio Coral" },
       { name: "Festival de Gramado", year: 2000, category: "Mejor Película" }
     ],
-     videoUrl: "https://archive.org/embed/lista-de-espera",
+     videoUrl: "https://archive.org/download/lista-de-espera/Lista%20De%20Espera.mp4",
     trailerUrl: "https://www.youtube.com/embed/AvhSlIs0ABE",
     cast: [
       { name: "Vladimir Cruz", role: "Emilio" },
@@ -2447,7 +2447,7 @@ const movies2000s: Movie[] = [
     duration: "133 min",
     genre: ["Biopic", "Drama", "LGBT"],
     synopsis: "Biografía del escritor cubano Reinaldo Arenas, desde su infancia en el campo, su participación en la Revolución y su posterior persecución por ser homosexual y escritor disidente.",
-    videoUrl: "https://archive.org/embed/antes-de-que-anochezca-cuba-javier-bardem-divx/Antes%20De%20Que%20Anochezca%20-Cuba%20-%20Javier%20Bardem%20(Divx).mp4",
+    videoUrl: "https://archive.org/download/antes-de-que-anochezca-cuba-javier-bardem-divx/Antes%20De%20Que%20Anochezca%20-Cuba%20-%20Javier%20Bardem%20(Divx).mp4",
     trailerUrl: "https://www.youtube.com/embed/-yAfOGi8Jx4",
     awards: [
       { name: "Festival de Venecia", year: 2000, category: "Gran Premio del Jurado" },
@@ -2483,7 +2483,7 @@ const movies2000s: Movie[] = [
     duration: "112 min",
     genre: ["Comedia", "Thriller"],
     synopsis: "Un joven español, enviado por una multinacional al Caribe para montar una granja de cerdos de pata negra, se ve arrastrado a un mundo de violencia en el que se cruzan narcotraficantes, guerrilleros y militares.",
-    videoUrl: "https://archive.org/embed/pata-negra",
+    videoUrl: "https://archive.org/download/pata-negra/Pata%20negra.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2514,7 +2514,7 @@ const movies2000s: Movie[] = [
     duration: "92 min",
     genre: ["Drama", "Comedia"],
     synopsis: "Carla reescribe cartas tristes en la oficina de correos para alegrar a los destinatarios mientras espera irse a vivir a Miami.",
-    videoUrl: "https://archive.org/embed/nada_20260103",
+    videoUrl: "https://archive.org/download/nada_20260103/Nada.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de La Habana", year: 2001, category: "Premio Coral a la Ópera Prima" },
@@ -2542,7 +2542,7 @@ const movies2000s: Movie[] = [
     duration: "45 min",
     genre: ["Drama"],
     synopsis: "Una familia se graba en video para su hijo emigrado. Lo que empieza alegre va revelando secretos y dolores familiares.",
-    videoUrl: "https://archive.org/embed/video-de-familia/Video%20De%20Familia.mpg",
+    videoUrl: "https://archive.org/download/video-de-familia/Video%20De%20Familia.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de La Habana", year: 2001, category: "Premio Coral al Mejor Cortometraje" }
@@ -2565,7 +2565,7 @@ const movies2000s: Movie[] = [
     genre: ["Comedia", "Crimen"],
     synopsis: "Un ladrón se hace pasar por profesor sueco en La Habana, alojándose con una familia cubana peculiar.",
     awards: [],
-    videoUrl: "https://archive.org/embed/hacerse-el-sueco-cuba-icaic",
+    videoUrl: "https://archive.org/download/hacerse-el-sueco-cuba-icaic/Hacerse%20El%20Sueco%20(Cuba%20Icaic).mp4",
     trailerUrl: "", 
     cast: [
       { name: "Enrique Molina", role: "Amancio" },
@@ -2590,7 +2590,7 @@ const movies2000s: Movie[] = [
       { name: "Festival de Sevilla", year: 2001, category: "Premio del Público" },
       { name: "Festival de La Habana", year: 2001, category: "Premio Especial del Jurado" }
     ],
-    videoUrl: "https://archive.org/embed/miel-para-oshun",
+    videoUrl: "https://archive.org/download/miel-para-oshun/Miel%20Para%20Oshun.mp4",
     trailerUrl: "",
     cast: [
       { name: "Jorge Perugorría", role: "Roberto" },
@@ -2620,7 +2620,7 @@ const movies2000s: Movie[] = [
     duration: "111 min",
     genre: ["Comedia"],
     synopsis: "Hernán, un joven escritor, oculta a su culta y conservadora abuela su afición a la literatura erótica. Cuando ella descubre su secreto, lo castiga dejándolo al frente de la mansión familiar de Villa Florida, que pronto se llena de los personajes de sus novelas.",
-    videoUrl: "https://archive.org/embed/las-noches-de-constantinopla..cine-cubano..-2001_202612",
+    videoUrl: "https://archive.org/download/las-noches-de-constantinopla..cine-cubano..-2001_202612/LAS%20NOCHES%20DE%20CONSTANTINOPLA..cine%20cubano..2001.mp4",
     trailerUrl: "",
     awards: [
       { name: "Premios Caracol (UNEAC)", year: 2002, category: "Mejor Escenografía" },
@@ -2655,7 +2655,7 @@ const movies2000s: Movie[] = [
     duration: "112 min",
     genre: ["Comedia"],
     synopsis: "Tomás intenta sobrevivir en La Habana, pero un ciclón, su novia y su hermano delincuente convierten su vida en un torbellino cómico.",
-    videoUrl: "https://archive.org/embed/entre-ciclones/Entre%20Ciclones.mp4",
+    videoUrl: "https://archive.org/download/entre-ciclones/Entre%20Ciclones.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2680,7 +2680,7 @@ const movies2000s: Movie[] = [
     duration: "84 min",
     genre: ["Documental"],
     synopsis: "Un retrato poético y silencioso de La Habana a través de las vidas cotidianas de sus habitantes. Sin diálogos, una sinfonía visual sobre la realidad cubana.",
-    videoUrl: "https://archive.org/embed/suite-havana/Suite%20Havana.mp4",
+    videoUrl: "https://archive.org/download/suite-havana/Suite%20Havana.mp4",
     awards: [
       { name: "Festival de San Sebastián", year: 2003, category: "Premio SIGNIS" },
       { name: "Festival de La Habana", year: 2003, category: "Gran Premio Coral" },
@@ -2711,7 +2711,7 @@ const movies2000s: Movie[] = [
     duration: "100 min",
     genre: ["Drama"],
     synopsis: "Una coproducción que narra la historia de una guionista cubana y un productor español que intentan hacer una película sobre la emigración y los lazos rotos.",
-    videoUrl: "https://archive.org/embed/aunque-estes-lejos/Aunque%20est%C3%A9s%20lejos.mp4",
+    videoUrl: "https://archive.org/download/aunque-estes-lejos/Aunque%20est%C3%A9s%20lejos.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2732,7 +2732,7 @@ const movies2000s: Movie[] = [
     duration: "90 min",
     genre: ["Drama", "Romance"],
     synopsis: "Tres historias sobre el amor y las relaciones humanas en la Cuba contemporánea, dirigidas por tres jóvenes realizadores que renovaron el cine cubano.",
-    videoUrl: "https://archive.org/embed/3-veces-2",
+    videoUrl: "https://archive.org/download/3-veces-2/3%20veces%202.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Montreal", year: 2004, category: "Mejor Ópera Prima" }
@@ -2752,7 +2752,7 @@ const movies2000s: Movie[] = [
     duration: "100 min",
     genre: ["Comedia", "Romance"],
     synopsis: "Julio es un escritor exitoso que ve cómo su mundo se desmorona cuando su hija, su amante y su esposa coinciden en un enredo amoroso.",
-    videoUrl: "https://archive.org/embed/perfecto-amor-equivocado",
+    videoUrl: "https://archive.org/download/perfecto-amor-equivocado/Perfecto%20Amor%20Equivocado.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de La Habana", year: 2004, category: "Premio de la Popularidad" }
@@ -2772,7 +2772,7 @@ const movies2000s: Movie[] = [
     duration: "98 min",
     genre: ["Musical", "Drama"],
     synopsis: "Un homenaje a la música cubana de los años 50, centrado en una familia de músicos que intenta triunfar en medio de un ambiente competitivo y festivo.",
-    videoUrl: "https://archive.org/embed/bailando-chachacha",
+    videoUrl: "https://archive.org/download/bailando-chachacha/bailando%20chachacha.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2789,7 +2789,7 @@ const movies2000s: Movie[] = [
     duration: "80 min",
     genre: ["Drama", "Infantil"],
     synopsis: "Malu y Jorgito son dos niños amigos inseparables, aunque sus familias se odian. Cuando la madre de Malu decide irse de Cuba, ambos escapan para evitar la separación.",
-    videoUrl: "https://archive.org/embed/viva-cuba_202601",
+    videoUrl: "https://archive.org/download/viva-cuba_202601/Viva%20Cuba.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Cannes", year: 2005, category: "Grand Prix Écrans Juniors" }
@@ -2809,7 +2809,7 @@ const movies2000s: Movie[] = [
     duration: "105 min",
     genre: ["Drama"],
     synopsis: "Magalis, Ignacio, Vivian, Miguelito y Santo son algunos de los personajes que pueblan Barrio Cuba, seres que buscan su pedazo de felicidad en La Habana, que apuran la vida y se rebelan contra un destino incierto. Es una historia de luchadores, hombres y mujeres, jóvenes y viejos, cuyas vidas se cruzan tejiendo un mosaico de emociones, a veces contradictorias, siempre honestas.",
-    videoUrl: "https://archive.org/embed/barrio-cuba",
+    videoUrl: "https://archive.org/download/barrio-cuba/Barrio%20Cuba.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Huelva, España", year: 2005, category: "Premio del Público Colón de Plata y Mención Especial al realizador" },
@@ -2837,7 +2837,7 @@ const movies2000s: Movie[] = [
     duration: "100 min",
     genre: ["Drama"],
     synopsis: "Una familia cubana decide emprender un peligroso viaje en balsa hacia Estados Unidos, enfrentándose al mar y a sus propios demonios.",
-    videoUrl: "https://archive.org/embed/el-mani-es-asi/90%20Millas.mp4",
+    videoUrl: "https://archive.org/download/el-mani-es-asi/90%20Millas.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Cine Latino de Nueva York", year: 2005, category: "Mejor Película" }
@@ -2856,7 +2856,7 @@ const movies2000s: Movie[] = [
     duration: "95 min",
     genre: ["Drama", "Thriller"],
     synopsis: "Tres historias se entrelazan en La Habana: una prostituta, un pintor y un político. Un thriller sobre decisiones límite.",
-    videoUrl: "https://archive.org/embed/frutas-en-el-cafe",
+    videoUrl: "https://archive.org/download/frutas-en-el-cafe/Frutas%20En%20El%20Caf%C3%A9.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2881,7 +2881,7 @@ const movies2000s: Movie[] = [
     awards: [
       { name: "Festival de Comedia de Peñíscola", year: 2005, category: "Premio del Público" }
     ],
-    videoUrl: "https://archive.org/embed/un-rey-en-la-habana-dvdrip-spanish-xvi-d-1.1-sedg",
+    videoUrl: "https://archive.org/download/un-rey-en-la-habana-dvdrip-spanish-xvi-d-1.1-sedg/Un%20Rey%20En%20La%20Habana%20(DVDRip%20Spanish%20XviD%201.1)(SEDG).mp4",
     trailerUrl: "",
     cast: [
       { name: "Alexis Valdés", role: "Papito" },
@@ -2899,7 +2899,7 @@ const movies2000s: Movie[] = [
     duration: "115 min",
     genre: ["Drama", "Musical"],
     synopsis: "Dos músicos cubanos enfrentan un dilema: aceptar un contrato en España dejando atrás sus raíces o quedarse en Cuba.",
-    videoUrl: "https://archive.org/embed/habana-blues", 
+    videoUrl: "https://archive.org/download/habana-blues/Habana%20Blues.mp4", 
     trailerUrl: "https://www.youtube.com/embed/5lEAnDR46zo", 
     awards: [
       { name: "Premios Goya", year: 2006, category: "Mejor Música Original" },
@@ -2925,7 +2925,7 @@ const movies2000s: Movie[] = [
     duration: "125 min",
     genre: ["Musical", "Biopic"],
     synopsis: "Biografía novelada de Benny Moré, el Bárbaro del Ritmo. La película recorre su genialidad musical, sus excesos y su lucha interna en la Cuba de los años 50.",
-    videoUrl: "https://archive.org/embed/el-benny/El%20Benny.mp4",
+    videoUrl: "https://archive.org/download/el-benny/El%20Benny.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Locarno", year: 2006, category: "Premio Boccalino" }
@@ -2947,7 +2947,7 @@ const movies2000s: Movie[] = [
     duration: "100 min",
     genre: ["Drama"],
     synopsis: "Mauricio repasa su vida y los acontecimientos de Cuba desde el año 2000, en un día crucial: su cumpleaños 60.",
-    videoUrl: "https://archive.org/embed/paginas-del-diario-de-mauricio",
+    videoUrl: "https://archive.org/download/paginas-del-diario-de-mauricio/Paginas%20del%20Diario%20de%20Mauricio.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de La Habana", year: 2006, category: "Premio Especial del Jurado" }
@@ -2967,7 +2967,7 @@ const movies2000s: Movie[] = [
     duration: "99 min",
     genre: ["Drama", "Romance"],
     synopsis: "Ana es una joven médica que se queda en Cuba cuando su familia se marcha hacia Estados Unidos en una balsa. Ernesto lleva años intentando salir del país con sus pocas pertenencias, de embajada en embajada. Se conocen cuando él acude a la clínica donde ella trabaja. Cada uno ve en el otro lo que le falta, pero los caminos que han elegido los mantienen separados, y aun así se enamoran. La película aborda la emigración y el dolor que provoca, un tema recurrente en el arte y la literatura cubanos.",
-    videoUrl: "https://archive.org/embed/personal-belogings",
+    videoUrl: "https://archive.org/download/personal-belogings/Personal%20belogings.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -2991,7 +2991,7 @@ const movies2000s: Movie[] = [
     duration: "96 min",
     genre: ["Drama", "Histórico", "Romance"],
     synopsis: "Un hombre vive marcado por la memoria de su madre, una heroína mambisa de la guerra de 1895. Tras su muerte se marcha a España y en 1931 regresa a Cuba para reclamar los bienes de la familia, donde se enfrenta al amor y la muerte, la sinceridad y la falsedad, el dolor y el rencor.",
-    videoUrl: "https://archive.org/embed/el-benny/El%20Ed%C3%A9n%20Perdido.mp4",
+    videoUrl: "https://archive.org/download/el-benny/El%20Ed%C3%A9n%20Perdido.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -3009,7 +3009,7 @@ const movies2000s: Movie[] = [
     duration: "90 min",
     genre: ["Drama", "Histórico", "Romance"],
     synopsis: "Una historia de amor y guerra donde una mujer española en la Cuba colonial debe transformar su visión del mundo ante el conflicto independentista.",
-    videoUrl: "https://archive.org/embed/el-benny/Camino%20al%20eden.mp4",
+    videoUrl: "https://archive.org/download/el-benny/Camino%20al%20eden.ia.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -3026,7 +3026,7 @@ const movies2000s: Movie[] = [
   duration: "115 min",
   synopsis: "Rosa, una mujer apasionada y de fuerte carácter en La Habana, busca reencontrar el amor mientras navega por las complejidades de la vida cotidiana y las relaciones en la isla.",
   poster: posterRosaLaChina,
-  videoUrl: "https://archive.org/embed/el-mani-es-asi/Rosa%20La%20China.mpg",
+  videoUrl: "https://archive.org/download/el-mani-es-asi/Rosa%20La%20China.mp4",
   cast: [
     { name: "Mirta Ibarra", role: "Rosa" },
     { name: "Azucena De La Fuente", role: "Amiga" }
@@ -3042,7 +3042,7 @@ const movies2000s: Movie[] = [
   duration: "102 min",
   synopsis: "Tony, un operador financiero de Nueva York de origen cubano, encuentra los restos de una balsa con un nombre pintado. Su viaje a Cuba para encontrar respuestas le lleva a conocer a Mariana, una nadadora de ballet acuático, descubriendo que no todo es lo que parece.",
   poster: posterEnfinElMar,
-  videoUrl:"https://archive.org/embed/el-mani-es-asi/En%20Fin%2C%20El%20Mar-2003.mp4",
+  videoUrl:"https://archive.org/download/el-mani-es-asi/En%20Fin%2C%20El%20Mar-2003.mp4",
   cast: [
     { name: "Audry Gutiérrez Alea", role: "Mariana" },
     { name: "Joel Joan", role: "Tony" },
@@ -3060,7 +3060,7 @@ const movies2000s: Movie[] = [
   synopsis: "La Habana, 1958. Martín vuelve a la isla tras años de cárcel en España para buscar a Julia y el botín de un antiguo robo. En medio de la agitación política previa a la revolución, se ve envuelto en una trama de traición y pasiones peligrosas.",
   poster: posterHormigas,
   awards: [{ name: "Festival de Málaga", year: 2004, category: "Premio Especial del Jurado" }],
-  videoUrl:"https://archive.org/embed/el-mani-es-asi/Hormigas%20En%20La%20Boca..mp4",
+  videoUrl:"https://archive.org/download/el-mani-es-asi/Hormigas%20En%20La%20Boca..mp4",
   cast: [
     { name: "Eduard Fernández", role: "Martín" },
     { name: "Jorge Perugorría", role: "Actor" },
@@ -3077,7 +3077,7 @@ const movies2000s: Movie[] = [
   duration: "100 min",
   synopsis: "En la Cuba pre-revolucionaria, Andrés, un joven idealista, se enamora de Marie (Ana de Armas), una chica bajo la tutela de Simón, un contrabandista español. Juntos intentan escapar de la isla hacia una nueva vida.",
   poster: posterUnaRosaDeFrancia,
-  videoUrl: "https://archive.org/embed/una.-rosa.-de.-francia",
+  videoUrl: "https://archive.org/download/una.-rosa.-de.-francia/Una.Rosa.De.Francia.mp4",
   cast: [
     { name: "Ana de Armas", role: "Marie" },
     { name: "Álex González", role: "Andrés" },
@@ -3098,7 +3098,7 @@ const movies2000s: Movie[] = [
     awards: [
       { name: "Festival de La Habana", year: 2008, category: "Premio del Público" }
     ],
-    videoUrl: "https://archive.org/embed/el-cuerno-de-la-abundancia",
+    videoUrl: "https://archive.org/download/el-cuerno-de-la-abundancia/El%20Cuerno%20De%20La%20Abundancia.mp4",
     trailerUrl: "",
     cast: [
       { name: "Jorge Perugorría", role: "Bernardito" },
@@ -3143,7 +3143,7 @@ const movies2000s: Movie[] = [
     duration: "95 min",
     genre: ["Drama"],
     synopsis: "Heriberto, un cubano de origen canario de 78 años, viaja a Miami invitado por su hijo médico tras diez años de separación. El reencuentro no es solo con su hijo, sino también con un antiguo amor del pasado. Un drama sobre el dolor de la separación familiar en el exilio cubano, con la perseverancia de un hombre mayor como eje central.",
-    videoUrl: "https://archive.org/embed/cercania",
+    videoUrl: "https://archive.org/download/cercania/Cercan%C3%ADa.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -3165,7 +3165,7 @@ const movies2000s: Movie[] = [
     duration: "134 min",
     genre: ["Biopic", "Bélico", "Drama"],
     synopsis: "Desde el encuentro de Ernesto 'Che' Guevara con Fidel Castro en México, en 1955, hasta la toma de Santa Clara y el triunfo de la Revolución en 1959, la película sigue la campaña guerrillera cubana, alternada con su viaje a Nueva York en 1964 para hablar ante la ONU.",
-    videoUrl: "https://archive.org/embed/el-argentino/El%20argentino.avi",
+    videoUrl: "https://archive.org/download/el-argentino/El%20argentino.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Cannes", year: 2008, category: "Mejor Actor (Benicio del Toro)" }
@@ -3185,7 +3185,7 @@ const movies2000s: Movie[] = [
     duration: "134 min",
     genre: ["Biopic", "Bélico", "Drama"],
     synopsis: "Tras dejar Cuba, Ernesto 'Che' Guevara organiza en 1966 la guerrilla en Bolivia. La película sigue la campaña desde su llegada al país hasta su captura y muerte, en octubre de 1967.",
-    videoUrl: "https://archive.org/embed/el-argentino/Guerrilla.avi",
+    videoUrl: "https://archive.org/download/el-argentino/Guerrilla.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Cannes", year: 2008, category: "Mejor Actor (Benicio del Toro)" }
@@ -3205,7 +3205,7 @@ const movies2000s: Movie[] = [
     duration: "93 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Laura investiga al famoso proxeneta Alberto Yarini, adentrándose en zonas oscuras donde pasado y presente se entrelazan.",
-    videoUrl: "https://archive.org/embed/el-argentino/Los%20Dioses%20Rotos.mpg",
+    videoUrl: "https://archive.org/download/el-argentino/Los%20Dioses%20Rotos.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de La Habana", year: 2008, category: "Premio del Público" },
@@ -3227,7 +3227,7 @@ const movies2000s: Movie[] = [
   duration: "90 min",
   synopsis: "Santiago de Cuba, 1957. La ciudad vive bajo la tensión de la lucha clandestina contra la dictadura de Batista. En medio de la violencia y el peligro constante, un grupo de jóvenes revolucionarios intenta sobrevivir y amar sin perder la ternura.",
   poster: posterCiudadEnRojo,
-  videoUrl: "https://archive.org/embed/el-argentino/Ciudad%20En%20Rojo.mp4",
+  videoUrl: "https://archive.org/download/el-argentino/Ciudad%20En%20Rojo.mp4",
   cast: [
     { name: "Rafael Ernesto Hernández", role: "Protagonista" },
     { name: "Eman Xor Oña", role: "Protagonista" },
@@ -3245,7 +3245,7 @@ const movies2000s: Movie[] = [
   duration: "90 min",
   synopsis: "Reconstruye el atentado con bomba ocurrido en el hotel Copacabana de La Habana el 4 de septiembre de 1997, que le costó la vida al joven empresario italiano Fabio Di Celmo, la única víctima mortal de una serie de atentados contra sitios turísticos de la capital cubana ese año. La película, basada en las confesiones del autor material del atentado, el salvadoreño Ernesto Cruz León, sigue la trama a través de varios planos espaciales (Cuba, El Salvador, Miami, Washington) para situar el contexto de la operación.",
   poster: posterCuandoLaVerdadDespierta,
-  videoUrl: "https://archive.org/embed/cuando-la-verdad-despierta",
+  videoUrl: "https://archive.org/download/cuando-la-verdad-despierta/cuando%20la%20verdad%20despierta.mp4",
   trailerUrl: "",
   awards: [],
   cast: [
@@ -3275,7 +3275,7 @@ const movies2000s: Movie[] = [
   duration: "90 min",
   synopsis: "Adaptación de la obra de Héctor Quintero. Iluminada gana un premio en un concurso que consiste en una casa nueva y despensa llena. Sin embargo, su suerte atrae la envidia y el oportunismo de vecinos y familiares, convirtiendo el premio en una pesadilla tragicómica.",
   poster: posterElPremioFlaco,
-  videoUrl: "https://archive.org/embed/los-dioses-rotos_202601/EL%20PREMIO%20FLACO%20VCD.mpg",
+  videoUrl: "https://archive.org/download/los-dioses-rotos_202601/EL%20PREMIO%20FLACO%20VCD.mp4",
   cast: [
     { name: "Rosa Vasconcelos", role: "Iluminada" },
     { name: "Alina Rodríguez", role: "Vecina" },
@@ -3292,7 +3292,7 @@ const movies2000s: Movie[] = [
   duration: "80 min",
   synopsis: "Una anciana médium convoca a su familia, dispersa por la emigración y los conflictos, para una reunión espiritual y física en La Habana. Un drama íntimo sobre la separación, la fe y la reconciliación familiar.",
   poster: posterLaAnunciacion,
-  videoUrl: "https://archive.org/embed/los-dioses-rotos_202601/La%20anunciacion.mpg",
+  videoUrl: "https://archive.org/download/los-dioses-rotos_202601/La%20anunciacion.mp4",
   cast: [
     { name: "Verónica Lynn", role: "Amada" },
     { name: "Héctor Noas", role: "Hijo" }
@@ -3308,7 +3308,7 @@ const movies2000s: Movie[] = [
     duration: "83 min",
     genre: ["Animación", "Comedia"],
     synopsis: "Pepín, el hijo de Pepe el Vampiro, crea una bebida más potente que el Vampisol, la Vampiyaba. Mafiosos, vampiros y un comando nazi llegan a Cuba tras ella, y Pepe tendrá que salvar a su hijo, su matrimonio y su club. Es la continuación de ¡Vampiros en La Habana!",
-    videoUrl: "https://archive.org/embed/mas-vampiros-en-la-habana-2003-4k-espanol",
+    videoUrl: "https://archive.org/download/mas-vampiros-en-la-habana-2003-4k-espanol/M%C3%A1s%20Vampiros%20en%20La%20Habana%20(2003)%20%5B4k%5D%20%5BEspa%C3%B1ol%5D.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de La Habana", year: 2003, category: "Gran Coral, premio a la mejor animación" }
@@ -3337,7 +3337,7 @@ const movies2000s: Movie[] = [
     duration: "112 min",
     genre: ["Drama", "Romance"],
     synopsis: "Javier, un joven actor dado a las fantasías, se enamora de Luisita, una mujer encerrada en sus complejos y en sus secretos. Su historia de amor crece sin que quede claro dónde termina la verdad y dónde empieza la mentira, y a ella se suma un relato futurista escrito por el propio Javier. Dedicada al cineasta francés René Clair, la película retoma el final alternativo de Les grandes manœuvres (1955) para trasladarlo a una historia de amor en La Habana actual.",
-    videoUrl: "https://archive.org/embed/peli-cuba-madrigal.-avi",
+    videoUrl: "https://archive.org/download/peli-cuba-madrigal.-avi/PeliCuba%20-%20Madrigal.%20avi.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Cine Latinoamericano de Utrecht", year: 2007, category: "Premio Ángel" },
@@ -3366,7 +3366,7 @@ const movies2000s: Movie[] = [
     duration: "105 min",
     genre: ["Drama", "Comedia"],
     synopsis: "En la noche del 28 de diciembre, Día de los Inocentes, un joven llega apaleado y abandonado a urgencias de un hospital de La Habana y todos suponen que es un travesti. Una enfermera convence a su exnovio, un expolicía llamado Frank, para que investigue lo ocurrido, y esa noche el caso lo va metiendo en los secretos de una familia cubana.",
-    videoUrl: "https://archive.org/embed/la-noche-de-los-inocentes-2007-eng-subs",
+    videoUrl: "https://archive.org/download/la-noche-de-los-inocentes-2007-eng-subs/La%20noche%20de%20los%20inocentes%20(2007)%20ENG%20SUBS.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Biarritz", year: 2007, category: "Premio Especial del Jurado" }
@@ -3388,7 +3388,7 @@ const movies2000s: Movie[] = [
     duration: "82 min",
     genre: ["Drama", "Thriller"],
     synopsis: "La Habana, 1960. Rolo Santos fue durante toda su vida guardaespaldas del gánster más temido de Cuba y ahora es un anciano que ve pasar el triunfo de la Revolución sin saber muy bien dónde queda su lugar. Su antiguo jefe, obligado a huir del país, vuelve a llamarlo para una última misión: custodiar el oro que dejó enterrado en su mansión.",
-    videoUrl: "https://archive.org/embed/omerta-cuba-2008-pavel-giroud",
+    videoUrl: "https://archive.org/download/omerta-cuba-2008-pavel-giroud/Omert%C3%A1%20(Cuba%2C%202008)%20Pavel%20Giroud.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival Internacional del Nuevo Cine Latinoamericano de La Habana", year: 2008, category: "Premio Vigía" }
@@ -3413,7 +3413,7 @@ const movies2000s: Movie[] = [
     duration: "100 min",
     genre: ["Drama"],
     synopsis: "Tony, un joven habanero de veinticinco años, vive con sus padres, su hermana y su cuñado una vida despreocupada, vanidosa y centrada en los placeres. El día de su cumpleaños acepta ayudar a un amigo a mover un viejo refrigerador en su coche, y una cadena de sucesos casuales en pocas horas cambia de golpe su vida y la de su familia. Una película sobre la irresponsabilidad, la intolerancia y las consecuencias de nuestros actos.",
-    videoUrl: "https://archive.org/embed/film-cubano-manana-producida-por-el-instituto-cubano-de-cine",
+    videoUrl: "https://archive.org/download/film-cubano-manana-producida-por-el-instituto-cubano-de-cine/Film%20cubano%D7%83%20%E2%80%9CMan%CC%83ana%E2%80%9C%20Producida%20por%20el%20%20Instituto%20cubano%20de%20cine.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -3451,7 +3451,7 @@ const movies2010s: Movie[] = [
     duration: "83 min",
     genre: ["Drama", "Romance"],
     synopsis: "Historia de amor entre París y La Habana. Un fotorreportero cubano que realiza documentales para cine y televisión coincide con Monique, una joven francesa, y su relación sirve de hilo para mirar la Cuba actual desde dos orillas.",
-    videoUrl: "https://archive.org/embed/vuelos-prohibidos-2015-paulo-fg",
+    videoUrl: "https://archive.org/download/vuelos-prohibidos-2015-paulo-fg/Vuelos%20Prohibidos%202015%20(Paulo%20FG).mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -3477,7 +3477,7 @@ const movies2010s: Movie[] = [
     duration: "95 min",
     genre: ["Comedia", "Sátira"],
     synopsis: "Nácar, una joven técnica de laboratorio con serios problemas económicos, conversa a diario con el espíritu de su madre en la tumba familiar. Ella le aconseja vender el panteón para resolver sus apuros. Una comedia de humor negro sobre la vida cotidiana cubana, donde llegar a fin de mes exige maniobras absurdamente creativas.",
-    videoUrl: "https://archive.org/embed/se-vende",
+    videoUrl: "https://archive.org/download/se-vende/se%20vende.mp4",
     awards: [],
     cast: [
       { name: "Daylenis Fuentes", role: "Nácar" },
@@ -3498,7 +3498,7 @@ const movies2010s: Movie[] = [
     duration: "125 min",
     genre: ["Drama"],
     synopsis: "Siete cortometrajes que narran la vida de distintos personajes en La Habana, cada uno correspondiente a un día de la semana y dirigido por un cineasta diferente. Lejos de los tópicos turísticos, busca reflejar el alma de la ciudad a través de sus barrios, generaciones y culturas, con lugares emblemáticos como el Hotel Nacional y el Malecón como escenario común. Entre los episodios más destacados: el de Elia Suleiman, quien se dirige a sí mismo en su viaje a La Habana para entrevistar a Fidel Castro; y el de Julio Medem, inspirado en la novela cubana Cecilia Valdés o La loma del ángel, de Cirilo Villaverde.",
-    videoUrl: "https://archive.org/embed/7-dias-en-la-habana",
+    videoUrl: "https://archive.org/download/7-dias-en-la-habana/7%20Dias%20en%20la%20Habana.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Cannes", year: 2012, category: "Selección oficial 'Un Certain Regard'" }
@@ -3527,7 +3527,7 @@ const movies2010s: Movie[] = [
     duration: "90 min",
     genre: ["Drama"],
     synopsis: "Cuatro amigos han pactado no separarse jamás, hasta que llegan a Cuba los difíciles años 90. Ana cumplirá treinta y cinco años y ha descubierto que ya no tiene amigos a quienes invitar a su celebración, así que decide reinventárselos. Una disección de la mentalidad de quienes parten, centrada en la emigración, el desarraigo y la amistad.",
-    videoUrl: "https://archive.org/embed/larga-distancia",
+    videoUrl: "https://archive.org/download/larga-distancia/LARGA%20DISTANCIA.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival Internacional del Nuevo Cine Latinoamericano de La Habana", year: 2010, category: "Premio Especial del Jurado" }
@@ -3556,7 +3556,7 @@ const movies2010s: Movie[] = [
   duration: "90 min",
   synopsis: "Dos parejas deciden pasar un fin de semana en un resort exclusivo para salir de la rutina. Lo que comienza como una escapada hedonista se convierte en un juego psicológico sobre los límites del deseo, el poder y el vacío emocional.",
   poster: posterAfinidades,
-  videoUrl: "https://archive.org/embed/los-dioses-rotos_202601/Afinidades.mpg",
+  videoUrl: "https://archive.org/download/los-dioses-rotos_202601/Afinidades.mp4",
   cast: [
     { name: "Jorge Perugorría", role: "Actor/Director" },
     { name: "Vladimir Cruz", role: "Actor/Director" },
@@ -3573,7 +3573,7 @@ const movies2010s: Movie[] = [
   duration: "88 min",
   synopsis: "Basada en hechos reales ocurridos en 1993. Un grupo de jóvenes rockeros y desilusionados decide inocularse voluntariamente el virus del VIH para ingresar en un sanatorio, donde creen que encontrarán comida garantizada y paz, su particular 'paraíso'.",
   poster: posterBoletoAlParaiso,
-  videoUrl: "https://archive.org/embed/m-0-0",
+  videoUrl: "https://archive.org/download/m-0-0/M_0_0.mp4",
   awards: [{ name: "Festival de Sundance", year: 2011, category: "Nominada Gran Premio del Jurado" }],
   cast: [
     { name: "Miriel Cejas", role: "Eunice" },
@@ -3590,7 +3590,7 @@ const movies2010s: Movie[] = [
   duration: "95 min",
   synopsis: "Tras la muerte de su padre, esteban regresa a Cuba después de años viviendo en España. El reencuentro con su madre y su hermano en la vieja casa familiar desata secretos guardados, frustraciones y el dolor de la ausencia. Basada en la obra de Abelardo Estorino.",
   poster: posterCasaVieja,
-  videoUrl: "https://archive.org/embed/los-dioses-rotos_202601/VCD%20CASA%20VIEJA.mpg",
+  videoUrl: "https://archive.org/download/los-dioses-rotos_202601/VCD%20CASA%20VIEJA.mp4",
   cast: [
     { name: "Yadier Fernández", role: "Esteban" },
     { name: "Daisy Quintana", role: "Laura" },
@@ -3611,7 +3611,7 @@ const movies2010s: Movie[] = [
   duration: "90 min",
   synopsis: "En la oscura noche de La Habana, el asesinato de un joven en el Parque Central conecta a una serie de personajes diversos: prostitución masculina, corrupción, ajedrez y soledad. Una mirada cruda a los márgenes de la sociedad.",
   poster: posterChamaco,
-  videoUrl: "https://archive.org/embed/los-dioses-rotos_202601/Chamaco.mpg",
+  videoUrl: "https://archive.org/download/los-dioses-rotos_202601/Chamaco.mp4",
   cast: [
     { name: "Pancho García", role: "Padre" },
     { name: "Caleb Casas", role: "Hijo" }
@@ -3627,7 +3627,7 @@ const movies2010s: Movie[] = [
   duration: "74 min",
   synopsis: "Una reinterpretación visceral, gótica y erótica del cuento de Caperucita Roja ambientada en el campo cubano. Miranda vive con su abuela dominante mientras el deseo y el peligro acechan en el bosque.",
   poster: posterMolinaFeroz,
-  videoUrl: "https://archive.org/embed/Lisanka/Molina%20Feroz.mp4",
+  videoUrl: "https://archive.org/download/Lisanka/Molina%20Feroz.mp4",
   cast: [
     { name: "Dayana Legrá", role: "Miranda" },
     { name: "Roberto Perdomo", role: "Lobo" },
@@ -3644,7 +3644,7 @@ const movies2010s: Movie[] = [
   duration: "105 min",
   synopsis: "En un pueblo ficticio durante la Crisis de los Misiles (1962), tres hombres (dos cubanos y un soldado soviético) se disputan el amor de Lisanka, la muchacha más bella del lugar, mientras el mundo está al borde de la guerra nuclear.",
   poster: posterLisanka,
-  videoUrl: "https://archive.org/embed/Lisanka/Lisanka.mpg",
+  videoUrl: "https://archive.org/download/Lisanka/Lisanka.mp4",
   cast: [
     { name: "Miriel Cejas", role: "Lisanka" },
     { name: "Carlos Enrique Almirante", role: "Pretendiente" }
@@ -3660,7 +3660,7 @@ const movies2010s: Movie[] = [
   duration: "80 min",
   synopsis: "Un escritor en crisis creativa y existencial intenta terminar su novela mientras su realidad se desmorona. Una reflexión sobre el arte, la soledad y la locura en el contexto cubano contemporáneo.",
   poster: posterExtravios,
-  videoUrl: "https://archive.org/embed/Lisanka/Extravios.wmv",
+  videoUrl: "https://archive.org/download/Lisanka/Extravios.mp4",
   cast: [
     { name: "Laura de la Uz", role: "Actriz" },
     { name: "Héctor Noas", role: "Escritor" }
@@ -3676,7 +3676,7 @@ const movies2010s: Movie[] = [
   duration: "92 min",
   synopsis: "Arturo e Ignacia, dos jóvenes con sueños frustrados, inician una intensa relación amorosa en una Habana difícil. Deben decidir si luchar por su amor o ceder ante las presiones económicas y la posibilidad de emigrar.",
   poster: posterFabula,
-  videoUrl: "https://archive.org/embed/Lisanka/fabula.mpg",
+  videoUrl: "https://archive.org/download/Lisanka/fabula.mp4",
   cast: [
     { name: "Carlos Luis González", role: "Arturo" },
     { name: "Alicia Hechavarría", role: "Ignacia" }
@@ -3692,7 +3692,7 @@ const movies2010s: Movie[] = [
   duration: "85 min",
   synopsis: "Basada en hechos reales. Narra la resistencia de un grupo de colaboradores civiles cubanos (médicos, maestros, constructores) en Angola, que debieron tomar las armas para defender la ciudad de Sumbe ante el ataque de fuerzas de la UNITA en 1984.",
   poster: posterSumbe,
-  videoUrl: "https://archive.org/embed/Lisanka/Sumbe.wmv",
+  videoUrl: "https://archive.org/download/Lisanka/Sumbe.mp4",
   cast: [
     { name: "Fernando Hechavarría", role: "Protagonista" },
     { name: "Jorge Martínez", role: "Protagonista" }
@@ -3708,7 +3708,7 @@ const movies2010s: Movie[] = [
   duration: "75 min",
   synopsis: "La Habana de los años 90 durante el Periodo Especial. Tres personajes alquilan habitaciones en una posada barata, enfrentándose a la incertidumbre, la falta de electricidad y la búsqueda de dignidad en medio de la crisis.",
   poster: posterPenumbras,
-  videoUrl: "https://archive.org/embed/fatima-cubana-2014/PENUMBRA.mpg",  
+  videoUrl: "https://archive.org/download/fatima-cubana-2014/PENUMBRA.mp4",  
   cast: [
     { name: "Omar Franco", role: "Actor" },
     { name: "Tomás Cao", role: "Actor" }
@@ -3725,7 +3725,7 @@ const movies2010s: Movie[] = [
   genre: ["Drama"],
   synopsis: "Pablo es un niño de 12 años que, tras perder a su madre y a su abuela, debe irse a vivir con su padre. Drama social rodado en el centro histórico de Camagüey que aborda la violencia intrafamiliar. Guion de Yoel Ortega, con Yosmani Acosta y la periodista Luisa Alejo.",
   awards: [],
-  videoUrl: "https://archive.org/embed/pablo_20261021",
+  videoUrl: "https://archive.org/download/pablo_20261021/Pablo.mp4",
   trailerUrl: "",
   cast: [
     { name: "Javier Díaz Varona", role: "Pablo (12 años)" },
@@ -3744,7 +3744,7 @@ const movies2010s: Movie[] = [
   duration: "95 min",
   synopsis: "Lino, un anciano serio y rutinario, es abordado por Larry, un viejo extravagante que le revela que su difunta esposa, Maruja, tenía una doble vida. Juntos emprenden una búsqueda tragicómica para encontrar a Esther, el amor del pasado de Larry.",
   poster: posterEsther,
-  videoUrl: "https://archive.org/embed/fatima-cubana-2014/Esther.mkv",
+  videoUrl: "https://archive.org/download/fatima-cubana-2014/Esther.mp4",
   awards: [{ name: "Havana Film Festival Nueva York", year: 2014, category: "Mejor Actor (Reynaldo Miravalles)" }],
   cast: [
     { name: "Reinaldo Miravalles", role: "Lino" },
@@ -3779,7 +3779,7 @@ const movies2010s: Movie[] = [
   synopsis: "Una actriz sin suerte decide fingir ser una prostituta para protagonizar un documental realizado por extranjeros y así ganar dinero y fama. Una crítica mordaz al turismo sexual y a los estereotipos sobre Cuba.",
   poster: posterLaPeliculaDeAna,
   awards: [{ name: "Festival de La Habana", year: 2013, category: "Mejor Guion" }],
-  videoUrl: "https://archive.org/embed/fatima-cubana-2014/LA%20PELICULA%20DE%20ANA.mpg",
+  videoUrl: "https://archive.org/download/fatima-cubana-2014/LA%20PELICULA%20DE%20ANA.mp4",
   cast: [
     { name: "Laura de la Uz", role: "Ana" },
     { name: "Yuliet Cruz", role: "Amiga" },
@@ -3796,7 +3796,7 @@ const movies2010s: Movie[] = [
   duration: "100 min",
   synopsis: "Tres historias independientes enlazadas por un hilo conductor: un escritor en crisis que paga por escuchar cuentos. Una adaptación libre y tropical del Decamerón de Boccaccio, llena de picardía, ingenio y sensualidad cubana.",
   poster: posterBoccacherias,
-  videoUrl: "https://archive.org/embed/boccaccerias-habaneras-2014/Boccaccerias%20Habaneras%20(2014).mpg",
+  videoUrl: "https://archive.org/download/boccaccerias-habaneras-2014/Boccaccerias%20Habaneras%20(2014).mp4",
   cast: [
     { name: "Daniel Amat", role: "Escritor" },
     { name: "Jorge Perugorría", role: "Actor" }
@@ -3812,7 +3812,7 @@ const movies2010s: Movie[] = [
   duration: "100 min",
   synopsis: "Adaptación del clásico teatral de Héctor Quintero. Lala Fundora es una matriarca cubana de los años 50 obsesionada con comprar un refrigerador para aparentar estatus social, arrastrando a su familia a situaciones hilarantes y conmovedoras.",
   poster: posterContigoPanyCebolla,
-  videoUrl: "https://archive.org/embed/boccaccerias-habaneras-2014/Contigo%20Pan%20y%20Cebolla%20%5B2014%5D.avi",
+  videoUrl: "https://archive.org/download/boccaccerias-habaneras-2014/Contigo%20Pan%20y%20Cebolla%20%5B2014%5D.mp4",
   cast: [
     { name: "Alina Rodríguez", role: "Lala Fundora" },
     { name: "Enrique Molina", role: "Anselmo" }
@@ -3828,7 +3828,7 @@ const movies2010s: Movie[] = [
   duration: "90 min",
   synopsis: "Basada en el cuento de Miguel Barnet. Fátima (antes Manolito) es un travesti de inquebrantable autoestima que se prostituye en La Habana. La película narra su vida, sus amores conflictivos y su devoción religiosa a la Virgen de Fátima.",
   poster: posterFatima,
-  videoUrl: "https://archive.org/embed/fatima-cubana-2014/Fatima%20%5BCubana%5D%20%5B2014%5D.mpg",
+  videoUrl: "https://archive.org/download/fatima-cubana-2014/Fatima%20%5BCubana%5D%20%5B2014%5D.mp4",
   cast: [
     { name: "Carlos Enrique Almirante", role: "Fátima" },
     { name: "Tomás Cao", role: "Vaselina" },
@@ -3845,7 +3845,7 @@ const movies2010s: Movie[] = [
   duration: "98 min",
   synopsis: "Luis padece una distonía que le impide comunicarse corporalmente, aunque su mente está lúcida. Su madre es su único puente con el mundo. Un drama profundo sobre el dolor, la incomunicación y los límites del sacrificio familiar en una institución psiquiátrica.",
   poster: posterLaParedDeLasPalabras,
-  videoUrl: "https://archive.org/embed/fatima-cubana-2014/LA%20PARED%20DE%20LAS%20PALABRAS.mp4",
+  videoUrl: "https://archive.org/download/fatima-cubana-2014/LA%20PARED%20DE%20LAS%20PALABRAS.mp4",
   cast: [
     { name: "Jorge Perugorría", role: "Luis" },
     { name: "Isabel Santos", role: "Madre" },
@@ -3863,7 +3863,7 @@ const movies2010s: Movie[] = [
   duration: "74 min",
   synopsis: "En un futuro distópico, una guerra mundial se ha desatado entre los Vegs (vegetarianos), los Macs (carnívoros) y los Ovos (ovo-lácteo-vegetarianos). Un oficial Veg es interrogado para descubrir una supuesta conspiración. Una rareza de ciencia ficción en el cine cubano.",
   poster: posterOmega3,
-  videoUrl: "https://archive.org/embed/fatima-cubana-2014/Omega%203%20(Eduardo%20del%20Llano%2C%202014).mkv",
+  videoUrl: "https://archive.org/download/fatima-cubana-2014/Omega%203%20(Eduardo%20del%20Llano%2C%202014).mp4",
   cast: [
     { name: "Carlos Gonzalvo", role: "Oficial" },
     { name: "Dailenys Fuentes", role: "Soldado" }
@@ -3882,7 +3882,7 @@ const movies2010s: Movie[] = [
   awards: [
     { name: "Festival de La Habana", year: 2014, category: "Premio del Público (Coral)" }
   ],
-  videoUrl: "https://archive.org/embed/vestido-de-novia-2014",
+  videoUrl: "https://archive.org/download/vestido-de-novia-2014/Vestido%20de%20novia%20%5B2014%5D.mp4",
   trailerUrl: "",
   cast: [
     { name: "Laura de la Uz", role: "" },
@@ -3905,7 +3905,7 @@ const movies2010s: Movie[] = [
   duration: "85 min",
   synopsis: "Basada en la obra de José Milián. Una recreación de la mítica obra teatral donde el propio dramaturgo Virgilio Piñera regresa del más allá para sentarse a comer en una cafetería de La Habana, reflexionando sobre la cultura, la censura y el destino del artista.",
   poster: posterVirgilio,
-  videoUrl: "https://archive.org/embed/boccaccerias-habaneras-2014/Si%20vas%20a%20comer%20espera%20por%20Virgilio%20%5BCubana%5D%5B2014%5D.avi",
+  videoUrl: "https://archive.org/download/boccaccerias-habaneras-2014/Si%20vas%20a%20comer%20espera%20por%20Virgilio%20%5BCubana%5D%5B2014%5D.mp4",
   cast: [
     { name: "Iván García", role: "Virgilio" },
     { name: "Javier Castro", role: "Pepe" }
@@ -3922,7 +3922,7 @@ const movies2010s: Movie[] = [
     genre: ["Biopic", "Histórico", "Drama"],
     synopsis: "Una mirada íntima a la infancia y juventud de José Martí, el héroe nacional de Cuba.",
     trailerUrl: "https://www.youtube.com/embed/1f7KHlOuzCA",
-    videoUrl: "https://archive.org/embed/el-ojo-del-canario-marti",
+    videoUrl: "https://archive.org/download/el-ojo-del-canario-marti/El%20ojo%20del%20canario%20(Mart%C3%AD).mp4",
     awards: [
       { name: "Festival de La Habana", year: 2010, category: "Gran Premio Coral" },
       { name: "Premios Ariel", year: 2011, category: "Mejor Película Iberoamericana" }
@@ -3960,7 +3960,7 @@ const movies2010s: Movie[] = [
     genre: ["Drama"],
     synopsis: "Chala es un niño de once años que vive en un barrio marginal. Carmela, su maestra, lucha contra el sistema educativo para salvarlo.",
     trailerUrl: "https://www.youtube.com/embed/uBPfo4exDZM",
-    videoUrl: "https://archive.org/embed/conducta_202601",
+    videoUrl: "https://archive.org/download/conducta_202601/CONDUCTA.mp4",
     awards: [
       { name: "Premio Goya", year: 2015, category: "Mejor Película Iberoamericana" },
       { name: "Festival de La Habana", year: 2014, category: "Gran Premio Coral" }
@@ -3987,7 +3987,7 @@ const movies2010s: Movie[] = [
     duration: "96 min",
     genre: ["Comedia", "Terror"],
     synopsis: "Zombis invaden La Habana. Juan decide hacer negocio matando a los seres queridos de la gente.",
-    videoUrl: "https://archive.org/embed/juan-de-los-muertos-comedia-de-terror-cubana",
+    videoUrl: "https://archive.org/download/juan-de-los-muertos-comedia-de-terror-cubana/Juan%20De%20Los%20Muertos%20%E2%A7%B8Comedia%20de%20terror%20Cubana.mp4",
     trailerUrl: "https://www.youtube.com/embed/mhcIBEqczpg",
     awards: [
       { name: "Premios Goya", year: 2013, category: "Mejor Película Iberoamericana" },
@@ -4006,7 +4006,7 @@ const movies2010s: Movie[] = [
     duration: "95 min",
     genre: ["Drama", "Aventuras"],
     synopsis: "Dos niños de entornos sociales opuestos se pierden en La Habana y forjan una amistad inesperada.",
-    videoUrl: "https://archive.org/embed/juan-de-los-muertos/HABANASTATION.mpg",
+    videoUrl: "https://archive.org/download/juan-de-los-muertos/HABANASTATION.mp4",
     trailerUrl: "https://www.youtube.com/embed/3t3fa6WIQ0U",
     awards: [
       { name: "Festival de Traverse City", year: 2011, category: "Premio Fundadores" },
@@ -4028,7 +4028,7 @@ const movies2010s: Movie[] = [
     duration: "93 min",
     genre: ["Drama", "Comedia"],
     synopsis: "En 1991, un radioaficionado cubano contacta con el último cosmonauta soviético olvidado en el espacio.",
-    videoUrl: "https://archive.org/embed/juan-de-los-muertos/%5BSergio%20Y%20Serguei%20(Pelicula%20Cubana%5D%5BAAA%5D%5B2018%5D.mp4",
+    videoUrl: "https://archive.org/download/juan-de-los-muertos/%5BSergio%20Y%20Serguei%20(Pelicula%20Cubana%5D%5BAAA%5D%5B2018%5D.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Málaga", year: 2018, category: "Premio SIGNIS" },
@@ -4051,7 +4051,7 @@ const movies2010s: Movie[] = [
     duration: "122 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Ocho estudiantes de medicina son injustamente condenados a muerte en 1871. Años después se busca demostrar su inocencia.",
-    videoUrl: "https://archive.org/embed/inocencia-2018-alejandro-gil-alvarez-pelicula-cubana-completa",
+    videoUrl: "https://archive.org/download/inocencia-2018-alejandro-gil-alvarez-pelicula-cubana-completa/Inocencia%20(2018)%20%EF%BD%9C%20Alejandro%20Gil%20%C3%81lvarez%20%EF%BD%9C%20Pel%C3%ADcula%20cubana%20completa.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de La Habana", year: 2018, category: "Premio Especial del Jurado" },
@@ -4072,7 +4072,7 @@ const movies2010s: Movie[] = [
     duration: "95 min",
     genre: ["Drama"],
     synopsis: "Una terraza sobre La Habana. La puesta de sol. Cinco amigos se reúnen para celebrar el regreso de Amadeo después de dieciséis años de exilio en Madrid. Desde el crepúsculo hasta el amanecer recuerdan su juventud, la pandilla que formaban, su fe en el futuro y la decepción del presente. Basada en la novela La novela de mi vida de Leonardo Padura, la película es un retrato íntimo y agridulce de una generación marcada por la Revolución cubana.",
-    videoUrl: "https://archive.org/embed/boccaccerias-habaneras-2014/REGRESO%20A%20ITACA%20(Cuba%2C%20Isabel%20Santos%2C%20Jorge%20Perugor%C3%ADa).DVDR.LAT.avi",
+    videoUrl: "https://archive.org/download/boccaccerias-habaneras-2014/REGRESO%20A%20ITACA%20(Cuba%2C%20Isabel%20Santos%2C%20Jorge%20Perugor%C3%ADa).DVDR.LAT.mp4",
     awards: [
       { name: "Premio Venice Days", category: "Festival Internacional de Cine de Venecia", year: 2014 }
     ],
@@ -4094,7 +4094,7 @@ const movies2010s: Movie[] = [
     duration: "104 min",
     genre: ["Drama", "Deportivo"],
     synopsis: "Cuba, 1988. Horacio Romero, el más grande boxeador cubano del momento, acaba de dar positivo en un control antidoping. Su castigo está en Los Cocos, un sanatorio bajo régimen militar donde ingresan los enfermos de VIH de manera obligatoria y del que solo pueden salir una vez por semana vigilados por los acompañantes. Horacio será uno de ellos, y de él dependerán las pequeñas libertades de Daniel, el paciente más conflictivo. Sus intereses chocan: Daniel quiere vivir sus últimos días en libertad y está dispuesto a todo. Horacio quiere volver al ring y para ello debe pactar.",
-    videoUrl: "https://archive.org/embed/boccaccerias-habaneras-2014/El%20acompa%C3%B1ante%20(2016).mpg",
+    videoUrl: "https://archive.org/download/boccaccerias-habaneras-2014/El%20acompa%C3%B1ante%20(2016).mp4",
     awards: [
       { name: "Selección Cuba para los Premios Oscar y Goya", category: "Mejor Película Extranjera", year: 2016 },
       { name: "Premio del Público", category: "Festival de Cine Latinoamericano de Toulouse", year: 2016 },
@@ -4121,7 +4121,7 @@ const movies2010s: Movie[] = [
     duration: "100 min",
     genre: ["Drama", "LGBT"],
     synopsis: "Jesús, un joven cubano de 18 años, sobrevive peinando señoras del barrio y arreglando pelucas en un cabaret de drag queens en La Habana. Su vida cambia por completo cuando su padre, un exitoso boxeador al que daba por muerto, sale de la cárcel tras quince años. Los dos hombres, con mundos completamente opuestos, chocarán y lucharán por entenderse y reconstruir los lazos rotos.",
-    videoUrl: "https://archive.org/embed/boccaccerias-habaneras-2014/Viva%20%5B2015%5D.avi",
+    videoUrl: "https://archive.org/download/boccaccerias-habaneras-2014/Viva%20%5B2015%5D.mp4",
     awards: [
       { name: "Candidatura irlandesa Premios Oscar", category: "Mejor Película Extranjera", year: 2016 },
       { name: "Premio ADL Stand Up", category: "Festival de Santa Bárbara", year: 2016 }
@@ -4144,7 +4144,7 @@ const movies2010s: Movie[] = [
     duration: "125 min",
     genre: ["Drama", "Histórico"],
     synopsis: "Cuba, 1898. Samuel y Simón son dos niños que, tras la derrota y salida de España al final de la Guerra de Independencia, viven intensamente el momento en que los norteamericanos se comportan como un ejército de ocupación. La historia se cuenta desde la inocencia de ambos personajes infantiles — Samuel, descendiente de jamaicanos, y Simón, hijo de un coronel mambí — en un pueblo ficticio reconstruido para la película, mostrando la convergencia de tres ejércitos (español, mambí y estadounidense) en un momento bisagra de la historia cubana.",
-    videoUrl: "https://archive.org/embed/cuba-libre",
+    videoUrl: "https://archive.org/download/cuba-libre/Cuba%20Libre.mp4",
     awards: [
       { name: "Premio Coral de Cartel", category: "Festival Internacional del Nuevo Cine Latinoamericano de La Habana", year: 2015 },
       { name: "Premio del Círculo de Cultura de la UPEC", year: 2015 },
@@ -4174,7 +4174,7 @@ const movies2010s: Movie[] = [
     duration: "93 min",
     genre: ["Drama"],
     synopsis: "Diego y Miguel, dos hombres de unos cuarenta y cinco años, comparten un piso ruinoso en el centro de La Habana. Miguel trabaja lavando platos en un restaurante privado y cuida de Diego, que está enfermo en cama. Solo ellos saben que Miguel espera un visado para emigrar a Estados Unidos. Cuando Diego ingresa en el hospital y su sobrina Yusi ocupa su cuarto, llega el visado y ambos deben tomar decisiones inesperadas. Una declaración de amor a La Habana y a sus habitantes.",
-    videoUrl: "https://archive.org/embed/ultimos-dias-en-al-habana",
+    videoUrl: "https://archive.org/download/ultimos-dias-en-al-habana/ULTIMOS%20DIAS%20EN%20AL%20HABANA.mp4",
     trailerUrl: "",
     awards: [
       { name: "Premio Havana Star a la mejor película de ficción", category: "Havana Film Festival Nueva York", year: 2017 }
@@ -4199,7 +4199,7 @@ const movies2010s: Movie[] = [
     duration: "92 min",
     genre: ["Drama", "Histórico", "Biopic"],
     synopsis: "En 1819, el cirujano suizo Enrique Faber llega a Cuba para encontrar a su hijo, secuestrado por una tía. Se instala en Baracoa, donde su éxito como médico y su matrimonio con Juana de León despiertan envidias y rumores. Cuando se descubre que en realidad es una mujer, comienza un escandaloso juicio que forma parte de la historia colonial de Cuba. Basada en la vida de Enriqueta Faber, considerada la primera mujer que ejerció la medicina en la isla.",
-    videoUrl: "https://archive.org/embed/insumisas_202611",
+    videoUrl: "https://archive.org/download/insumisas_202611/Insumisas.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -4223,7 +4223,7 @@ const movies2010s: Movie[] = [
     duration: "93 min",
     genre: ["Drama", "Romance"],
     synopsis: "Mayra y Esteban, una antigua pareja separada por la emigración, se reencuentran en Cuba cuarenta años después. Entre los dos repasan su historia, los sueños que no cumplieron y lo que dejaron atrás, en una película sostenida casi por completo en la interpretación de sus dos protagonistas.",
-    videoUrl: "https://archive.org/embed/ya-no-es-antes-2017",
+    videoUrl: "https://archive.org/download/ya-no-es-antes-2017/Ya_no_es_antes_2017.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de La Habana", year: 2016, category: "Premio Coral del Público" },
@@ -4246,7 +4246,7 @@ const movies2010s: Movie[] = [
     duration: "111 min",
     genre: ["Biopic", "Drama", "Musical"],
     synopsis: "La película sigue la vida del bailarín Carlos Acosta, «Yuli», desde su infancia en La Habana, donde su padre lo obliga a entrar en la escuela de ballet, hasta su carrera internacional. Alterna esa historia con el presente, en el que Acosta prepara un espectáculo en Cuba y revive su pasado, y con la mirada del propio bailarín.",
-    videoUrl: "https://archive.org/embed/yuli-2018-iciar-bollain-hd",
+    videoUrl: "https://archive.org/download/yuli-2018-iciar-bollain-hd/Yuli%20(2018)%20%EF%BD%9C%20Ic%C3%ADar%20Bolla%C3%ADn%20(HD).mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de San Sebastián", year: 2018, category: "Premio al mejor guion, ex aequo (Paul Laverty)" },
@@ -4275,7 +4275,7 @@ const movies2010s: Movie[] = [
     duration: "105 min",
     genre: ["Drama", "Crimen", "Thriller"],
     synopsis: "Patricia, una detective, vuelve a su ciudad natal, Matanzas, para saldar una deuda del pasado. Allí se reencuentra con su gente y se cruza con víctimas y victimarios en una historia policíaca de ficción. Es la ópera prima como directora de la actriz Blanca Rosa Blanco, que además la protagoniza.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-el-regreso_202611",
+    videoUrl: "https://archive.org/download/pelicula-cubana-el-regreso_202611/Pelicula%20cubana%20EL%20REGRESO.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -4298,7 +4298,7 @@ const movies2010s: Movie[] = [
     duration: "75 min",
     genre: ["Drama", "Comedia"],
     synopsis: "Yasmani, Anita y Vito, tres jóvenes amigos, se reúnen a diario en la azotea de un edificio de Cayo Hueso, en Centro Habana, para hablar de sus sueños y de sus problemas. Decididos a salir adelante, montan allí una pequeña pizzería. Es la ópera prima de ficción de Patricia Ramos.",
-    videoUrl: "https://archive.org/embed/peli-cuba-el-techo.-mp-4",
+    videoUrl: "https://archive.org/download/peli-cuba-el-techo.-mp-4/PeliCuba%20-%20El%20Techo.%20Mp4.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de La Habana", year: 2016, category: "Premio colateral de la Red de Mujeres Realizadoras Sara Gómez" },
@@ -4322,7 +4322,7 @@ const movies2010s: Movie[] = [
     duration: "83 min",
     genre: ["Drama"],
     synopsis: "Cuatro mujeres que fueron amigas en sus años de estudiantes se reencuentran veinte años después. Entre recuerdos y confidencias, hacen balance de sus frustraciones, sus alegrías y lo que les queda por vivir. Es el primer largometraje de ficción de Magda González Grau.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-por-que-lloran-mis-amigas",
+    videoUrl: "https://archive.org/download/pelicula-cubana-por-que-lloran-mis-amigas/Pel%C3%ADcula%20cubana%20-%20Por%20qu%C3%A9%20lloran%20mis%20Amigas.mp4",
     trailerUrl: "",
     awards: [
       { name: "39.º Festival Internacional del Nuevo Cine Latinoamericano de La Habana", year: 2017, category: "Mención especial del Premio Vitral de la Asociación Cubana del Audiovisual (premio colateral)" }
@@ -4350,7 +4350,7 @@ const movies2010s: Movie[] = [
     duration: "88 min",
     genre: ["Drama"],
     synopsis: "Esteban, un niño de La Habana, ayuda a su madre a salir adelante vendiendo productos de aseo por la calle. Un día descubre por casualidad su talento musical y se enamora del piano, una pasión que le abre un camino distinto en medio de las dificultades del día a día.",
-    videoUrl: "https://archive.org/embed/esteban_202612",
+    videoUrl: "https://archive.org/download/esteban_202612/ESTEBAN.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Cine Iberoamericano de Huelva", year: 2016, category: "Premio Especial del Jurado" },
@@ -4378,7 +4378,7 @@ const movies2010s: Movie[] = [
     duration: "82 min",
     genre: ["Drama"],
     synopsis: "En Melaza, un pueblo cubano cuyo central azucarero fue desmantelado, Mónica, la única trabajadora que queda del central, y Aldo, un maestro de natación con una piscina vacía, buscan la manera de salir adelante. Con humor y pocas palabras, la película retrata la vida cotidiana de un lugar que se quedó sin su razón de ser.",
-    videoUrl: "https://archive.org/embed/melaza-2012",
+    videoUrl: "https://archive.org/download/melaza-2012/Melaza%202012.mp4",
     trailerUrl: "",
     awards: [
       { name: "Festival de Málaga", year: 2013, category: "Biznaga de Plata" },
@@ -4410,7 +4410,7 @@ const movies2010s: Movie[] = [
     duration: "85 min",
     genre: ["Drama", "Road Movie"],
     synopsis: "Un cubano de unos cuarenta años vuelve a la isla después de quince años fuera para asistir a la boda de su hermana en Santa Clara. En el viaje por carretera va dando «botella» a desconocidos, y cada encuentro le devuelve una parte de la realidad del país que dejó atrás.",
-    videoUrl: "https://archive.org/embed/la-mirada-director-s-cut-pelicula-cubana-sobre-un-emigrante-cine-cubano",
+    videoUrl: "https://archive.org/download/la-mirada-director-s-cut-pelicula-cubana-sobre-un-emigrante-cine-cubano/LA%20MIRADA%2C%20DIRECTOR'S%20CUT%2C%20PELICULA%20CUBANA%20SOBRE%20UN%20EMIGRANTE!%20CINE%20CUBANO!.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -4441,7 +4441,7 @@ const movies2010s: Movie[] = [
     duration: "80 min",
     genre: ["Drama"],
     synopsis: "Bárbara, una joven artista plástica, está a punto de viajar a España para presentar una exposición de sus cuadros. La noche antes, un huracán la obliga a refugiarse hasta el amanecer en un club nocturno de La Habana, donde coincide con personas de conflictos e intereses muy distintos. Esa noche la arrastra a un pequeño mundo que funciona como reflejo de la sociedad cubana actual.",
-    videoUrl: "https://archive.org/embed/club-habana-pelicula-cubana-2010",
+    videoUrl: "https://archive.org/download/club-habana-pelicula-cubana-2010/%EF%BC%82Club%20Habana%EF%BC%82%20Pel%C3%ADcula%20Cubana%202010.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -4460,7 +4460,7 @@ const movies2010s: Movie[] = [
     duration: "61 min",
     genre: ["Drama", "Histórico"],
     synopsis: "A los 24 años, Leonardo da Vinci es acusado de un delito grave y encerrado en una celda de Florencia junto a delincuentes comunes. La película imagina ese episodio de su juventud como una experiencia que lo marca y reflexiona sobre el sentido y la función del arte como única arma de un joven para sobrevivir en un entorno hostil.",
-    videoUrl: "https://archive.org/embed/vinci-2011",
+    videoUrl: "https://archive.org/download/vinci-2011/%E3%80%8EVinci%E3%80%8F(2011).mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -4480,7 +4480,7 @@ const movies2010s: Movie[] = [
     duration: "98 min",
     genre: ["Comedia"],
     synopsis: "Silverio, un sindicalista veracruzano al que nada le sale bien, transforma su viejo taxi en una balsa improvisada y se echa al mar rumbo a Florida. Su plan es hacerse pasar por un cubano que huye del comunismo para obtener asilo, pero el viento y su propia ignorancia le preparan otro destino. Una comedia absurda y mordaz sobre la emigración, la identidad y los discursos políticos de ambos lados del Golfo.",
-    videoUrl: "https://archive.org/embed/acorazado-pelicula",
+    videoUrl: "https://archive.org/download/acorazado-pelicula/Acorazado%20Pelicula.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -4507,7 +4507,7 @@ const movies2010s: Movie[] = [
     duration: "96 min",
     genre: ["Crimen", "Thriller", "Drama"],
     synopsis: "En la Cuaresma de 1989, mientras unos vientos cálidos barren La Habana, el teniente Mario Conde investiga el asesinato de Lissette Núñez, una joven profesora del preuniversitario donde él mismo estudió. La pista lo lleva a un negocio de drogas que toca de cerca su pasado, al mismo tiempo que se deja atrapar por Karina, una mujer enigmática. Basada en la novela de Leonardo Padura.",
-    videoUrl: "https://archive.org/embed/four-seasons-in-havana-cap.-01",
+    videoUrl: "https://archive.org/download/four-seasons-in-havana-cap.-01/Four%20Seasons%20in%20Havana%20(Cap.%2001).mp4",
     awards: [],
     cast: [
       { name: "Jorge Perugorría", role: "Teniente Mario Conde" },
@@ -4542,7 +4542,7 @@ const movies2020s: Movie[] = [
     duration: "102 min",
     genre: ["Drama"],
     synopsis: "Nelsito, un adolescente de 16 años con autismo, se escapa de casa. Su imaginación le muestra distintos escenarios que le conectan con las personas que encuentra, y cuando regresa no está claro cómo son realmente esos personajes ni hasta qué punto es acertada su percepción del mundo.",
-    videoUrl: "https://archive.org/embed/pelicula-cubana-el-mundo-de-nelsito",
+    videoUrl: "https://archive.org/download/pelicula-cubana-el-mundo-de-nelsito/Pel%C3%ADcula%20cubana%20%20-%20El%20mundo%20de%20Nelsito.mp4",
     trailerUrl: "",
     awards: [],
     cast: [
@@ -4567,7 +4567,7 @@ const movies2020s: Movie[] = [
     duration: "116 min",
     genre: ["Histórico", "Biopic", "Bélico"],
     synopsis: "La película retrata la vida y el pensamiento emancipador de Ignacio Agramonte, el Mayor, héroe camagüeyano de la Guerra de los Diez Años, iniciada en 1868. Sigue su vínculo sentimental con Amalia Simoni y muestra la crudeza de la lucha insurreccional y la vida en los campamentos mambises.",
-    videoUrl: "https://archive.org/embed/el-mayor-radio-sancti-spiritus-cuba-vive-vamos-con-todo_20261123",
+    videoUrl: "https://archive.org/download/el-mayor-radio-sancti-spiritus-cuba-vive-vamos-con-todo_20261123/El%20Mayor%20(Radio%20Sancti%20Sp%C3%ADritus)%20%23CubaVive%20%23VamosConTodo.mp4",
     trailerUrl: "",
     awards: [],
     cast: [

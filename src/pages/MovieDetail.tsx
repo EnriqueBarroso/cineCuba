@@ -14,6 +14,7 @@ import { VideoJsonLd } from "@/components/VideoJsonLd";
 import { MovieJsonLd } from "@/components/MovieJsonLd";
 import { directorLabel, directorList } from "@/lib/directors";
 import { genreSlug } from "@/data/movies/genres";
+import { isDirectVideoFile } from "@/lib/video";
 
 const RelatedMovieCard = ({ 
   movie, 
@@ -186,13 +187,28 @@ const MovieDetail = () => {
               </button>
             )}
             {showIframe ? (
-              <iframe
-                src={movie.videoUrl}
-                title={`Película: ${movie.title}`}
-                className="w-full h-full border-0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
+              // Archivo directo (archive.org/download/...mp4): reproductor propio, sin el logo ni los menús del embed.
+              // Embeds (YouTube, etc.): iframe como siempre.
+              isDirectVideoFile(movie.videoUrl!) ? (
+                <video
+                  key={movie.id}
+                  src={movie.videoUrl}
+                  title={`Película: ${movie.title}`}
+                  poster={movie.backdrop || undefined}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  className="w-full h-full bg-black"
+                />
+              ) : (
+                <iframe
+                  src={movie.videoUrl}
+                  title={`Película: ${movie.title}`}
+                  className="w-full h-full border-0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              )
             ) : (
               <div className="w-full h-full relative">
                 {movie.backdrop ? (

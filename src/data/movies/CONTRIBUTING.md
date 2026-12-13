@@ -39,7 +39,9 @@ Abre `src/data/movies/catalog.ts`:
   genre: ["Drama", "Comedia"], // Solo géneros de GENRES (ver "Géneros" más abajo)
   synopsis: "Una descripción de la película de al menos 50 caracteres...",
   
-  videoUrl: "https://archive.org/embed/ID", // Si hay vídeo, addedAt es obligatorio (es el uploadDate del JSON-LD de vídeo)
+  videoUrl: "https://archive.org/download/ID/ARCHIVO.mp4", // Si hay vídeo, addedAt es obligatorio (es el uploadDate del JSON-LD de vídeo)
+  // archive.org: enlace directo al .mp4 (se ve en el reproductor de la web, sin el logo de archive.org). Copia el nombre del archivo EXACTO de
+  // https://archive.org/metadata/ID (mayúsculas y acentos tal cual), con %20 para los espacios (nunca +) y el resto codificado (encodeURIComponent).
 
   // Campos opcionales:
   trailerUrl: "https://www.youtube.com/embed/VIDEO_ID", // URL de embed de YouTube
