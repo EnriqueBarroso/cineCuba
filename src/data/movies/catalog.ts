@@ -17,7 +17,7 @@ import {
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
-  posterListaEspera, posterAntesAnochezca, posterPataNegra, posterNada, posterVideoDeFamilia, posterHacerseSueco, posterMielOshun, posterEntreCiclones, posterSuite, posterAunqueEstesLejos, posterVientosHabana, posterTresVecesDos, posterPerfectoAmor, posterBailandoCha, posterVivaCuba, posterBarrioCuba, poster90Millas, posterFrutas, posterReyHabana, posterHabanaBlues, posterElBenny, posterPaginasMauricio, posterPersonalBelongings, posterElEdenPerdido, posterCaminoEden, posterCuernoAbundancia, posterCercania, posterChe, posterCheArgentino, posterDiosesRotos,
+  posterListaEspera, posterAntesAnochezca, posterPataNegra, posterNada, posterVideoDeFamilia, posterHacerseSueco, posterMielOshun, posterEntreCiclones, posterSuite, posterAunqueEstesLejos, posterVientosHabana, posterHabanaEva, posterTresVecesDos, posterPerfectoAmor, posterBailandoCha, posterVivaCuba, posterBarrioCuba, poster90Millas, posterFrutas, posterReyHabana, posterHabanaBlues, posterElBenny, posterPaginasMauricio, posterPersonalBelongings, posterElEdenPerdido, posterCaminoEden, posterCuernoAbundancia, posterCercania, posterChe, posterCheArgentino, posterDiosesRotos,
   // 2010s
   posterYuli, posterEsteban, posterMelaza, posterLaMirada, posterYaNoEsAntes, posterInsumisas, posterUltimosDias, posterVuelosProhibidos, posterMarti, posterMemoria, posterChala, posterJuanDeLosMuertos, posterHabanastation, posterSergioSerguei, posterInocencia,
   posterJuliette,
@@ -4532,11 +4532,11 @@ const movies2010s: Movie[] = [
     title: "Habana Eva",
     year: 2010,
     director: "Fina Torres",
-    poster: "/placeholder.svg", // provisional
+    poster: posterHabanaEva,
     duration: "101 min",
     genre: ["Comedia", "Romance"],
     synopsis: "Eva es costurera en un taller estatal de La Habana y sueña con diseñar su propia ropa y con tener por fin una casa junto a Ángel, su novio de toda la vida. Todo se complica cuando conoce a Jorge, un fotógrafo criado en Venezuela que ha llegado a retratar la arquitectura de la ciudad, y una oportunidad inesperada le abre el camino como diseñadora. Una comedia romántica con toques de realismo mágico.",
-    videoUrl: "https://archive.org/embed/peli-cuba-habana-eva-sub-eng-avi",
+    videoUrl: "https://archive.org/download/peli-cuba-habana-eva-sub-eng-avi/PeliCuba%20-%20Habana%20Eva%20%28Sub%20Eng%29%20avi.mp4",
     awards: [],
     cast: [
       { name: "Prakriti Maduro", role: "Eva" },

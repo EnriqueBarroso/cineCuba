@@ -124,6 +124,7 @@ export { default as posterHacerseSueco } from './hacerse-el-sueco.jpg';
 export { default as posterMielOshun } from './miel-para-oshun.jpg';
 export { default as posterAunqueEstesLejos } from './aunque-estes-lejos.jpg';
 export { default as posterVientosHabana } from './4-estaciones-en-la-habana.jpg';
+export { default as posterHabanaEva } from './habana-eva.jpg';
 export { default as posterAfinidades } from './afinidades.jpg';
 export { default as posterBoletoAlParaiso } from './boleto-al-paraiso.jpg';
 export { default as posterCasaVieja } from './casa-vieja.jpg';
