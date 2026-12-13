@@ -4526,6 +4526,26 @@ const movies2010s: Movie[] = [
     ],
     notes: "País: España y Cuba (coproducción). Basada en la novela «Vientos de Cuaresma», de Leonardo Padura. Guion: Félix Viscarret y Lucía López Coll. Se incluye como excepción por su reparto cubano y su rodaje en La Habana. Además de estrenarse en cines, es el primer capítulo de la miniserie «Cuatro estaciones en La Habana» (2016). La versión de cine dura 104 minutos; la copia disponible es la del capítulo, de 96 minutos."
   },
+  {
+    id: "habana-eva-2010",
+    addedAt: "2026-12-13",
+    title: "Habana Eva",
+    year: 2010,
+    director: "Fina Torres",
+    poster: "/placeholder.svg", // provisional
+    duration: "101 min",
+    genre: ["Comedia", "Romance"],
+    synopsis: "Eva es costurera en un taller estatal de La Habana y sueña con diseñar su propia ropa y con tener por fin una casa junto a Ángel, su novio de toda la vida. Todo se complica cuando conoce a Jorge, un fotógrafo criado en Venezuela que ha llegado a retratar la arquitectura de la ciudad, y una oportunidad inesperada le abre el camino como diseñadora. Una comedia romántica con toques de realismo mágico.",
+    videoUrl: "https://archive.org/embed/peli-cuba-habana-eva-sub-eng-avi",
+    awards: [],
+    cast: [
+      { name: "Prakriti Maduro", role: "Eva" },
+      { name: "Juan Carlos García", role: "" },
+      { name: "Carlos Enrique Almirante", role: "" },
+      { name: "Yuliet Cruz", role: "" }
+    ],
+    notes: "País: Venezuela. Producción de la Villa del Cine, rodada en La Habana con reparto mayoritariamente cubano; se incluye como excepción por eso. Guion: Jorge Camacho, Julio Carrillo y Fina Torres. La copia disponible tiene subtítulos en inglés incrustados. Las fuentes dan duraciones de 100 y 106 minutos; la copia disponible dura 101 minutos."
+  },
 ];
 
 // ============================================================================
