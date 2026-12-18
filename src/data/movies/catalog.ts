@@ -9,7 +9,7 @@ import type { Movie } from './types';
 // Gracias al archivo index.ts, ahora importamos todo de una sola vez.
 import {
   // 60s
-  posterLucia, posterBurocrata, poster12Sillas, posterJuanQuinQuin, posterMemoriasSub, posterSoyCuba, posterHistoriasRevolucion, posterPrimeraCargaMachete, posterElHuesped, posterElJovenRebelde,
+  posterLucia, posterBurocrata, poster12Sillas, posterJuanQuinQuin, posterMemoriasSub, posterSoyCuba, posterHistoriasRevolucion, posterPrimeraCargaMachete, posterElHuesped, posterPapelesSonPapeles, posterElJovenRebelde,
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
@@ -114,6 +114,33 @@ const movies1960s: Movie[] = [
       { name: "Luisa María Güell", role: "" }
     ],
     notes: "País: Cuba. Rodada en Gibara. Dirección de Eduardo Manet. Fue prohibida en Cuba por 'carecer de mensaje revolucionario'; se proyectó en Miami en 2015 y, según El Nuevo Herald, se emitió en la televisión cubana en 2013."
+  },
+  {
+    id: "papeles-son-papeles-1966",
+    addedAt: "2026-12-18",
+    title: "Papeles son papeles",
+    year: 1966,
+    director: "Fausto Canel",
+    poster: posterPapelesSonPapeles,
+    duration: "90 min",
+    genre: ["Comedia", "Sátira"],
+    synopsis: "La Habana, 1960. Mientras el país cambia a toda velocidad, cuatro burgueses deciden sacar partido de la nueva situación con un negocio turbio: traficar con dólares y facilitar la salida a quienes quieren abandonar Cuba. Una comedia sobre el oportunismo en los primeros años de la Revolución.",
+    videoUrl: "https://archive.org/download/papeles-son-papeles-pelicula-105-ano-1966.-reynaldo-miravalles-sergio-corrieri-rene-de-la-cruz/Papeles%20son%20papeles%20Pel%C3%ADcula%20%23105%20A%C3%B1o%201966.%20Reynaldo%20Miravalles%2C%20Sergio%20Corrieri%2C%20Ren%C3%A9%20de%20la%20Cruz.mp4",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Reinaldo Miravalles", role: "" },
+      { name: "Sergio Corrieri", role: "" },
+      { name: "Lillian Llerena", role: "" },
+      { name: "Elio Martín", role: "" },
+      { name: "Manuel Pereiro", role: "" },
+      { name: "René de la Cruz", role: "" },
+      { name: "Carlos Ruiz de la Tejera", role: "" },
+      { name: "Olga Navarro", role: "" },
+      { name: "Salvador Wood", role: "" },
+      { name: "Ugo Ulive", role: "" }
+    ],
+    notes: "País: Cuba. Producción: ICAIC. Guion: Gloria Parrado y Fausto Canel, sobre una idea de Tomás Gutiérrez Alea. Fotografía: Jorge Haydú (blanco y negro). Música: Leo Brouwer. Edición: Carlos Menéndez. Cartel: Alfredo J. González Rostgaard."
   },
   {
     id: "historias-de-la-revolucion",

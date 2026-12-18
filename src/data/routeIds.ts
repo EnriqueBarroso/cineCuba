@@ -41,6 +41,7 @@ export const movieIds: string[] = [
   "la-decision-1964",
   "un-dia-en-el-solar-1965",
   "cumbite-1964",
+  "papeles-son-papeles-1966",
   "soy-cuba",
   "hombre-maisinicu",
   "de-cierta-manera",
