@@ -83,7 +83,7 @@ export const sagas: Saga[] = [
         titulo: "Brainstorm",
         anio: 2009,
         duracionMinutos: 27,
-        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/Nicanor_O_27Donnell_-_Brainstorm.mp4",
+        videoUrl: "https://archive.org/download/nicanor-o-donnell-dos-veteranos-2019/Cortometraje%20BrainStorn%20por%20Eduardo%20del%20Llano%20con%20Luis%20Alberto%20Garcia..mp4",
       },
       {
         id: "pas-de-quatre",
