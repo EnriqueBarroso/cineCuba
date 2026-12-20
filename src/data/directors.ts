@@ -1070,6 +1070,65 @@ export const directors: Director[] = [
     nationality: "Suiza",
     biography: "Directora y guionista suiza nacida en Ginebra, que estudió cine en La Habana. Dirigió Lucía 21 (2013) y, junto a Fernando Pérez, codirigió y coescribió Insumisas (2018), sobre Enriqueta Faber, la cirujana suiza que a comienzos del siglo XIX ejerció en Cuba haciéndose pasar por hombre; la película forma parte del catálogo de CineCuba. Después codirigió con Amanda Cortés Autour du feu (2024), premiada en las Jornadas de Soleura.",
     awards: []
+  },
+  {
+    id: "luis-oliveros",
+    name: "Luis Oliveros",
+    nationality: "Español",
+    biography: "Director y guionista español. Debutó en el largometraje con Pata negra (2001), coproducción entre España y Cuba que coescribió con José María Sacristán y Manuel Pérez, sobre un empresario enviado a la isla para montar una granja de cerdos que acaba atrapado en un mundo de violencia y narcotráfico; la película forma parte del catálogo de CineCuba. Años después dirigió El jugador de ajedrez (2017) y La barrera (2020).",
+    awards: []
+  },
+  {
+    id: "francisco-rodriguez",
+    name: "Francisco Rodríguez",
+    nationality: "Español",
+    biography: "Director y productor español. Dirigió, coprodujo con Miguel Ángel Derqui y protagonizó 90 millas, drama sobre una familia cubana que abandona la isla en una embarcación casera para cruzar el estrecho de Florida, que forma parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "manuel-estudillo",
+    name: "Manuel Estudillo",
+    nationality: "Español",
+    biography: "Director y guionista español de cine y televisión, con más de una veintena de películas, telefilmes y series. Dirigió El Edén perdido (2007), telefilme producido por Antena 3 con el ICAIC y escrito por Carlos Lechuga, que compitió en la primera edición del Festival de Televisión de Málaga y forma parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "yosmani-acosta-martinez",
+    name: "Yosmani Acosta Martínez",
+    nationality: "Cubano",
+    biography: "Director cubano nacido en Camagüey. Su primer largometraje de ficción, Pablo, se rodó en Camagüey en 2011, con música del dúo Buena Fe, y se presentó fuera de concurso en el Festival Internacional del Nuevo Cine Latinoamericano de La Habana de 2012. En 2013 la película ganó en el Festival Internacional de Cine de Nueva York los premios a la mejor dirección y al mejor actor de reparto, para Omar Franco. Pablo forma parte del catálogo de CineCuba.",
+    awards: ["Mejor Dirección — Festival Internacional de Cine de Nueva York, por Pablo (2013)"]
+  },
+  {
+    id: "blanca-rosa-blanco",
+    name: "Blanca Rosa Blanco",
+    birthYear: 1972,
+    nationality: "Cubana",
+    biography: "Actriz, guionista y directora cubana nacida en 1972. Estudió en la Facultad de Artes Escénicas del Instituto Superior de Arte, donde después fue profesora de actuación. Durante una década fue la mayor Mónica en la serie policíaca Tras la huella, uno de los papeles más populares de la televisión cubana, y trabajó en cine desde Kleines Tropicana, de Daniel Díaz Torres. Debutó como directora con El regreso (2018), que coescribió y codirigió con Alberto Luberta y que también protagoniza; la película forma parte del catálogo de CineCuba. En 2023 presentó el documental Retorno, sobre la emigración entre Cuba y Canarias.",
+    awards: []
+  },
+  {
+    id: "alberto-luberta",
+    name: "Alberto Luberta",
+    nationality: "Cubano",
+    biography: "Director y guionista cubano de televisión, conocido como Albertico Luberta. Ha dirigido series como Lucha contra bandidos y El derecho de soñar, y codirigió la telenovela Ojo de agua (2025). Con Blanca Rosa Blanco escribió y dirigió El regreso (2018), policíaco ambientado en Matanzas que forma parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "jonal-cosculluela",
+    name: "Jonal Cosculluela",
+    birthYear: 1977,
+    deathYear: 2024,
+    nationality: "Cubano",
+    biography: "Director, montador y sonidista cubano nacido en La Habana en 1977. Empezó en la televisión cubana, donde entre 1999 y 2009 trabajó como sonidista y montador en series y documentales, y en 2010 se graduó en la Facultad de Arte de los Medios de Comunicación Audiovisual del Instituto Superior de Arte. Desde entonces dirigió series y telefilmes para la Televisión Cubana y producciones independientes. Su primer largometraje, Esteban (2016), sobre un niño que quiere estudiar piano, ganó el Premio del Jurado y el del Público en el Festival de Cine Iberoamericano de Huelva y los premios UNICEF y Vigía en el Festival de La Habana; forma parte del catálogo de CineCuba. Después codirigió con Maritza Ceballos el documental Volverán los abrazos. Murió en La Habana en 2024, a los 47 años.",
+    awards: ["Premio del Jurado — Festival de Cine Iberoamericano de Huelva, por Esteban (2016)", "Premio del Público — Festival de Cine Iberoamericano de Huelva, por Esteban (2016)", "Premio Caracol a la Ópera Prima — UNEAC, por Esteban"]
+  },
+  {
+    id: "alfredo-ureta",
+    name: "Alfredo Ureta",
+    nationality: "Cubano",
+    biography: "Director y camarógrafo cubano. Se formó en el oficio como ayudante de cámara y después como camarógrafo, y dirigió videoclips musicales como ¿Quién fue?, de la cantante Haila. Su primer largometraje, La mirada (2010), road movie sobre un emigrante que vuelve a Cuba para la boda de su hermana, forma parte del catálogo de CineCuba. Después dirigió La guarida del topo (2011).",
+    awards: []
   }
 ];
 

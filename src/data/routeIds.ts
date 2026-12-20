@@ -280,6 +280,14 @@ export const directorIds: string[] = [
   "alberto-lecchi",
   "alvaro-curiel",
   "laura-cazador",
+  "luis-oliveros",
+  "francisco-rodriguez",
+  "manuel-estudillo",
+  "yosmani-acosta-martinez",
+  "blanca-rosa-blanco",
+  "alberto-luberta",
+  "jonal-cosculluela",
+  "alfredo-ureta",
 ];
 
 export const eraIds: string[] = [
