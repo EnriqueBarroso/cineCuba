@@ -365,6 +365,7 @@ export const actors: Actor[] = [
     birthYear: 1942,
     birthPlace: 'La Habana, Cuba',
     nationality: 'Cubano',
+    photo: '/images/actors/aramis-delgado.jpg',
     biography:
       "Aramís Delgado nació en La Habana el 25 de abril de 1942. Se inició en grupos de aficionados de las Brigadas Juveniles y del MINFAR, y en 1962 entró como actor profesional en el grupo de teatro Rita Montaner. Se formó con Adela Escartín, Vicente y Raquel Revuelta y José Antonio Rodríguez, entre otros. Formó parte de Los Doce desde 1968 y de Teatro Estudio entre 1969 y 1983, año en que pasó a El Buscón; con Héctor Quintero hizo comedias como La última carta de la baraja. Ha actuado en más de ochenta obras de teatro y en giras por Europa y América Latina. En el cine debutó en Soy Cuba (1964), de Mijaíl Kalatózov, y ha trabajado en más de treinta películas, entre ellas Lucía, La primera carga al machete, Baraguá, Amor vertical (1997), Mambí (1998), José Martí: el ojo del canario y Pablo (2012). En televisión es conocido por telenovelas como Magdalena, Entre mamparas, Si me pudieras querer y Las huérfanas de la Obrapía. En 2023 recibió el Premio Nacional de Teatro.",
     awards: [
@@ -422,6 +423,7 @@ export const actors: Actor[] = [
     birthYear: 1955,
     birthPlace: 'Camagüey, Cuba',
     nationality: 'Cubano',
+    photo: '/images/actors/armando-tomey.jpg',
     biography:
       "Armando Tomey Díaz nació en Camagüey en 1955. Se licenció en Artes Escénicas en el Instituto Superior de Arte en 1981 y se formó en el teatro, donde interpretó a Aniceto en Andoba, a Leonardo en Bodas de sangre, con dirección de Berta Martínez, y a Tartufo en la obra de Molière. En la televisión se dio a conocer con la telenovela Sol de batey y durante tres décadas fue una presencia habitual en telenovelas, series policiacas, comedias y programas infantiles. Su papel de Mario en la telenovela La cara oculta de la luna le valió el premio de actuación masculina del Festival de la Televisión. En el cine protagonizó Kangamba (2008), de Rogelio París, su primera película con el ICAIC, y trabajó en las coproducciones italocubanas El soñador (2004) y Cuando la verdad despierta (2008). En 2013 se instaló en Miami con su familia, donde ha seguido trabajando en el teatro y la televisión.",
     awards: [
