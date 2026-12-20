@@ -362,9 +362,14 @@ export const actors: Actor[] = [
   {
     id: 'aramis-delgado',
     name: 'Aramís Delgado',
+    birthYear: 1942,
+    birthPlace: 'La Habana, Cuba',
     nationality: 'Cubano',
-    biography: '',
-    awards: [],
+    biography:
+      "Aramís Delgado nació en La Habana el 25 de abril de 1942. Se inició en grupos de aficionados de las Brigadas Juveniles y del MINFAR, y en 1962 entró como actor profesional en el grupo de teatro Rita Montaner. Se formó con Adela Escartín, Vicente y Raquel Revuelta y José Antonio Rodríguez, entre otros. Formó parte de Los Doce desde 1968 y de Teatro Estudio entre 1969 y 1983, año en que pasó a El Buscón; con Héctor Quintero hizo comedias como La última carta de la baraja. Ha actuado en más de ochenta obras de teatro y en giras por Europa y América Latina. En el cine debutó en Soy Cuba (1964), de Mijaíl Kalatózov, y ha trabajado en más de treinta películas, entre ellas Lucía, La primera carga al machete, Baraguá, Amor vertical (1997), Mambí (1998), José Martí: el ojo del canario y Pablo (2012). En televisión es conocido por telenovelas como Magdalena, Entre mamparas, Si me pudieras querer y Las huérfanas de la Obrapía. En 2023 recibió el Premio Nacional de Teatro.",
+    awards: [
+      "Premio Nacional de Teatro — Cuba (2023)",
+    ],
   },
   {
     id: 'ariadna-gil',
@@ -409,6 +414,18 @@ export const actors: Actor[] = [
     awards: [
       'Premio Adolfo Llauradó de Actuación en Cine — por Conducta (2013)',
       'Doble nominación al Premio Caricato — por La emboscada y El acompañante (2016)',
+    ],
+  },
+  {
+    id: 'armando-tomey',
+    name: 'Armando Tomey',
+    birthYear: 1955,
+    birthPlace: 'Camagüey, Cuba',
+    nationality: 'Cubano',
+    biography:
+      "Armando Tomey Díaz nació en Camagüey en 1955. Se licenció en Artes Escénicas en el Instituto Superior de Arte en 1981 y se formó en el teatro, donde interpretó a Aniceto en Andoba, a Leonardo en Bodas de sangre, con dirección de Berta Martínez, y a Tartufo en la obra de Molière. En la televisión se dio a conocer con la telenovela Sol de batey y durante tres décadas fue una presencia habitual en telenovelas, series policiacas, comedias y programas infantiles. Su papel de Mario en la telenovela La cara oculta de la luna le valió el premio de actuación masculina del Festival de la Televisión. En el cine protagonizó Kangamba (2008), de Rogelio París, su primera película con el ICAIC, y trabajó en las coproducciones italocubanas El soñador (2004) y Cuando la verdad despierta (2008). En 2013 se instaló en Miami con su familia, donde ha seguido trabajando en el teatro y la televisión.",
+    awards: [
+      "Premio de Actuación Masculina — Festival de la Televisión Cubana, por La cara oculta de la luna",
     ],
   },
   {
@@ -1377,8 +1394,11 @@ export const actors: Actor[] = [
   {
     id: 'jacqueline-arenal',
     name: 'Jacqueline Arenal',
+    birthYear: 1968,
+    birthPlace: 'La Habana, Cuba',
     nationality: 'Cubana',
-    biography: '',
+    biography:
+      "Jacqueline Arenal Farré nació en La Habana el 10 de abril de 1968, hija del escritor y dramaturgo Humberto Arenal y de la actriz Martha Farré. Estudió ballet clásico en la Escuela Nacional de Ballet antes de formarse como actriz en el Instituto Superior de Arte, donde se graduó en 1990. En el cine trabajó en Plaff o demasiado miedo a la vida (1988), de Juan Carlos Tabío, El siglo de las luces (1992), de Humberto Solás, y Un paraíso bajo las estrellas (1999), de Gerardo Chijona. En la televisión cubana se hizo muy popular con el personaje de Verena Contreras en la telenovela Tierra brava (1997), y participó también en Si me pudieras querer (1998) y Ellas son así de feas (1999). Fuera de Cuba intervino en El misterio Galíndez, de Gerardo Herrero, y en Las cinco obstrucciones (2003), de Lars von Trier. En 2005 se estableció en Colombia con un contrato de RCN Televisión, donde actuó en series como Los Reyes. Más tarde interpretó a Greta Volcán en la serie de Netflix Pálpito (2022).",
     awards: [],
   },
   {
@@ -1478,9 +1498,14 @@ export const actors: Actor[] = [
   {
     id: 'jorge-cao',
     name: 'Jorge Cao',
+    birthPlace: 'Caibarién, Villa Clara, Cuba',
     nationality: 'Cubano',
-    biography: '',
-    awards: [],
+    biography:
+      "Jorge Cao nació en Caibarién, en la antigua provincia de Las Villas. Ganó por oposición una beca para la Academia de Artes Dramáticas de La Habana, donde se graduó en 1964, y amplió estudios en el Instituto Lunacharski de Moscú. En el teatro cubano trabajó en obras como Cyrano de Bergerac, El burgués gentilhombre y Fulgor y muerte de Joaquín Murrieta, y en la televisión en la serie Shiralad. En el cine participó en Plácido (1986), de Sergio Giral; Plaff o demasiado miedo a la vida (1988), de Juan Carlos Tabío, y Derecho de asilo (1993), de Octavio Cortázar. En diciembre de 1994 se instaló en Colombia, donde ha desarrollado la mayor parte de su carrera en la televisión, con telenovelas como Pecado santo (1995), La mujer del presidente (1997), La venganza (2002) y Pasión de gavilanes (2003), en la que interpretó al coronel Martín Acevedo. Tiene también la nacionalidad colombiana.",
+    awards: [
+      "Premio India Catalina al Mejor Actor Extranjero — Festival de Cine de Cartagena (1996)",
+      "Premio Mara al Mejor Primer Actor — por La mujer del presidente (1997)",
+    ],
   },
   {
     id: 'jorge-garcia-porrua',
@@ -2018,9 +2043,16 @@ export const actors: Actor[] = [
   {
     id: 'miriam-learra',
     name: 'Miriam Learra',
+    birthYear: 1936,
+    birthPlace: 'La Habana, Cuba',
+    deathYear: 2025,
     nationality: 'Cubana',
-    biography: '',
-    awards: [],
+    biography:
+      "Miriam Obdulia Learra Roig nació en La Habana el 19 de noviembre de 1936. En 1962 entró en el taller de actuación de Julio Matos y poco después obtuvo una beca para estudiar actuación y dirección en la DAMU de Praga, donde se graduó en 1966. Ese año ingresó en Teatro Estudio, grupo que dirigió entre 1993 y 1995, y desde los años noventa trabajó con la Compañía Hubert de Blanck. Entre sus montajes figuran La ronda, Doña Rosita la soltera, Bodas de sangre, Galileo Galilei y Don Gil de las calzas verdes. Fue profesora de la Escuela Nacional de Arte y presidió la sección de teatro de la Asociación de Artes Escénicas de la UNEAC. En el cine trabajó en Un día de noviembre (1972), de Humberto Solás, El brigadista (1977), Aquella larga noche (1979), Mambí (1998) y Esther en alguna parte (2013). En televisión intervino en La séptima familia, Las honradas, El año que viene, Entre mamparas y Tierra brava. Murió en La Habana en octubre de 2025, a los 88 años.",
+    awards: [
+      "Premio a la Mejor Actuación Femenina — Festival de Teatro de La Habana (primera edición)",
+      "Premio a la Mejor Actuación Femenina — Festival de Teatro de Sitges",
+    ],
   },
   {
     id: 'miriam-socarras',
@@ -2191,8 +2223,10 @@ export const actors: Actor[] = [
   {
     id: 'orlando-casin',
     name: 'Orlando Casín',
+    deathYear: 2019,
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Orlando Casín trabajó en la televisión, el teatro y el cine cubanos entre 1967 y 1991, y en 1979 se licenció en Historia del Arte por la Universidad de La Habana. Fue un rostro habitual de la televisión de los años setenta y ochenta, con títulos como la serie de aventuras Hermanos y la telenovela La séptima familia, y participó en más de quince películas, entre ellas Tiempo de amar (1983), De tal Pedro, tal astilla (1985) y Plácido (1986). A comienzos de los noventa se trasladó a Venezuela, donde trabajó para Venevisión en nueve telenovelas, y en 1997 se instaló en Miami. Allí intervino en telenovelas como Aguamarina, La mujer de mi vida, Enamorada y La revancha, colaboró con Radio Martí y actuó en el Teatro Trail. Murió en Miami el 28 de abril de 2019, a los 71 años, a causa de un cáncer.",
     awards: [],
   },
   {
