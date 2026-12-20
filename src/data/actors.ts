@@ -915,7 +915,8 @@ export const actors: Actor[] = [
     id: 'eman-xor-ona',
     name: 'Eman Xor Oña',
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Eman Xor Oña se crió en el barrio de Los Quemados, en Marianao (La Habana). En la televisión cubana trabajó en las telenovelas Las huérfanas de la Obrapía (2000), La cara oculta de la luna (2005) y Bajo el mismo sol (2011). En el cine ha intervenido en una decena de películas, entre ellas Frutas en el café (2005), Malas temporadas (2005), Los dioses rotos (2008), Ciudad en rojo, La mirada (2010) y AM-PM (2023). En 2016 actuó en la producción de la ópera Carmen del Théâtre du Châtelet de París, su primera experiencia en el teatro musical.",
     awards: [],
   },
   {
@@ -1749,6 +1750,14 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'lili-renteria',
+    name: 'Lili Rentería',
+    nationality: 'Cubana',
+    biography:
+      "Lili Rentería debutó en el cine en Los sobrevivientes, de Tomás Gutiérrez Alea, y se graduó en la Escuela Nacional de Arte en 1982. Durante años presentó el programa Para bailar en la televisión cubana, y en el cine trabajó en Tiempo de amar (1983), Una casa colonial (1984) y Amor en campo minado (1987). En el teatro formó parte durante seis años de Teatro Irrumpe, el grupo de Roberto Blanco, y actuó en El rey Lear con Carlos Díaz. En 1991 salió de Cuba para dar talleres de teatro en Venezuela, donde también hizo telenovelas, y después vivió en Argentina antes de instalarse en Miami. Allí fundó la compañía Teatro Abanico y fue cofundadora de la escuela Arts & Minds Center. Tras nueve años sin poder entrar en Cuba, volvió a un escenario de La Habana en 2013 con Ana en el trópico, de Nilo Cruz, dirigida por Carlos Díaz con Teatro El Público.",
+    awards: [],
+  },
+  {
     id: 'lilliam-vega',
     name: 'Lilliam Vega',
     nationality: 'Cubana',
@@ -2374,6 +2383,14 @@ export const actors: Actor[] = [
     name: 'Rafael Ernesto Hernández',
     nationality: 'Cubano',
     biography: '',
+    awards: [],
+  },
+  {
+    id: 'rafael-lahera',
+    name: 'Rafael Lahera',
+    nationality: 'Cubano',
+    biography:
+      "Rafael Lahera, conocido como Felito Lahera, empezó en el movimiento de aficionados como figurante y doble, y pasó por el Ejército Juvenil del Trabajo, donde obtuvo un premio de actuación. En la televisión debutó en el espacio Aventuras y después trabajó en el Teatro de Arte Popular y en el teatro profesional con Eugenio Hernández Espinosa. Formó parte de grupos como Anaquillé, Teatro Caribeño y Teatro El Público, con el que hizo La gaviota, Así es si así os parece y Réquiem por Yarini. En la televisión interpretó a Yassel en la telenovela La cara oculta de la luna. En el cine dio vida a Santos en Barrio Cuba (2005), de Humberto Solás, al capitán Mayito en Kangamba (2008) y a Carlos Manuel de Céspedes en El Mayor (2020), y trabajó también en Boleto al paraíso, El regreso (2018) y Agosto, de Armando Capó. Tras unos cuatro años en Colombia se instaló en Miami, donde sigue trabajando en series de televisión y en el teatro.",
     awards: [],
   },
   {
@@ -3004,6 +3021,15 @@ export const actors: Actor[] = [
     name: 'Wember Bros',
     nationality: 'Cubano',
     biography: '',
+    awards: [],
+  },
+  {
+    id: 'yadier-fernandez',
+    name: 'Yadier Fernández',
+    birthPlace: 'El Cerro, La Habana, Cuba',
+    nationality: 'Cubano',
+    biography:
+      "Yadier Fernández nació en el municipio del Cerro, en La Habana. Sin formación académica, aprendió el oficio junto a actores veteranos como Reinaldo Miravalles, Albertico Pujol y Luis Alberto García, y se dio a conocer en la televisión con el personaje de Lino en la telenovela Oh, La Habana. Trabajó también en el teleplay Aficionada a la fotografía y en las series Coco verde y Deporte y amor. En el cine Pavel Giroud lo eligió para Omertá (2008) tras verlo en televisión, e interpretó a Esteban en Casa vieja (2010), de Lester Hamlet. Protagonizó El regreso (2018), dirigida por Blanca Rosa Blanco y Alberto Luberta, y participó en Buscando a Casal, de Jorge Luis Sánchez. Ha trabajado también en España.",
     awards: [],
   },
   {
