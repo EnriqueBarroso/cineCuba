@@ -1398,6 +1398,7 @@ export const actors: Actor[] = [
     birthYear: 1968,
     birthPlace: 'La Habana, Cuba',
     nationality: 'Cubana',
+    photo: '/images/actors/jacqueline-arenal.jpg',
     biography:
       "Jacqueline Arenal Farré nació en La Habana el 10 de abril de 1968, hija del escritor y dramaturgo Humberto Arenal y de la actriz Martha Farré. Estudió ballet clásico en la Escuela Nacional de Ballet antes de formarse como actriz en el Instituto Superior de Arte, donde se graduó en 1990. En el cine trabajó en Plaff o demasiado miedo a la vida (1988), de Juan Carlos Tabío, El siglo de las luces (1992), de Humberto Solás, y Un paraíso bajo las estrellas (1999), de Gerardo Chijona. En la televisión cubana se hizo muy popular con el personaje de Verena Contreras en la telenovela Tierra brava (1997), y participó también en Si me pudieras querer (1998) y Ellas son así de feas (1999). Fuera de Cuba intervino en El misterio Galíndez, de Gerardo Herrero, y en Las cinco obstrucciones (2003), de Lars von Trier. En 2005 se estableció en Colombia con un contrato de RCN Televisión, donde actuó en series como Los Reyes. Más tarde interpretó a Greta Volcán en la serie de Netflix Pálpito (2022).",
     awards: [],
@@ -1501,6 +1502,7 @@ export const actors: Actor[] = [
     name: 'Jorge Cao',
     birthPlace: 'Caibarién, Villa Clara, Cuba',
     nationality: 'Cubano',
+    photo: '/images/actors/jorge-cao.jpg',
     biography:
       "Jorge Cao nació en Caibarién, en la antigua provincia de Las Villas. Ganó por oposición una beca para la Academia de Artes Dramáticas de La Habana, donde se graduó en 1964, y amplió estudios en el Instituto Lunacharski de Moscú. En el teatro cubano trabajó en obras como Cyrano de Bergerac, El burgués gentilhombre y Fulgor y muerte de Joaquín Murrieta, y en la televisión en la serie Shiralad. En el cine participó en Plácido (1986), de Sergio Giral; Plaff o demasiado miedo a la vida (1988), de Juan Carlos Tabío, y Derecho de asilo (1993), de Octavio Cortázar. En diciembre de 1994 se instaló en Colombia, donde ha desarrollado la mayor parte de su carrera en la televisión, con telenovelas como Pecado santo (1995), La mujer del presidente (1997), La venganza (2002) y Pasión de gavilanes (2003), en la que interpretó al coronel Martín Acevedo. Tiene también la nacionalidad colombiana.",
     awards: [
