@@ -266,6 +266,12 @@ export const directorIds: string[] = [
   "bigas-luna",
   "fernando-colomo",
   "paddy-breathnach",
+  "fausto-canel",
+  "miguel-torres",
+  "jorge-fuentes",
+  "patricia-ramos",
+  "magda-gonzalez-grau",
+  "fina-torres",
 ];
 
 export const eraIds: string[] = [

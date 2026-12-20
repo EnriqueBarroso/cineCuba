@@ -967,8 +967,53 @@ export const directors: Director[] = [
     nationality: "Irlandés",
     biography: "Director irlandés nacido en Dublín en 1964. Empezó con documentales de naturaleza y firmó después Ailsa (1994), I Went Down (1997), Viva (2015) y Rosie (2018). Viva, ambientada en La Habana, forma parte del catálogo de CineCuba.",
     awards: ["Premio al Mejor Nuevo Director — Festival de San Sebastián, por I Went Down (1997)", "IFTA a la Mejor Dirección, por Rosie (2020)"]
+  },
+  {
+    id: "fausto-canel",
+    name: "Fausto Canel",
+    birthYear: 1939,
+    nationality: "Cubano",
+    biography: "Director y escritor cubano nacido en La Habana en 1939. Fue crítico de cine en el periódico Revolución y estuvo vinculado al ICAIC desde su fundación, primero como asistente de dirección y después como realizador de cortometrajes documentales. Su primer largometraje, Desarraigo, recibió el Premio Especial del Jurado en el Festival de San Sebastián de 1965. Dirigió después Papeles son papeles (1966), comedia que forma parte del catálogo de CineCuba. En 1968 dejó Cuba y se instaló en París, donde realizó documentales para la televisión francesa; más tarde se estableció en Miami. Es autor de la novela Ni tiempo para pedir auxilio y del libro de memorias Sin pedir permiso.",
+    awards: ["Premio Especial del Jurado — Festival de San Sebastián, por Desarraigo (1965)"]
+  },
+  {
+    id: "miguel-torres",
+    name: "Miguel Torres",
+    nationality: "Cubano",
+    biography: "Cineasta, crítico y profesor cubano. Empezó a trabajar en el cine en 1962 y en 1965 amplió estudios en Francia e Italia con una beca de la Unesco. Entre 1972 y 1977 dirigió buena parte de las ediciones del Noticiero ICAIC Latinoamericano, del que fue subdirector. Entre sus documentales destacan Introducción a Chile (1972) y Crónica de una infamia (1982), y en el cine de ficción dirigió Una casa colonial (1984), adaptación de la obra teatral de Nicolás Dorr que forma parte del catálogo de CineCuba. En sus últimos años dirigió la productora de documentales Octavio Cortázar de la UNEAC y escribió en Cubadebate.",
+    awards: []
+  },
+  {
+    id: "jorge-fuentes",
+    name: "Jorge Fuentes",
+    nationality: "Cubano",
+    biography: "Director, guionista y escritor cubano nacido en La Habana. Trabajó como periodista en Radio Rebelde antes de llegar en 1971 a los Estudios Cinematográficos y de Televisión de las FAR, donde pasó unos veinte años. Allí dirigió la serie La gran rebelión (1982) y Cabinda (1988), sobre la guerra de Angola, que forma parte del catálogo de CineCuba. Más tarde realizó documentales sobre América Latina, como Volveré y seré millones (2009), sobre Evo Morales, y Ñancahuazú, sobre la guerrilla del Che en Bolivia. Ha sido profesor en la EICTV de San Antonio de los Baños, en la Facultad de Arte de los Medios de Comunicación Audiovisual y en el Instituto Superior de Arte.",
+    awards: []
+  },
+  {
+    id: "patricia-ramos",
+    name: "Patricia Ramos",
+    nationality: "Cubana",
+    biography: "Directora y guionista cubana. Estudió flauta en el Conservatorio Guillermo Tomás, se licenció en la Universidad de La Habana y se graduó como guionista en la Escuela Internacional de Cine y Televisión de San Antonio de los Baños. Dirigió los cortometrajes NaNa (2004) y El patio de mi casa (2007), y el documental Ampárame, sobre música y religiosidad en Cuba. Su primer largometraje, El techo (2016), se presentó en el Festival Internacional del Nuevo Cine Latinoamericano de La Habana y forma parte del catálogo de CineCuba. Después dirigió Una noche con los Rolling Stones.",
+    awards: []
+  },
+  {
+    id: "magda-gonzalez-grau",
+    name: "Magda González Grau",
+    nationality: "Cubana",
+    biography: "Directora, guionista y profesora cubana. Filóloga de formación, estudió en la Facultad de Artes y Letras de la Universidad de La Habana y entró en la televisión cubana en el departamento de subtitulado. Ha desarrollado casi toda su obra en televisión, con telefilmes y series como Calendario, y dirigió durante años la redacción de dramatizados de la Televisión Cubana. También ha sido vicepresidenta de la UNEAC y profesora de la Facultad de Arte de los Medios de Comunicación Audiovisual. Su primer largometraje de ficción, ¿Por qué lloran mis amigas? (2018), se estrenó en el cine Chaplin de La Habana y forma parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "fina-torres",
+    name: "Fina Torres",
+    birthYear: 1951,
+    nationality: "Venezolana",
+    biography: "Directora y guionista venezolana nacida en Caracas en 1951. Trabajó como fotoperiodista, estudió diseño y comunicación social, y en 1974 se trasladó a París para estudiar cine en el IDHEC. Su primer largometraje, Oriana (1985), ganó la Cámara de Oro en el Festival de Cannes. Dirigió después Mecánicas celestes, Woman on Top (2000), presentada en la sección Un Certain Regard de Cannes, y Liz en septiembre (2014). En el catálogo de CineCuba figura Habana Eva (2010), comedia rodada en La Habana.",
+    awards: ["Cámara de Oro — Festival de Cannes, por Oriana (1985)"]
   }
 ];
+
 
 // === FUNCIONES DE BÚSQUEDA ===
 
