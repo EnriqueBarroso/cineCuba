@@ -1011,9 +1011,67 @@ export const directors: Director[] = [
     nationality: "Venezolana",
     biography: "Directora y guionista venezolana nacida en Caracas en 1951. Trabajó como fotoperiodista, estudió diseño y comunicación social, y en 1974 se trasladó a París para estudiar cine en el IDHEC. Su primer largometraje, Oriana (1985), ganó la Cámara de Oro en el Festival de Cannes. Dirigió después Mecánicas celestes, Woman on Top (2000), presentada en la sección Un Certain Regard de Cannes, y Liz en septiembre (2014). En el catálogo de CineCuba figura Habana Eva (2010), comedia rodada en La Habana.",
     awards: ["Cámara de Oro — Festival de Cannes, por Oriana (1985)"]
+  },
+  {
+    id: "abel-ponce",
+    name: "Abel Ponce",
+    nationality: "Cubano",
+    biography: "Director de televisión cubano, considerado uno de los maestros del medio en la isla. Empezó en 1959 como camarógrafo y fue de los fundadores del actual Instituto Cubano de Radio y Televisión; en los años setenta pasó a dirigir programas. Durante catorce años estuvo al frente de Día y Noche, el espacio policíaco de la televisión cubana, y dirigió también Rosas a crédito, Vacaciones peligrosas y Cuando bajen las estrellas. Con José Andrés Torres dirigió las miniseries Su propia guerra (1990) y Su propia guerra 2 (1991), que forman parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "alejandro-moya-iskander",
+    name: "Alejandro Moya (Iskánder)",
+    nationality: "Cubano",
+    biography: "Realizador, guionista y poeta cubano, conocido como Iskánder. Hijo del director de televisión Eduardo Moya, trabajó en televisión y vídeo antes de dar el salto al largometraje. Escribió y dirigió Mañana (2006), una producción de muy bajo presupuesto con apoyo del ICAIC que se presentó en el Festival Internacional del Nuevo Cine Latinoamericano de La Habana de 2006 y forma parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "felix-viscarret",
+    name: "Félix Viscarret",
+    nationality: "Español",
+    biography: "Director y guionista español nacido en Pamplona. Estudió dirección de cine en la William Paterson University de Nueva Jersey y empezó con cortometrajes como Dreamers (1999) y Canciones de invierno (2004). Su primer largometraje, Bajo las estrellas (2007), adaptación de una novela de Fernando Aramburu, ganó la Biznaga de Oro a la mejor película y la Biznaga de Plata a la mejor dirección en el Festival de Málaga. Después dirigió Vientos de La Habana (2016), adaptación de una novela de Leonardo Padura protagonizada por el inspector Mario Conde, que forma parte del catálogo de CineCuba. También ha dirigido la serie Patria (2020) y las películas No mires a los ojos (2022) y Una vida no tan simple (2023).",
+    awards: ["Biznaga de Plata a la Mejor Dirección — Festival de Málaga, por Bajo las estrellas (2007)"]
+  },
+  {
+    id: "benicio-del-toro",
+    name: "Benicio del Toro",
+    birthYear: 1967,
+    nationality: "Puertorriqueño",
+    biography: "Actor y director puertorriqueño nacido en San Juan en 1967. Se dio a conocer con Sospechosos habituales (1995) y ganó el Óscar al mejor actor de reparto por Traffic (2000). Por su interpretación de Ernesto Guevara en Che (2008), de Steven Soderbergh, recibió el premio al mejor actor en el Festival de Cannes. Como director firmó el episodio El Yuma de la película colectiva 7 días en La Habana (2012), presentada en la sección Un Certain Regard de Cannes y que forma parte del catálogo de CineCuba.",
+    awards: ["Óscar al Mejor Actor de Reparto, por Traffic (2001)", "Premio al Mejor Actor — Festival de Cannes, por Che (2008)"]
+  },
+  {
+    id: "carlos-marcovich",
+    name: "Carlos Marcovich",
+    birthYear: 1963,
+    nationality: "Argentino-Mexicano",
+    biography: "Director, director de fotografía y montador nacido en Buenos Aires en 1963 y afincado en México desde 1976, país cuya nacionalidad adoptó. Estudió cine en el Centro Universitario de Estudios Cinematográficos de la UNAM y fue director de fotografía de películas como Ciudad de ciegos (1991) y Desiertos mares. Dirigió videoclips musicales, entre ellos Tonto corazón, de Benny Ibarra, origen de su primer largometraje, el documental ¿Quién diablos es Juliette? (1997), rodado en La Habana y México, que ganó el Ariel a la mejor ópera prima y forma parte del catálogo de CineCuba. Después dirigió Cuatro labios (2006) y La otra familia (2010).",
+    awards: ["Ariel a la Mejor Ópera Prima — Academia Mexicana de Artes y Ciencias Cinematográficas, por ¿Quién diablos es Juliette? (1998)"]
+  },
+  {
+    id: "alberto-lecchi",
+    name: "Alberto Lecchi",
+    birthYear: 1954,
+    nationality: "Argentino",
+    biography: "Director y guionista argentino nacido en 1954. Antes de dirigir trabajó como ayudante de dirección en más de cincuenta películas, con cineastas como Adolfo Aristarain, María Luisa Bemberg, Héctor Olivera y Fernando Ayala. Debutó en el largometraje con Perdido por perdido (1993) y dirigió después El dedo en la llaga (1996), Secretos compartidos (1998), Operación Fangio (1999), Apariencias (2000) y Una estrella y dos cafés (2006), entre otras. En televisión dirigió la serie Epitafios. En el catálogo de CineCuba figura Operación Fangio, sobre el secuestro del piloto Juan Manuel Fangio en La Habana en 1958.",
+    awards: []
+  },
+  {
+    id: "alvaro-curiel",
+    name: "Álvaro Curiel",
+    nationality: "Mexicano",
+    biography: "Director y guionista mexicano. Estudió dirección en el Centro de Capacitación Cinematográfica de Ciudad de México y dramaturgia en el Centro Cultural Ricardo Rojas de Buenos Aires. Tras trabajar como ayudante de dirección y dirigir el cortometraje Si un instante (2003), debutó en el largometraje con Acorazado (2010), comedia sobre un sindicalista veracruzano que intenta llegar en balsa a Florida y acaba en Cuba, que forma parte del catálogo de CineCuba. Ha dirigido además series de televisión y la película Querido Carlos.",
+    awards: []
+  },
+  {
+    id: "laura-cazador",
+    name: "Laura Cazador",
+    nationality: "Suiza",
+    biography: "Directora y guionista suiza nacida en Ginebra, que estudió cine en La Habana. Dirigió Lucía 21 (2013) y, junto a Fernando Pérez, codirigió y coescribió Insumisas (2018), sobre Enriqueta Faber, la cirujana suiza que a comienzos del siglo XIX ejerció en Cuba haciéndose pasar por hombre; la película forma parte del catálogo de CineCuba. Después codirigió con Amanda Cortés Autour du feu (2024), premiada en las Jornadas de Soleura.",
+    awards: []
   }
 ];
-
 
 // === FUNCIONES DE BÚSQUEDA ===
 
