@@ -26,6 +26,9 @@ const NAME_VARIANTS: Record<string, string> = {
   'Rini Cruz': 'Reynaldo Cruz',
   'Rafael Lahera': 'Rafael (Felito) Lahera',
   'Felito Lahera': 'Rafael (Felito) Lahera',
+  'Alberto Pujols': 'Alberto Pujol',
+  'Albertico Pujol': 'Alberto Pujol',
+  'Albertico Pujols': 'Alberto Pujol',
 };
 
 export const actors: Actor[] = [
@@ -83,6 +86,17 @@ export const actors: Actor[] = [
     nationality: 'Cubana',
     biography: '',
     awards: [],
+  },
+  {
+    id: 'alberto-pujol',
+    name: 'Alberto Pujol',
+    birthYear: 1960,
+    nationality: 'Cubano',
+    biography:
+      "Alberto Pujol, conocido como Albertico Pujol, nació el 1 de septiembre de 1960. Empezó a actuar de niño en la televisión cubana. En el cine destacó con Los pájaros tirándole a la escopeta (1984), de Rolando Díaz, por la que recibió la India Catalina en el Festival de Cine de Cartagena, y más tarde con Casa vieja (2010), de Lester Hamlet. En televisión se hizo popular con la serie policíaca Día y noche, en el papel del Tavo, y con Su propia guerra. Vivió varios años en Colombia, donde trabajó en series como El capo y en la telenovela Celia (2015), en la que interpretó al director de La Sonora Matancera. Después se instaló en Miami. También se dedica a la pintura.",
+    awards: [
+      "India Catalina — Festival de Cine de Cartagena, por Los pájaros tirándole a la escopeta",
+    ],
   },
   {
     id: 'alberto-yoel',
@@ -2292,6 +2306,7 @@ export const actors: Actor[] = [
     birthPlace: 'Cienfuegos, Cuba',
     deathYear: 2021,
     nationality: 'Cubano',
+    photo: '/images/actors/pancho-garcia.jpg',
     biography: "Francisco Wilfredo García Castellanos, conocido como Pancho García (Cienfuegos, 4 de octubre de 1943 — La Habana, 16 de diciembre de 2021), fue uno de los actores más importantes del teatro cubano, además de director y autor teatral. Empezó en 1961 en el Grupo Experimental de Aficionados de La Habana y participó en más de cien puestas en escena, más de ochenta de ellas como protagonista, entre ellas Un tranvía llamado deseo, La muerte de un viajante (Willy Loman), El caballero de Olmedo y En el túnel un pájaro, de Paloma Pedrero. Entre 1995 y 2003 formó parte de la Compañía Teatral Hubert de Blanck, y sus actuaciones en Argos Teatro, la compañía de Carlos Celdrán, se recuerdan como legendarias. Escribió y dirigió piezas propias como El primo de La Habana y firmó monólogos como La Legionaria y El Caballero de París. En el cine apareció en Una pelea cubana contra los demonios (1971), de Tomás Gutiérrez Alea, José Martí: el ojo del canario, Vestido de novia y Chamaco, y trabajó también en telenovelas, cuentos y series policiacas de la televisión cubana. Recibió el Premio Nacional de Teatro en 2012 y el Premio Maestro de Juventudes en 2019. Murió en La Habana a los 78 años.",
     awards: [
       "Premio Nacional de Teatro (2012)",
@@ -2692,6 +2707,7 @@ export const actors: Actor[] = [
     birthPlace: 'Pinar del Río, Cuba',
     deathYear: 2023,
     nationality: 'Cubano',
+    photo: '/images/actors/ruben-brena.jpg',
     biography: "Actor cubano nacido en Pinar del Río en 1953 y fallecido en La Habana en 2023. Tuvo una destacada trayectoria en la radio, la televisión, el cine y el teatro, y es recordado sobre todo por sus telenovelas, entre ellas Tierra Brava (1997). En 2019 recibió el Premio ACTUAR por la Obra de la Vida. En el cine participó en títulos como Guantanamera (1995), Lista de espera (2000) y Las noches de Constantinopla (2001).",
     awards: [
       'Premio ACTUAR por la Obra de la Vida (2019)',
@@ -2767,6 +2783,7 @@ export const actors: Actor[] = [
     birthYear: 1947,
     birthPlace: 'Placetas, Villa Clara, Cuba',
     nationality: 'Cubano',
+    photo: '/images/actors/serafin-garcia.jpg',
     biography: "Actor cubano de radio, televisión, teatro y cine, nacido en Placetas en 1947. En 2019 recibió el Premio ACTUAR por la Obra de la Vida. En el cine ha participado en títulos como Derecho de asilo (1993), Lista de espera (2000) y El cuerno de la abundancia (2008).",
     awards: [
       'Premio ACTUAR por la Obra de la Vida (2019)',
@@ -2853,6 +2870,7 @@ export const actors: Actor[] = [
     birthYear: 1952,
     birthPlace: 'Marianao, La Habana, Cuba',
     nationality: 'Cubana',
+    photo: '/images/actors/susana-perez.jpg',
     biography: "Susana Pérez López (Marianao, La Habana, 25 de mayo de 1952) es una de las actrices más reconocidas de la televisión cubana, donde trabajó durante más de dos décadas. Se graduó de la Escuela de Formación de Actores del Instituto Cubano de Radiodifusión en 1971 y empezó en la pantalla en 1972 como locutora y actriz sustituta. Dejó huella en la televisión, el teatro, la radio, los programas infantiles y juveniles, y como conductora. En el cine destacó en Clandestinos (1987), de Fernando Pérez, y en Aunque estés lejos (2003), de Juan Carlos Tabío, y participó también en El otro Francisco y en Perfecto amor equivocado (2004). Vive en Miami desde 2007. En 2016 volvió a La Habana para actuar en el Festival de Teatro con Volver a La Habana, de Raquel Carrió.",
     awards: [],
   },
