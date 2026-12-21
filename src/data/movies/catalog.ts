@@ -1197,25 +1197,27 @@ const movies1980s: Movie[] = [
     poster: posterLosPajaros,
     duration: "90 min",
     genre: ["Comedia", "Romance"],
-    synopsis: "Dos jóvenes enamorados intentan impedir el romance entre el padre de él y la madre de ella. Una comedia clásica cubana que invierte los conflictos generacionales habituales.",
+    synopsis: "Emilito y Magdalena, una pareja de jóvenes, deciden presentarse a sus familias. Pronto descubren que la madre de él, divorciada, y el padre de ella, viudo, también han empezado una relación, y los celos y los prejuicios de cada casa ponen a prueba a las dos parejas.",
     videoUrl: 'https://archive.org/download/los-pajaros-tirandole-a-la-escopeta/Los%20pajaros%20tirandole%20a%20la%20escopeta.mp4',
     trailerUrl: 'https://www.youtube.com/embed/yUUzGFLx7jY',
     awards: [
-      { name: "Festival de Comedia de Peñíscola", year: 1985, category: "Mejor Película" }
+      { name: "Festival Internacional del Nuevo Cine Latinoamericano de La Habana", year: 1984, category: "Tercer premio Coral (compartido con Se permuta)" }
     ],
     cast: [
-      { name: "Luis Alberto García", role: "Carlos" },
-      { name: "Thais Valdés", role: "Ofelia" },
-      { name: "Consuelo Vidal", role: "La madre" },
+      { name: "Reinaldo Miravalles", role: "" },
+      { name: "Consuelo Vidal", role: "" },
       { name: "Alberto Pujol", role: "" },
-      { name: "César Évora", role: "El padre" },
+      { name: "Beatriz Valdés", role: "" },
       { name: "Silvia Planas", role: "" },
       { name: "Néstor Jiménez", role: "" },
       { name: "Filiberto Romero", role: "" },
       { name: "Carlos Gómez", role: "" },
-      { name: "Reinaldo Miravalles", role: "" }
+      { name: "José Blanco", role: "" },
+      { name: "Ana Domínguez", role: "" },
+      { name: "Pedro Fernández", role: "" },
+      { name: "Roberto Viña", role: "" }
     ],
-    notes: "Una de las comedias cubanas más populares de la década."
+    notes: "País: Cuba (producción ICAIC). Guion de Rolando Díaz. Reparto según ENDAC, confirmado en lo principal por FilmAffinity y TheTVDB. Según ENDAC, recibió además en el Festival de Cine de Cartagena (1984) la Catalina de Oro a la mejor película, al mejor guion, al mejor actor (Alberto Pujol) y a la mejor actriz de reparto (Silvia Planas); el premio a la mejor actriz (Consuelo Vidal) en la I Bienal de Cine de Bogotá (1984), y el de mejor película de habla hispana en la Semana de Cine de Autor de Benalmádena (1986). Una de las comedias cubanas más populares de la década."
   },
   {
     id: "se-permuta",
