@@ -197,7 +197,7 @@ const movies1960s: Movie[] = [
       { name: "Idalberto Delgado", role: "Ernesto" },
       { name: "Ana Viña", role: "" },
       { name: "Manuel Pereiro", role: "" },
-      { name: "Max Beltán", role: "" },
+      { name: "Max Beltrán", role: "" },
       { name: "María Pardo", role: "" },
       { name: "Raúl Xiqués", role: "" },
       { name: "Gilda Hernández", role: "" },
@@ -225,7 +225,7 @@ const movies1960s: Movie[] = [
     ],
     cast: [
       { name: 'Sergio Corrieri', role: 'Alberto' },
-      { name: 'Salvador Wood', role: 'Campesino' },
+      { name: 'Salvador Wood', role: '' },
       { name: 'Alberto Morgan', role: '' },
       { name: 'Zilia Rodríguez', role: '' },
       { name: 'Fausto Mirabal', role: '' },
@@ -234,7 +234,7 @@ const movies1960s: Movie[] = [
       { name: 'Bárbara Domínguez', role: '' },
       { name: 'Raquel Revuelta', role: 'Voz de Cuba (narradora)' },
       { name: 'Luz María Collazo', role: '' },
-      { name: 'José Gallardo', role: '' },
+      { name: 'José Gallardo', role: 'Pedro' },
       { name: 'Raúl García', role: '' },
       { name: 'Jean Bouise', role: '' },
     ],
@@ -259,7 +259,7 @@ const movies1960s: Movie[] = [
       { name: "Salvador Wood", role: "El sobrino" },
       { name: "Silvia Planas", role: "La tía" },
       { name: "Manuel Estanillo", role: "El burócrata" },
-      { name: "Gaspar de Santelices", role: "El enterrador" },
+      { name: "Gaspar de Santelices", role: "" },
       { name: "Pedro Pablo Astorga", role: "" },
       { name: "Carlos Gargallo", role: "" },
       { name: "Alicia Bustamante", role: "" },
@@ -288,7 +288,7 @@ const movies1960s: Movie[] = [
       { name: "Adelaida Raymat", role: "Teresa" },
       { name: "Agustín Campos", role: "" },
       { name: "Blanca Contreras", role: "" },
-      { name: "Enrique Santiesteban", role: "Der Feind" }
+      { name: "Enrique Santiesteban", role: "" }
     ],
     notes: "Una de las películas cubanas más populares y divertidas de la década."
   },
@@ -348,7 +348,7 @@ const movies1960s: Movie[] = [
       { name: "Gilda Hernández", role: "" },
       { name: "Yolanda Farr", role: "Laura" },
       { name: "René de la Cruz", role: "El hermano de Elena" },
-      { name: "Ofelia González", role: "Hanna" }
+      { name: "Ofelia González", role: "" }
     ],
     notes: "Basada en la novela homónima de Edmundo Desnoes (1965); guion de Tomás Gutiérrez Alea y Edmundo Desnoes. Producción: ICAIC (Miguel Mendoza). Fotografía: Ramón F. Suárez. Montaje: Nelson Rodríguez. Música: Leo Brouwer. El apartamento de Sergio se rodó en el edificio FOCSA. Copia restaurada presentada en Cannes Classics en 2016. Figura en la lista de mejores películas de la historia de Sight & Sound (2022). Considerada una de las obras maestras del cine latinoamericano. Copia alojada en archive.org con autorización de los titulares de los derechos.",
     backdrop: heroMemorias,
@@ -371,7 +371,10 @@ const movies1960s: Movie[] = [
       { name: "Idalia Anreus", role: "" },
       { name: "Eslinda Núñez", role: "" },
       { name: "Ana Viña", role: "" },
-      { name: "Raúl Pomares", role: "" }
+      { name: "Raúl Pomares", role: "" },
+      { name: "Omar Valdés", role: "" },
+      { name: "Eduardo Moure", role: "" },
+      { name: "Pablo Milanés", role: "" }
     ],
     notes: "Producida por el ICAIC, en blanco y negro y 35 mm, con motivo del centenario de la Guerra de los Diez Años (1868). Guion: Manuel Octavio Gómez, Alfredo L. del Cueto, Jorge Herrera y Julio García Espinosa. Cámara en mano: Jorge Herrera. Música: Leo Brouwer; canciones de Pablo Milanés. Montaje: Nelson Rodríguez. Vestuario: María Elena Molinet. Su estilo, a medio camino entre el noticiario y la cámara en mano, se ha vinculado al Tercer Cine."
   },
@@ -441,6 +444,8 @@ const movies1960s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
+      { name: "Sonia Calero", role: "" },
+      { name: "Tomás Morales", role: "" },
       { name: "Alicia Bustamante", role: "" }
     ],
     notes: "País: Cuba. Producción: ICAIC; productor: Miguel Mendoza. Argumento: Lisandro Otero. Guion: Eduardo Manet y Julio García Espinosa, basado en una idea y en el ballet «El solar» de Alberto Alonso. Fotografía: Ramón F. Suárez. Edición: Nelson Rodríguez. Música: Tony Taño. Sonido: Eugenio Vesa y Germinal Hernández. Con la participación del Conjunto Experimental de Danza. En color. Según ENDAC fue el primer largometraje en color del ICAIC. Otras fuentes dan una duración de 86 a 90 minutos."
