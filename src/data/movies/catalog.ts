@@ -2639,6 +2639,7 @@ const movies2000s: Movie[] = [
       { name: "Enrique Molina", role: "Padre" },
       { name: "Verónica Lynn", role: "Madre" },
       { name: "Elsa Camp", role: "" },
+      { name: "Herón Vega", role: "" },
       { name: "Yipsia Torres", role: "" }
     ],
   },
@@ -2805,7 +2806,9 @@ const movies2000s: Movie[] = [
     cast: [
       { name: "Mirta Ibarra", role: "Mercedes" },
       { name: "Antonio Valero", role: "Alberto" },
-      { name: "Laura de la Uz", role: "Ana" },
+      { name: "Laura Ramos", role: "" },
+      { name: "Bárbaro Marín", role: "" },
+      { name: "Roberto Enríquez", role: "" },
       { name: "Mijail Mulkay", role: "" },
       { name: "Susana Pérez", role: "" }
     ]
