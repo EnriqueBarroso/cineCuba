@@ -4323,7 +4323,7 @@ const movies2010s: Movie[] = [
     addedAt: "2026-11-26",
     title: "El regreso",
     year: 2018,
-    director: ["Blanca Rosa Blanco", "Alberto Luberta"],
+    director: ["Blanca Rosa Blanco", "Alberto Luberta Martínez"],
     poster: posterElRegreso,
     duration: "105 min",
     genre: ["Drama", "Crimen", "Thriller"],

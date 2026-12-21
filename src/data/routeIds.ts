@@ -286,7 +286,7 @@ export const directorIds: string[] = [
   "manuel-estudillo",
   "yosmani-acosta-martinez",
   "blanca-rosa-blanco",
-  "alberto-luberta",
+  "alberto-luberta-martinez",
   "jonal-cosculluela",
   "alfredo-ureta",
 ];

@@ -1104,12 +1104,12 @@ export const directors: Director[] = [
     name: "Blanca Rosa Blanco",
     birthYear: 1972,
     nationality: "Cubana",
-    biography: "Actriz, guionista y directora cubana nacida en 1972. Estudió en la Facultad de Artes Escénicas del Instituto Superior de Arte, donde después fue profesora de actuación. Durante una década fue la mayor Mónica en la serie policíaca Tras la huella, uno de los papeles más populares de la televisión cubana, y trabajó en cine desde Kleines Tropicana, de Daniel Díaz Torres. Debutó como directora con El regreso (2018), que coescribió y codirigió con Alberto Luberta y que también protagoniza; la película forma parte del catálogo de CineCuba. En 2023 presentó el documental Retorno, sobre la emigración entre Cuba y Canarias.",
+    biography: "Actriz, guionista y directora cubana nacida en 1972. Estudió en la Facultad de Artes Escénicas del Instituto Superior de Arte, donde después fue profesora de actuación. Durante una década fue la mayor Mónica en la serie policíaca Tras la huella, uno de los papeles más populares de la televisión cubana, y trabajó en cine desde Kleines Tropicana, de Daniel Díaz Torres. Debutó como directora con El regreso (2018), que coescribió y codirigió con Alberto Luberta Martínez y que también protagoniza; la película forma parte del catálogo de CineCuba. En 2023 presentó el documental Retorno, sobre la emigración entre Cuba y Canarias.",
     awards: []
   },
   {
-    id: "alberto-luberta",
-    name: "Alberto Luberta",
+    id: "alberto-luberta-martinez",
+    name: "Alberto Luberta Martínez",
     nationality: "Cubano",
     biography: "Director y guionista cubano de televisión, conocido como Albertico Luberta. Ha dirigido series como Lucha contra bandidos y El derecho de soñar, y codirigió la telenovela Ojo de agua (2025). Con Blanca Rosa Blanco escribió y dirigió El regreso (2018), policíaco ambientado en Matanzas que forma parte del catálogo de CineCuba.",
     awards: []

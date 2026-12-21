@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/director/alberto-luberta",
+      "destination": "/director/alberto-luberta-martinez",
+      "statusCode": 301
+    },
+    {
       "source": "/pelicula/hello-heminguey",
       "destination": "/pelicula/hello-hemingway",
       "statusCode": 301
