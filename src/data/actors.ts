@@ -26,6 +26,9 @@ const NAME_VARIANTS: Record<string, string> = {
   'Rini Cruz': 'Reynaldo Cruz',
   'Rafael Lahera': 'Rafael (Felito) Lahera',
   'Felito Lahera': 'Rafael (Felito) Lahera',
+  'Alberto Pujols': 'Alberto Pujol',
+  'Albertico Pujol': 'Alberto Pujol',
+  'Albertico Pujols': 'Alberto Pujol',
 };
 
 export const actors: Actor[] = [
@@ -83,6 +86,17 @@ export const actors: Actor[] = [
     nationality: 'Cubana',
     biography: '',
     awards: [],
+  },
+  {
+    id: 'alberto-pujol',
+    name: 'Alberto Pujol',
+    birthYear: 1960,
+    nationality: 'Cubano',
+    biography:
+      "Alberto Pujol, conocido como Albertico Pujol, nació el 1 de septiembre de 1960. Empezó a actuar de niño en la televisión cubana. En el cine destacó con Los pájaros tirándole a la escopeta (1984), de Rolando Díaz, por la que recibió la India Catalina en el Festival de Cine de Cartagena, y más tarde con Casa vieja (2010), de Lester Hamlet. En televisión se hizo popular con la serie policíaca Día y noche, en el papel del Tavo, y con Su propia guerra. Vivió varios años en Colombia, donde trabajó en series como El capo y en la telenovela Celia (2015), en la que interpretó al director de La Sonora Matancera. Después se instaló en Miami. También se dedica a la pintura.",
+    awards: [
+      "India Catalina — Festival de Cine de Cartagena, por Los pájaros tirándole a la escopeta",
+    ],
   },
   {
     id: 'alberto-yoel',
