@@ -2826,8 +2826,8 @@ const movies2000s: Movie[] = [
       { name: "Festival de Montreal", year: 2004, category: "Mejor Ópera Prima" }
     ],
     cast: [
-      { name: "Georbis Martínez", role: "Actor" },
-      { name: "Verónica Lynn", role: "Actriz" }
+      { name: "Georbis Martínez", role: "" },
+      { name: "Verónica Lynn", role: "" }
     ]
   },
   {
@@ -2847,7 +2847,11 @@ const movies2000s: Movie[] = [
     ],
     cast: [
       { name: "Luis Alberto García (hijo)", role: "Julio" },
-      { name: "Susana Pérez", role: "Esposa" }
+      { name: "Beatriz Valdés", role: "" },
+      { name: "Susana Pérez", role: "" },
+      { name: "Sancho Gracia", role: "" },
+      { name: "Sheila Roche", role: "" },
+      { name: "Mónica Alonso", role: "" }
     ]
   },
   {
@@ -2864,7 +2868,10 @@ const movies2000s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
-      { name: "Eslinda Núñez", role: "Actriz" }
+      { name: "Eslinda Núñez", role: "" },
+      { name: "Goya Toledo", role: "" },
+      { name: "Teherán Aguilar", role: "" },
+      { name: "Manolín Álvarez", role: "" }
     ]
   },
   {
@@ -2931,7 +2938,13 @@ const movies2000s: Movie[] = [
       { name: "Festival de Cine Latino de Nueva York", year: 2005, category: "Mejor Película" }
     ],
     cast: [
-      { name: "Alexis Valdés", role: "Actor" }
+      { name: "Alexis Valdés", role: "" },
+      { name: "Claudia Rojas", role: "" },
+      { name: "Jorge Herrera", role: "" },
+      { name: "Sergio Lucas", role: "" },
+      { name: "Enrique Molina", role: "" },
+      { name: "Daisy Granados", role: "" },
+      { name: "Joel Guillén", role: "" }
     ]
   },
   {
@@ -3083,7 +3096,7 @@ const movies2000s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
-      { name: "Ana Polvorosa", role: "Actriz" },
+      { name: "Ana Polvorosa", role: "" },
       { name: "Ana de Armas", role: "" }
     ]
   },
