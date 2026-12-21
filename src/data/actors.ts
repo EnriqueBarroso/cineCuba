@@ -919,6 +919,7 @@ export const actors: Actor[] = [
     id: 'eman-xor-ona',
     name: 'Eman Xor Oña',
     nationality: 'Cubano',
+    photo: '/images/actors/eman-xor-ona.jpg',
     biography:
       "Eman Xor Oña se crió en el barrio de Los Quemados, en Marianao (La Habana). En la televisión cubana trabajó en las telenovelas Las huérfanas de la Obrapía (2000), La cara oculta de la luna (2005) y Bajo el mismo sol (2011). En el cine ha intervenido en una decena de películas, entre ellas Frutas en el café (2005), Malas temporadas (2005), Los dioses rotos (2008), Ciudad en rojo, La mirada (2010) y AM-PM (2023). En 2016 actuó en la producción de la ópera Carmen del Théâtre du Châtelet de París, su primera experiencia en el teatro musical.",
     awards: [],
@@ -1759,6 +1760,7 @@ export const actors: Actor[] = [
     id: 'lili-renteria',
     name: 'Lili Rentería',
     nationality: 'Cubana',
+    photo: '/images/actors/lili-renteria.jpg',
     biography:
       "Lili Rentería debutó en el cine en Los sobrevivientes, de Tomás Gutiérrez Alea, y se graduó en la Escuela Nacional de Arte en 1982. Durante años presentó el programa Para bailar en la televisión cubana, y en el cine trabajó en Tiempo de amar (1983), Una casa colonial (1984) y Amor en campo minado (1987). En el teatro formó parte durante seis años de Teatro Irrumpe, el grupo de Roberto Blanco, y actuó en El rey Lear con Carlos Díaz. En 1991 salió de Cuba para dar talleres de teatro en Venezuela, donde también hizo telenovelas, y después vivió en Argentina antes de instalarse en Miami. Allí fundó la compañía Teatro Abanico y fue cofundadora de la escuela Arts & Minds Center. Tras nueve años sin poder entrar en Cuba, volvió a un escenario de La Habana en 2013 con Ana en el trópico, de Nilo Cruz, dirigida por Carlos Díaz con Teatro El Público.",
     awards: [],
@@ -2062,6 +2064,7 @@ export const actors: Actor[] = [
     birthPlace: 'La Habana, Cuba',
     deathYear: 2025,
     nationality: 'Cubana',
+    photo: '/images/actors/miriam-learra.jpg',
     biography:
       "Miriam Obdulia Learra Roig nació en La Habana el 19 de noviembre de 1936. En 1962 entró en el taller de actuación de Julio Matos y poco después obtuvo una beca para estudiar actuación y dirección en la DAMU de Praga, donde se graduó en 1966. Ese año ingresó en Teatro Estudio, grupo que dirigió entre 1993 y 1995, y desde los años noventa trabajó con la Compañía Hubert de Blanck. Entre sus montajes figuran La ronda, Doña Rosita la soltera, Bodas de sangre, Galileo Galilei y Don Gil de las calzas verdes. Fue profesora de la Escuela Nacional de Arte y presidió la sección de teatro de la Asociación de Artes Escénicas de la UNEAC. En el cine trabajó en Un día de noviembre (1972), de Humberto Solás, El brigadista (1977), Aquella larga noche (1979), Mambí (1998) y Esther en alguna parte (2013). En televisión intervino en La séptima familia, Las honradas, El año que viene, Entre mamparas y Tierra brava. Murió en La Habana en octubre de 2025, a los 88 años.",
     awards: [
@@ -2240,6 +2243,7 @@ export const actors: Actor[] = [
     name: 'Orlando Casín',
     deathYear: 2019,
     nationality: 'Cubano',
+    photo: '/images/actors/orlando-casin.jpg',
     biography:
       "Orlando Casín trabajó en la televisión, el teatro y el cine cubanos entre 1967 y 1991, y en 1979 se licenció en Historia del Arte por la Universidad de La Habana. Fue un rostro habitual de la televisión de los años setenta y ochenta, con títulos como la serie de aventuras Hermanos y la telenovela La séptima familia, y participó en más de quince películas, entre ellas Tiempo de amar (1983), De tal Pedro, tal astilla (1985) y Plácido (1986). A comienzos de los noventa se trasladó a Venezuela, donde trabajó para Venevisión en nueve telenovelas, y en 1997 se instaló en Miami. Allí intervino en telenovelas como Aguamarina, La mujer de mi vida, Enamorada y La revancha, colaboró con Radio Martí y actuó en el Teatro Trail. Murió en Miami el 28 de abril de 2019, a los 71 años, a causa de un cáncer.",
     awards: [],
@@ -2395,6 +2399,7 @@ export const actors: Actor[] = [
     id: 'rafael-lahera',
     name: 'Rafael (Felito) Lahera',
     nationality: 'Cubano',
+    photo: '/images/actors/rafael-lahera.jpg',
     biography:
       "Rafael (Felito) Lahera empezó en el movimiento de aficionados como figurante y doble, y pasó por el Ejército Juvenil del Trabajo, donde obtuvo un premio de actuación. En la televisión debutó en el espacio Aventuras y después trabajó en el Teatro de Arte Popular y en el teatro profesional con Eugenio Hernández Espinosa. Formó parte de grupos como Anaquillé, Teatro Caribeño y Teatro El Público, con el que hizo La gaviota, Así es si así os parece y Réquiem por Yarini. En la televisión interpretó a Yassel en la telenovela La cara oculta de la luna. En el cine dio vida a Santos en Barrio Cuba (2005), de Humberto Solás, al capitán Mayito en Kangamba (2008) y a Carlos Manuel de Céspedes en El Mayor (2020), y trabajó también en Boleto al paraíso, El regreso (2018) y Agosto, de Armando Capó. Tras unos cuatro años en Colombia se instaló en Miami, donde sigue trabajando en series de televisión y en el teatro.",
     awards: [],
@@ -3034,6 +3039,7 @@ export const actors: Actor[] = [
     name: 'Yadier Fernández',
     birthPlace: 'El Cerro, La Habana, Cuba',
     nationality: 'Cubano',
+    photo: '/images/actors/yadier-fernandez.jpg',
     biography:
       "Yadier Fernández nació en el municipio del Cerro, en La Habana. Sin formación académica, aprendió el oficio junto a actores veteranos como Reinaldo Miravalles, Albertico Pujol y Luis Alberto García, y se dio a conocer en la televisión con el personaje de Lino en la telenovela Oh, La Habana. Trabajó también en el teleplay Aficionada a la fotografía y en las series Coco verde y Deporte y amor. En el cine Pavel Giroud lo eligió para Omertá (2008) tras verlo en televisión, e interpretó a Esteban en Casa vieja (2010), de Lester Hamlet. Protagonizó El regreso (2018), dirigida por Blanca Rosa Blanco y Alberto Luberta, y participó en Buscando a Casal, de Jorge Luis Sánchez. Ha trabajado también en España.",
     awards: [],
