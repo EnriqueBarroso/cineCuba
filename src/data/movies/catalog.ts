@@ -3923,7 +3923,7 @@ const movies2010s: Movie[] = [
   videoUrl: "https://archive.org/download/boccaccerias-habaneras-2014/Boccaccerias%20Habaneras%20(2014).mp4",
   cast: [
     { name: "Daniel Amat", role: "Escritor" },
-    { name: "Jorge Perugorría", role: "Actor" }
+    { name: "Jorge Perugorría", role: "" }
   ]
 },
 {
@@ -3989,8 +3989,12 @@ const movies2010s: Movie[] = [
   poster: posterOmega3,
   videoUrl: "https://archive.org/download/fatima-cubana-2014/Omega%203%20(Eduardo%20del%20Llano%2C%202014).mp4",
   cast: [
-    { name: "Carlos Gonzalvo", role: "Oficial" },
-    { name: "Dailenys Fuentes", role: "Soldado" }
+    { name: "Carlos Gonzalvo", role: "" },
+    { name: "Dailenys Fuentes", role: "" },
+    { name: "Héctor Noas", role: "" },
+    { name: "Omar Franco", role: "" },
+    { name: "Edith Massola", role: "" },
+    { name: "Carlos Massola", role: "" }
   ]
 },
 {
