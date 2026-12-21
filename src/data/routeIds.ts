@@ -193,6 +193,7 @@ export const movieIds: string[] = [
   "por-que-lloran-mis-amigas-2018",
   "el-mundo-de-nelsito-2022",
   "el-mayor-2020",
+  "bajo-presion-1989",
 ];
 
 export const directorIds: string[] = [

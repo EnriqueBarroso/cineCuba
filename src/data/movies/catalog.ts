@@ -13,7 +13,7 @@ import {
   // 70s
   posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
   // 80s
-  posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio, posterVinci, posterCumbite, posterOmerta, posterElOtroFrancisco, posterAcorazado, posterManana, posterUnDiaDeNoviembre,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
+  posterBajoPresion, posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio, posterVinci, posterCumbite, posterOmerta, posterElOtroFrancisco, posterAcorazado, posterManana, posterUnDiaDeNoviembre,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
   posterDerechoDeAsilo, posterReinaYRey, posterMambi, posterAdorablesMentiras, posterMariaAntonia, posterCaravana, posterAlicia, posterFresa, posterMadagascar, posterElefanteBicicleta, posterGuantanamera, posterAzucarAmarga, posterBambola, posterAmorVertical, posterZafiros, posterLaVidaEsSilbar, posterAmanda, posterKleinesTropicana, posterHelloHemingway, posterParaisoEstrellas, posterQuieremeYVeras, posterGuardafronteras, posterElBautizo,
   // 2000s
@@ -1750,6 +1750,32 @@ const movies1980s: Movie[] = [
       { name: "René de la Cruz", role: "Evaristo Encarnación" }
     ],
     notes: "País: Cuba. Producción: ICAIC en colaboración con los Estudios Cinematográficos y de Televisión de las FAR. Producción ejecutiva: Santiago Llapur. Fotografía: Julio Simoneau. Montaje: Roberto Bravo. Sonido: Germinal Hernández. Asesoramiento histórico: Eusebio Leal (Comisión de Historia de las FAR). Otras fuentes dan una duración de 105 y 111 minutos."
+  },
+  {
+    id: "bajo-presion-1989",
+    addedAt: "2026-12-20",
+    title: "Bajo presión",
+    year: 1989,
+    director: "Víctor Casaus",
+    poster: posterBajoPresion,
+    duration: "102 min",
+    genre: ["Drama"],
+    synopsis: "Marcelino, un obrero veterano, resulta herido en un accidente laboral en el que muere un compañero. Durante la recuperación empieza a preguntarse cuánto de su vida familiar ha sacrificado por el trabajo y si debe seguir en la fábrica.",
+    videoUrl: "https://archive.org/download/bajo-presion-pelicula-210-ano-1989.-rene-de-la-cruz-isabel-moreno-jose-antonio-rodriguez/Bajo%20Presi%C3%B3n%2C%20Pel%C3%ADcula%20%23210%20A%C3%B1o%201989.%20Ren%C3%A9%20de%20la%20Cruz%2C%20Isabel%20Moreno%2C%20Jos%C3%A9%20Antonio%20Rodr%C3%ADguez.mp4",
+    trailerUrl: "",
+    awards: [
+      { name: "Festival de Cine de Cartagena", year: 1990, category: "Catalina de Oro a la mejor actuación masculina (René de la Cruz)" },
+      { name: "Festival de Cine de los Países No Alineados y en Vías de Desarrollo (Pionyang)", year: 1990, category: "Tercer premio" }
+    ],
+    cast: [
+      { name: "René de la Cruz", role: "Marcelino" },
+      { name: "Isabel Moreno", role: "" },
+      { name: "José Antonio Rodríguez", role: "" },
+      { name: "Broselianda Hernández", role: "Vivian" },
+      { name: "Orlando Casín", role: "" },
+      { name: "Alberto Pujols", role: "" }
+    ],
+    notes: "País: Cuba (producción ICAIC). Guion de Reinaldo Montero a partir de la obra teatral «Accidente», de Roberto Orihuela. Fotografía de Adriano Moreno, edición de Gladys Cambre, sonido de Ricardo Istueta, producción de José Ramón Pérez. Las fuentes (ENDAC, FilmAffinity) dan 100 min; la copia de archive.org dura unos 102 min. Datos de ENDAC y FilmAffinity."
   },
 ];
 
