@@ -3675,9 +3675,9 @@ const movies2010s: Movie[] = [
   poster: posterAfinidades,
   videoUrl: "https://archive.org/download/los-dioses-rotos_202601/Afinidades.mp4",
   cast: [
-    { name: "Jorge Perugorría", role: "Actor/Director" },
-    { name: "Vladimir Cruz", role: "Actor/Director" },
-    { name: "Cuca Escribano", role: "Actriz" }
+    { name: "Jorge Perugorría", role: "" },
+    { name: "Vladimir Cruz", role: "" },
+    { name: "Cuca Escribano", role: "" }
   ]
 },
 {
@@ -3730,8 +3730,12 @@ const movies2010s: Movie[] = [
   poster: posterChamaco,
   videoUrl: "https://archive.org/download/los-dioses-rotos_202601/Chamaco.mp4",
   cast: [
-    { name: "Pancho García", role: "Padre" },
-    { name: "Caleb Casas", role: "Hijo" }
+    { name: "Pancho García", role: "" },
+    { name: "Caleb Casas", role: "" },
+    { name: "Fidel Betancourt", role: "" },
+    { name: "Aramís Delgado", role: "" },
+    { name: "Laura Ramos", role: "" },
+    { name: "Alina Rodríguez", role: "" }
   ]
 },
 {
@@ -3764,7 +3768,10 @@ const movies2010s: Movie[] = [
   videoUrl: "https://archive.org/download/Lisanka/Lisanka.mp4",
   cast: [
     { name: "Miriel Cejas", role: "Lisanka" },
-    { name: "Carlos Enrique Almirante", role: "Pretendiente" }
+    { name: "Carlos Enrique Almirante", role: "" },
+    { name: "Rafael Ernesto Hernández", role: "" },
+    { name: "Blanca Rosa Blanco", role: "" },
+    { name: "Enrique Molina", role: "" }
   ]
 },
 {
@@ -3779,7 +3786,7 @@ const movies2010s: Movie[] = [
   poster: posterExtravios,
   videoUrl: "https://archive.org/download/Lisanka/Extravios.mp4",
   cast: [
-    { name: "Laura de la Uz", role: "Actriz" },
+    { name: "Laura de la Uz", role: "" },
     { name: "Héctor Noas", role: "Escritor" }
   ]
 },
@@ -3811,8 +3818,8 @@ const movies2010s: Movie[] = [
   poster: posterSumbe,
   videoUrl: "https://archive.org/download/Lisanka/Sumbe.mp4",
   cast: [
-    { name: "Fernando Hechavarría", role: "Protagonista" },
-    { name: "Jorge Martínez", role: "Protagonista" }
+    { name: "Fernando Hechavarría", role: "" },
+    { name: "Jorge Martínez", role: "" }
   ]
 },
 {
@@ -3827,8 +3834,8 @@ const movies2010s: Movie[] = [
   poster: posterPenumbras,
   videoUrl: "https://archive.org/download/fatima-cubana-2014/PENUMBRA.mp4",  
   cast: [
-    { name: "Omar Franco", role: "Actor" },
-    { name: "Tomás Cao", role: "Actor" }
+    { name: "Omar Franco", role: "" },
+    { name: "Tomás Cao", role: "" }
   ]
 },
 {
