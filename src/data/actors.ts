@@ -24,6 +24,8 @@ const NAME_VARIANTS: Record<string, string> = {
   'Ana Viñas': 'Ana Viña',
   'Reinaldo Cruz': 'Reynaldo Cruz',
   'Rini Cruz': 'Reynaldo Cruz',
+  'Rafael Lahera': 'Rafael (Felito) Lahera',
+  'Felito Lahera': 'Rafael (Felito) Lahera',
 };
 
 export const actors: Actor[] = [
@@ -2391,10 +2393,10 @@ export const actors: Actor[] = [
   },
   {
     id: 'rafael-lahera',
-    name: 'Rafael Lahera',
+    name: 'Rafael (Felito) Lahera',
     nationality: 'Cubano',
     biography:
-      "Rafael Lahera, conocido como Felito Lahera, empezó en el movimiento de aficionados como figurante y doble, y pasó por el Ejército Juvenil del Trabajo, donde obtuvo un premio de actuación. En la televisión debutó en el espacio Aventuras y después trabajó en el Teatro de Arte Popular y en el teatro profesional con Eugenio Hernández Espinosa. Formó parte de grupos como Anaquillé, Teatro Caribeño y Teatro El Público, con el que hizo La gaviota, Así es si así os parece y Réquiem por Yarini. En la televisión interpretó a Yassel en la telenovela La cara oculta de la luna. En el cine dio vida a Santos en Barrio Cuba (2005), de Humberto Solás, al capitán Mayito en Kangamba (2008) y a Carlos Manuel de Céspedes en El Mayor (2020), y trabajó también en Boleto al paraíso, El regreso (2018) y Agosto, de Armando Capó. Tras unos cuatro años en Colombia se instaló en Miami, donde sigue trabajando en series de televisión y en el teatro.",
+      "Rafael (Felito) Lahera empezó en el movimiento de aficionados como figurante y doble, y pasó por el Ejército Juvenil del Trabajo, donde obtuvo un premio de actuación. En la televisión debutó en el espacio Aventuras y después trabajó en el Teatro de Arte Popular y en el teatro profesional con Eugenio Hernández Espinosa. Formó parte de grupos como Anaquillé, Teatro Caribeño y Teatro El Público, con el que hizo La gaviota, Así es si así os parece y Réquiem por Yarini. En la televisión interpretó a Yassel en la telenovela La cara oculta de la luna. En el cine dio vida a Santos en Barrio Cuba (2005), de Humberto Solás, al capitán Mayito en Kangamba (2008) y a Carlos Manuel de Céspedes en El Mayor (2020), y trabajó también en Boleto al paraíso, El regreso (2018) y Agosto, de Armando Capó. Tras unos cuatro años en Colombia se instaló en Miami, donde sigue trabajando en series de televisión y en el teatro.",
     awards: [],
   },
   {
