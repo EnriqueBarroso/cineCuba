@@ -967,6 +967,168 @@ export const directors: Director[] = [
     nationality: "Irlandés",
     biography: "Director irlandés nacido en Dublín en 1964. Empezó con documentales de naturaleza y firmó después Ailsa (1994), I Went Down (1997), Viva (2015) y Rosie (2018). Viva, ambientada en La Habana, forma parte del catálogo de CineCuba.",
     awards: ["Premio al Mejor Nuevo Director — Festival de San Sebastián, por I Went Down (1997)", "IFTA a la Mejor Dirección, por Rosie (2020)"]
+  },
+  {
+    id: "fausto-canel",
+    name: "Fausto Canel",
+    birthYear: 1939,
+    nationality: "Cubano",
+    biography: "Director y escritor cubano nacido en La Habana en 1939. Fue crítico de cine en el periódico Revolución y estuvo vinculado al ICAIC desde su fundación, primero como asistente de dirección y después como realizador de cortometrajes documentales. Su primer largometraje, Desarraigo, recibió el Premio Especial del Jurado en el Festival de San Sebastián de 1965. Dirigió después Papeles son papeles (1966), comedia que forma parte del catálogo de CineCuba. En 1968 dejó Cuba y se instaló en París, donde realizó documentales para la televisión francesa; más tarde se estableció en Miami. Es autor de la novela Ni tiempo para pedir auxilio y del libro de memorias Sin pedir permiso.",
+    awards: ["Premio Especial del Jurado — Festival de San Sebastián, por Desarraigo (1965)"]
+  },
+  {
+    id: "miguel-torres",
+    name: "Miguel Torres",
+    nationality: "Cubano",
+    biography: "Cineasta, crítico y profesor cubano. Empezó a trabajar en el cine en 1962 y en 1965 amplió estudios en Francia e Italia con una beca de la Unesco. Entre 1972 y 1977 dirigió buena parte de las ediciones del Noticiero ICAIC Latinoamericano, del que fue subdirector. Entre sus documentales destacan Introducción a Chile (1972) y Crónica de una infamia (1982), y en el cine de ficción dirigió Una casa colonial (1984), adaptación de la obra teatral de Nicolás Dorr que forma parte del catálogo de CineCuba. En sus últimos años dirigió la productora de documentales Octavio Cortázar de la UNEAC y escribió en Cubadebate.",
+    awards: []
+  },
+  {
+    id: "jorge-fuentes",
+    name: "Jorge Fuentes",
+    nationality: "Cubano",
+    biography: "Director, guionista y escritor cubano nacido en La Habana. Trabajó como periodista en Radio Rebelde antes de llegar en 1971 a los Estudios Cinematográficos y de Televisión de las FAR, donde pasó unos veinte años. Allí dirigió la serie La gran rebelión (1982) y Cabinda (1988), sobre la guerra de Angola, que forma parte del catálogo de CineCuba. Más tarde realizó documentales sobre América Latina, como Volveré y seré millones (2009), sobre Evo Morales, y Ñancahuazú, sobre la guerrilla del Che en Bolivia. Ha sido profesor en la EICTV de San Antonio de los Baños, en la Facultad de Arte de los Medios de Comunicación Audiovisual y en el Instituto Superior de Arte.",
+    awards: []
+  },
+  {
+    id: "patricia-ramos",
+    name: "Patricia Ramos",
+    nationality: "Cubana",
+    biography: "Directora y guionista cubana. Estudió flauta en el Conservatorio Guillermo Tomás, se licenció en la Universidad de La Habana y se graduó como guionista en la Escuela Internacional de Cine y Televisión de San Antonio de los Baños. Dirigió los cortometrajes NaNa (2004) y El patio de mi casa (2007), y el documental Ampárame, sobre música y religiosidad en Cuba. Su primer largometraje, El techo (2016), se presentó en el Festival Internacional del Nuevo Cine Latinoamericano de La Habana y forma parte del catálogo de CineCuba. Después dirigió Una noche con los Rolling Stones.",
+    awards: []
+  },
+  {
+    id: "magda-gonzalez-grau",
+    name: "Magda González Grau",
+    nationality: "Cubana",
+    biography: "Directora, guionista y profesora cubana. Filóloga de formación, estudió en la Facultad de Artes y Letras de la Universidad de La Habana y entró en la televisión cubana en el departamento de subtitulado. Ha desarrollado casi toda su obra en televisión, con telefilmes y series como Calendario, y dirigió durante años la redacción de dramatizados de la Televisión Cubana. También ha sido vicepresidenta de la UNEAC y profesora de la Facultad de Arte de los Medios de Comunicación Audiovisual. Su primer largometraje de ficción, ¿Por qué lloran mis amigas? (2018), se estrenó en el cine Chaplin de La Habana y forma parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "fina-torres",
+    name: "Fina Torres",
+    birthYear: 1951,
+    nationality: "Venezolana",
+    biography: "Directora y guionista venezolana nacida en Caracas en 1951. Trabajó como fotoperiodista, estudió diseño y comunicación social, y en 1974 se trasladó a París para estudiar cine en el IDHEC. Su primer largometraje, Oriana (1985), ganó la Cámara de Oro en el Festival de Cannes. Dirigió después Mecánicas celestes, Woman on Top (2000), presentada en la sección Un Certain Regard de Cannes, y Liz en septiembre (2014). En el catálogo de CineCuba figura Habana Eva (2010), comedia rodada en La Habana.",
+    awards: ["Cámara de Oro — Festival de Cannes, por Oriana (1985)"]
+  },
+  {
+    id: "abel-ponce",
+    name: "Abel Ponce",
+    nationality: "Cubano",
+    biography: "Director de televisión cubano, considerado uno de los maestros del medio en la isla. Empezó en 1959 como camarógrafo y fue de los fundadores del actual Instituto Cubano de Radio y Televisión; en los años setenta pasó a dirigir programas. Durante catorce años estuvo al frente de Día y Noche, el espacio policíaco de la televisión cubana, y dirigió también Rosas a crédito, Vacaciones peligrosas y Cuando bajen las estrellas. Con José Andrés Torres dirigió las miniseries Su propia guerra (1990) y Su propia guerra 2 (1991), que forman parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "alejandro-moya-iskander",
+    name: "Alejandro Moya (Iskánder)",
+    nationality: "Cubano",
+    biography: "Realizador, guionista y poeta cubano, conocido como Iskánder. Hijo del director de televisión Eduardo Moya, trabajó en televisión y vídeo antes de dar el salto al largometraje. Escribió y dirigió Mañana (2006), una producción de muy bajo presupuesto con apoyo del ICAIC que se presentó en el Festival Internacional del Nuevo Cine Latinoamericano de La Habana de 2006 y forma parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "felix-viscarret",
+    name: "Félix Viscarret",
+    nationality: "Español",
+    biography: "Director y guionista español nacido en Pamplona. Estudió dirección de cine en la William Paterson University de Nueva Jersey y empezó con cortometrajes como Dreamers (1999) y Canciones de invierno (2004). Su primer largometraje, Bajo las estrellas (2007), adaptación de una novela de Fernando Aramburu, ganó la Biznaga de Oro a la mejor película y la Biznaga de Plata a la mejor dirección en el Festival de Málaga. Después dirigió Vientos de La Habana (2016), adaptación de una novela de Leonardo Padura protagonizada por el inspector Mario Conde, que forma parte del catálogo de CineCuba. También ha dirigido la serie Patria (2020) y las películas No mires a los ojos (2022) y Una vida no tan simple (2023).",
+    awards: ["Biznaga de Plata a la Mejor Dirección — Festival de Málaga, por Bajo las estrellas (2007)"]
+  },
+  {
+    id: "benicio-del-toro",
+    name: "Benicio del Toro",
+    birthYear: 1967,
+    nationality: "Puertorriqueño",
+    biography: "Actor y director puertorriqueño nacido en San Juan en 1967. Se dio a conocer con Sospechosos habituales (1995) y ganó el Óscar al mejor actor de reparto por Traffic (2000). Por su interpretación de Ernesto Guevara en Che (2008), de Steven Soderbergh, recibió el premio al mejor actor en el Festival de Cannes. Como director firmó el episodio El Yuma de la película colectiva 7 días en La Habana (2012), presentada en la sección Un Certain Regard de Cannes y que forma parte del catálogo de CineCuba.",
+    awards: ["Óscar al Mejor Actor de Reparto, por Traffic (2001)", "Premio al Mejor Actor — Festival de Cannes, por Che (2008)"]
+  },
+  {
+    id: "carlos-marcovich",
+    name: "Carlos Marcovich",
+    birthYear: 1963,
+    nationality: "Argentino-Mexicano",
+    biography: "Director, director de fotografía y montador nacido en Buenos Aires en 1963 y afincado en México desde 1976, país cuya nacionalidad adoptó. Estudió cine en el Centro Universitario de Estudios Cinematográficos de la UNAM y fue director de fotografía de películas como Ciudad de ciegos (1991) y Desiertos mares. Dirigió videoclips musicales, entre ellos Tonto corazón, de Benny Ibarra, origen de su primer largometraje, el documental ¿Quién diablos es Juliette? (1997), rodado en La Habana y México, que ganó el Ariel a la mejor ópera prima y forma parte del catálogo de CineCuba. Después dirigió Cuatro labios (2006) y La otra familia (2010).",
+    awards: ["Ariel a la Mejor Ópera Prima — Academia Mexicana de Artes y Ciencias Cinematográficas, por ¿Quién diablos es Juliette? (1998)"]
+  },
+  {
+    id: "alberto-lecchi",
+    name: "Alberto Lecchi",
+    birthYear: 1954,
+    nationality: "Argentino",
+    biography: "Director y guionista argentino nacido en 1954. Antes de dirigir trabajó como ayudante de dirección en más de cincuenta películas, con cineastas como Adolfo Aristarain, María Luisa Bemberg, Héctor Olivera y Fernando Ayala. Debutó en el largometraje con Perdido por perdido (1993) y dirigió después El dedo en la llaga (1996), Secretos compartidos (1998), Operación Fangio (1999), Apariencias (2000) y Una estrella y dos cafés (2006), entre otras. En televisión dirigió la serie Epitafios. En el catálogo de CineCuba figura Operación Fangio, sobre el secuestro del piloto Juan Manuel Fangio en La Habana en 1958.",
+    awards: []
+  },
+  {
+    id: "alvaro-curiel",
+    name: "Álvaro Curiel",
+    nationality: "Mexicano",
+    biography: "Director y guionista mexicano. Estudió dirección en el Centro de Capacitación Cinematográfica de Ciudad de México y dramaturgia en el Centro Cultural Ricardo Rojas de Buenos Aires. Tras trabajar como ayudante de dirección y dirigir el cortometraje Si un instante (2003), debutó en el largometraje con Acorazado (2010), comedia sobre un sindicalista veracruzano que intenta llegar en balsa a Florida y acaba en Cuba, que forma parte del catálogo de CineCuba. Ha dirigido además series de televisión y la película Querido Carlos.",
+    awards: []
+  },
+  {
+    id: "laura-cazador",
+    name: "Laura Cazador",
+    nationality: "Suiza",
+    biography: "Directora y guionista suiza nacida en Ginebra, que estudió cine en La Habana. Dirigió Lucía 21 (2013) y, junto a Fernando Pérez, codirigió y coescribió Insumisas (2018), sobre Enriqueta Faber, la cirujana suiza que a comienzos del siglo XIX ejerció en Cuba haciéndose pasar por hombre; la película forma parte del catálogo de CineCuba. Después codirigió con Amanda Cortés Autour du feu (2024), premiada en las Jornadas de Soleura.",
+    awards: []
+  },
+  {
+    id: "luis-oliveros",
+    name: "Luis Oliveros",
+    nationality: "Español",
+    biography: "Director y guionista español. Debutó en el largometraje con Pata negra (2001), coproducción entre España y Cuba que coescribió con José María Sacristán y Manuel Pérez, sobre un empresario enviado a la isla para montar una granja de cerdos que acaba atrapado en un mundo de violencia y narcotráfico; la película forma parte del catálogo de CineCuba. Años después dirigió El jugador de ajedrez (2017) y La barrera (2020).",
+    awards: []
+  },
+  {
+    id: "francisco-rodriguez",
+    name: "Francisco Rodríguez",
+    nationality: "Español",
+    biography: "Director y productor español. Dirigió, coprodujo con Miguel Ángel Derqui y protagonizó 90 millas, drama sobre una familia cubana que abandona la isla en una embarcación casera para cruzar el estrecho de Florida, que forma parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "manuel-estudillo",
+    name: "Manuel Estudillo",
+    nationality: "Español",
+    biography: "Director y guionista español de cine y televisión, con más de una veintena de películas, telefilmes y series. Dirigió El Edén perdido (2007), telefilme producido por Antena 3 con el ICAIC y escrito por Carlos Lechuga, que compitió en la primera edición del Festival de Televisión de Málaga y forma parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "yosmani-acosta-martinez",
+    name: "Yosmani Acosta Martínez",
+    nationality: "Cubano",
+    biography: "Director cubano nacido en Camagüey. Su primer largometraje de ficción, Pablo, se rodó en Camagüey en 2011, con música del dúo Buena Fe, y se presentó fuera de concurso en el Festival Internacional del Nuevo Cine Latinoamericano de La Habana de 2012. En 2013 la película ganó en el Festival Internacional de Cine de Nueva York los premios a la mejor dirección y al mejor actor de reparto, para Omar Franco. Pablo forma parte del catálogo de CineCuba.",
+    awards: ["Mejor Dirección — Festival Internacional de Cine de Nueva York, por Pablo (2013)"]
+  },
+  {
+    id: "blanca-rosa-blanco",
+    name: "Blanca Rosa Blanco",
+    birthYear: 1972,
+    nationality: "Cubana",
+    biography: "Actriz, guionista y directora cubana nacida en 1972. Estudió en la Facultad de Artes Escénicas del Instituto Superior de Arte, donde después fue profesora de actuación. Durante una década fue la mayor Mónica en la serie policíaca Tras la huella, uno de los papeles más populares de la televisión cubana, y trabajó en cine desde Kleines Tropicana, de Daniel Díaz Torres. Debutó como directora con El regreso (2018), que coescribió y codirigió con Alberto Luberta y que también protagoniza; la película forma parte del catálogo de CineCuba. En 2023 presentó el documental Retorno, sobre la emigración entre Cuba y Canarias.",
+    awards: []
+  },
+  {
+    id: "alberto-luberta",
+    name: "Alberto Luberta",
+    nationality: "Cubano",
+    biography: "Director y guionista cubano de televisión, conocido como Albertico Luberta. Ha dirigido series como Lucha contra bandidos y El derecho de soñar, y codirigió la telenovela Ojo de agua (2025). Con Blanca Rosa Blanco escribió y dirigió El regreso (2018), policíaco ambientado en Matanzas que forma parte del catálogo de CineCuba.",
+    awards: []
+  },
+  {
+    id: "jonal-cosculluela",
+    name: "Jonal Cosculluela",
+    birthYear: 1977,
+    deathYear: 2024,
+    nationality: "Cubano",
+    biography: "Director, montador y sonidista cubano nacido en La Habana en 1977. Empezó en la televisión cubana, donde entre 1999 y 2009 trabajó como sonidista y montador en series y documentales, y en 2010 se graduó en la Facultad de Arte de los Medios de Comunicación Audiovisual del Instituto Superior de Arte. Desde entonces dirigió series y telefilmes para la Televisión Cubana y producciones independientes. Su primer largometraje, Esteban (2016), sobre un niño que quiere estudiar piano, ganó el Premio del Jurado y el del Público en el Festival de Cine Iberoamericano de Huelva y los premios UNICEF y Vigía en el Festival de La Habana; forma parte del catálogo de CineCuba. Después codirigió con Maritza Ceballos el documental Volverán los abrazos. Murió en La Habana en 2024, a los 47 años.",
+    awards: ["Premio del Jurado — Festival de Cine Iberoamericano de Huelva, por Esteban (2016)", "Premio del Público — Festival de Cine Iberoamericano de Huelva, por Esteban (2016)", "Premio Caracol a la Ópera Prima — UNEAC, por Esteban"]
+  },
+  {
+    id: "alfredo-ureta",
+    name: "Alfredo Ureta",
+    nationality: "Cubano",
+    biography: "Director y camarógrafo cubano. Se formó en el oficio como ayudante de cámara y después como camarógrafo, y dirigió videoclips musicales como ¿Quién fue?, de la cantante Haila. Su primer largometraje, La mirada (2010), road movie sobre un emigrante que vuelve a Cuba para la boda de su hermana, forma parte del catálogo de CineCuba. Después dirigió La guarida del topo (2011).",
+    awards: []
   }
 ];
 
