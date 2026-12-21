@@ -14,8 +14,11 @@ import { directorLabel } from "@/lib/directors";
 import NotFound from "@/pages/NotFound";
 
 const ActorInitials = ({ name }: { name: string }) => {
+  // Los apodos entre paréntesis no cuentan: "Rafael (Felito) Lahera" → "RL"
   const initials = name
+    .replace(/\([^)]*\)/g, " ")
     .split(" ")
+    .filter(Boolean)
     .map((n) => n[0])
     .join("")
     .slice(0, 2);
