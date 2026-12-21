@@ -91,7 +91,8 @@ const movies1960s: Movie[] = [
     cast: [
       { name: "Enrique Almirante", role: "" },
       { name: "Tete Blanco", role: "" },
-      { name: "Manela Bustamante", role: "Cuca" }
+      { name: "Manela Bustamante", role: "Cuca" },
+      { name: "Asenet Rodríguez", role: "" }
     ],
     notes: "País: Cuba. Dirección de Roberto Fandiño. Año: 1968 según TMDB (estreno el 16 de agosto de 1968); datos de producción por verificar."
   },
@@ -446,6 +447,7 @@ const movies1960s: Movie[] = [
     cast: [
       { name: "Sonia Calero", role: "" },
       { name: "Tomás Morales", role: "" },
+      { name: "Asenet Rodríguez", role: "" },
       { name: "Alicia Bustamante", role: "" }
     ],
     notes: "País: Cuba. Producción: ICAIC; productor: Miguel Mendoza. Argumento: Lisandro Otero. Guion: Eduardo Manet y Julio García Espinosa, basado en una idea y en el ballet «El solar» de Alberto Alonso. Fotografía: Ramón F. Suárez. Edición: Nelson Rodríguez. Música: Tony Taño. Sonido: Eugenio Vesa y Germinal Hernández. Con la participación del Conjunto Experimental de Danza. En color. Según ENDAC fue el primer largometraje en color del ICAIC. Otras fuentes dan una duración de 86 a 90 minutos."
@@ -1116,7 +1118,7 @@ const movies1980s: Movie[] = [
     awards: [],
     cast: [
       { name: "Miguel Benavides", role: "" },
-      { name: "Asenneh Rodríguez", role: "" },
+      { name: "Asenet Rodríguez", role: "" },
       { name: "Enrique Arredondo", role: "" }
     ],
     notes: "País: Cuba. Producción: ICAIC. Guion de Manuel Octavio Gómez, a partir de la obra teatral de Eugenio Hernández Espinosa. Considerada por la crítica como el primer musical cubano (J. Hoberman, Village Voice)."
@@ -1958,7 +1960,7 @@ const movies1990s: Movie[] = [
     cast: [
       { name: "Alina Rodríguez", role: "María Antonia" },
       { name: "Alexis Valdés", role: "Julián" },
-      { name: "Assenech Rodríguez", role: "" },
+      { name: "Asenet Rodríguez", role: "" },
       { name: "Elena Huerta", role: "" },
       { name: "Tito Junco", role: "" },
       { name: "Daisy Granados", role: "Nena Capitolio (aparición especial)" },
@@ -2109,7 +2111,7 @@ const movies1990s: Movie[] = [
       { name: "Luis Alberto García", role: "Tony" },
       { name: "Conchita Brando", role: "Yoyita" },
       { name: "Suset Pérez Malberti", role: "Ikú" },
-      { name: "Asenneh Rodríguez", role: "Mujer de luto" },
+      { name: "Asenet Rodríguez", role: "Mujer de luto" },
       { name: "Luisa Pérez Nieto", role: "Marilis" },
       { name: "Idalmis del Risco", role: "Hilda" },
       { name: "Ikay Romay", role: "Wina" },
