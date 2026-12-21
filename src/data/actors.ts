@@ -29,6 +29,9 @@ const NAME_VARIANTS: Record<string, string> = {
   'Alberto Pujols': 'Alberto Pujol',
   'Albertico Pujol': 'Alberto Pujol',
   'Albertico Pujols': 'Alberto Pujol',
+  'Asenneh Rodríguez': 'Asenet Rodríguez',
+  'Asseneth Rodríguez': 'Asenet Rodríguez',
+  'Assenech Rodríguez': 'Asenet Rodríguez',
 };
 
 export const actors: Actor[] = [
@@ -462,8 +465,8 @@ export const actors: Actor[] = [
     ],
   },
   {
-    id: 'asenneh-rodriguez',
-    name: 'Asenneh Rodríguez',
+    id: 'asenet-rodriguez',
+    name: 'Asenet Rodríguez',
     nationality: 'Cubana',
     biography: '',
     awards: [],

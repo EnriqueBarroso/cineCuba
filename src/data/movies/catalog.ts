@@ -91,7 +91,8 @@ const movies1960s: Movie[] = [
     cast: [
       { name: "Enrique Almirante", role: "" },
       { name: "Tete Blanco", role: "" },
-      { name: "Manela Bustamante", role: "Cuca" }
+      { name: "Manela Bustamante", role: "Cuca" },
+      { name: "Asenet Rodríguez", role: "" }
     ],
     notes: "País: Cuba. Dirección de Roberto Fandiño. Año: 1968 según TMDB (estreno el 16 de agosto de 1968); datos de producción por verificar."
   },
@@ -197,7 +198,7 @@ const movies1960s: Movie[] = [
       { name: "Idalberto Delgado", role: "Ernesto" },
       { name: "Ana Viña", role: "" },
       { name: "Manuel Pereiro", role: "" },
-      { name: "Max Beltán", role: "" },
+      { name: "Max Beltrán", role: "" },
       { name: "María Pardo", role: "" },
       { name: "Raúl Xiqués", role: "" },
       { name: "Gilda Hernández", role: "" },
@@ -225,7 +226,7 @@ const movies1960s: Movie[] = [
     ],
     cast: [
       { name: 'Sergio Corrieri', role: 'Alberto' },
-      { name: 'Salvador Wood', role: 'Campesino' },
+      { name: 'Salvador Wood', role: '' },
       { name: 'Alberto Morgan', role: '' },
       { name: 'Zilia Rodríguez', role: '' },
       { name: 'Fausto Mirabal', role: '' },
@@ -234,7 +235,7 @@ const movies1960s: Movie[] = [
       { name: 'Bárbara Domínguez', role: '' },
       { name: 'Raquel Revuelta', role: 'Voz de Cuba (narradora)' },
       { name: 'Luz María Collazo', role: '' },
-      { name: 'José Gallardo', role: '' },
+      { name: 'José Gallardo', role: 'Pedro' },
       { name: 'Raúl García', role: '' },
       { name: 'Jean Bouise', role: '' },
     ],
@@ -259,7 +260,7 @@ const movies1960s: Movie[] = [
       { name: "Salvador Wood", role: "El sobrino" },
       { name: "Silvia Planas", role: "La tía" },
       { name: "Manuel Estanillo", role: "El burócrata" },
-      { name: "Gaspar de Santelices", role: "El enterrador" },
+      { name: "Gaspar de Santelices", role: "" },
       { name: "Pedro Pablo Astorga", role: "" },
       { name: "Carlos Gargallo", role: "" },
       { name: "Alicia Bustamante", role: "" },
@@ -288,7 +289,7 @@ const movies1960s: Movie[] = [
       { name: "Adelaida Raymat", role: "Teresa" },
       { name: "Agustín Campos", role: "" },
       { name: "Blanca Contreras", role: "" },
-      { name: "Enrique Santiesteban", role: "Der Feind" }
+      { name: "Enrique Santiesteban", role: "" }
     ],
     notes: "Una de las películas cubanas más populares y divertidas de la década."
   },
@@ -348,7 +349,7 @@ const movies1960s: Movie[] = [
       { name: "Gilda Hernández", role: "" },
       { name: "Yolanda Farr", role: "Laura" },
       { name: "René de la Cruz", role: "El hermano de Elena" },
-      { name: "Ofelia González", role: "Hanna" }
+      { name: "Ofelia González", role: "" }
     ],
     notes: "Basada en la novela homónima de Edmundo Desnoes (1965); guion de Tomás Gutiérrez Alea y Edmundo Desnoes. Producción: ICAIC (Miguel Mendoza). Fotografía: Ramón F. Suárez. Montaje: Nelson Rodríguez. Música: Leo Brouwer. El apartamento de Sergio se rodó en el edificio FOCSA. Copia restaurada presentada en Cannes Classics en 2016. Figura en la lista de mejores películas de la historia de Sight & Sound (2022). Considerada una de las obras maestras del cine latinoamericano. Copia alojada en archive.org con autorización de los titulares de los derechos.",
     backdrop: heroMemorias,
@@ -371,7 +372,10 @@ const movies1960s: Movie[] = [
       { name: "Idalia Anreus", role: "" },
       { name: "Eslinda Núñez", role: "" },
       { name: "Ana Viña", role: "" },
-      { name: "Raúl Pomares", role: "" }
+      { name: "Raúl Pomares", role: "" },
+      { name: "Omar Valdés", role: "" },
+      { name: "Eduardo Moure", role: "" },
+      { name: "Pablo Milanés", role: "" }
     ],
     notes: "Producida por el ICAIC, en blanco y negro y 35 mm, con motivo del centenario de la Guerra de los Diez Años (1868). Guion: Manuel Octavio Gómez, Alfredo L. del Cueto, Jorge Herrera y Julio García Espinosa. Cámara en mano: Jorge Herrera. Música: Leo Brouwer; canciones de Pablo Milanés. Montaje: Nelson Rodríguez. Vestuario: María Elena Molinet. Su estilo, a medio camino entre el noticiario y la cámara en mano, se ha vinculado al Tercer Cine."
   },
@@ -441,6 +445,9 @@ const movies1960s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
+      { name: "Sonia Calero", role: "" },
+      { name: "Tomás Morales", role: "" },
+      { name: "Asenet Rodríguez", role: "" },
       { name: "Alicia Bustamante", role: "" }
     ],
     notes: "País: Cuba. Producción: ICAIC; productor: Miguel Mendoza. Argumento: Lisandro Otero. Guion: Eduardo Manet y Julio García Espinosa, basado en una idea y en el ballet «El solar» de Alberto Alonso. Fotografía: Ramón F. Suárez. Edición: Nelson Rodríguez. Música: Tony Taño. Sonido: Eugenio Vesa y Germinal Hernández. Con la participación del Conjunto Experimental de Danza. En color. Según ENDAC fue el primer largometraje en color del ICAIC. Otras fuentes dan una duración de 86 a 90 minutos."
@@ -584,7 +591,7 @@ const movies1970s: Movie[] = [
       { name: "Yolanda Cuéllar", role: "Yolanda" },
       { name: "Mario Balmaseda", role: "Mario" },
       { name: "Mario Limonta", role: "Humberto" },
-      { name: "Isaura Mendoza", role: "Personaje" },
+      { name: "Isaura Mendoza", role: "" },
       { name: "Bobby Carcasés", role: "" },
       { name: "Sarita Reyes", role: "" }
     ],
@@ -640,9 +647,6 @@ const movies1970s: Movie[] = [
       { name: "René de la Cruz", role: "" },
       { name: "Salvador Wood", role: "" },
       { name: "Patricio Wood", role: "" },
-      { name: "Jorge Villazón", role: "Eladio" },
-      { name: "Idalia Anreus", role: "Clarita" },
-      { name: "Raúl Pomares", role: "Ciro" },
       { name: "Mario Limonta", role: "" },
       { name: "Luis Rielo", role: "" },
       { name: "Javier González", role: "" },
@@ -694,13 +698,16 @@ const movies1970s: Movie[] = [
       { name: "Festival de San Sebastián", year: 1979, category: "Premio Especial del Jurado" }
     ],
     cast: [
-      { name: "Enrique Santiesteban", role: "Sebastián" },
-      { name: "Reinaldo Miravalles", role: "Olegario" },
-      { name: "Germán Pinelli", role: "Ramiro" },
-      { name: "Ana Viña", role: "María" },
-      { name: "Vicente Revuelta", role: "Fernando" },
-      { name: "Leonor Borrero", role: "" },
-      { name: "Juanita Caldevilla", role: "" }
+      { name: "Enrique Santiesteban", role: "Sebastián Orozco" },
+      { name: "Reinaldo Miravalles", role: "Vicente Cuervo" },
+      { name: "Germán Pinelli", role: "Pascual Orozco" },
+      { name: "Ana Viña", role: "Fina Orozco" },
+      { name: "Vicente Revuelta", role: "Julio Orozco" },
+      { name: "Carlos Ruiz de la Tejera", role: "Manuel Orozco" },
+      { name: "Leonor Borrero", role: "Cuca" },
+      { name: "Juanita Caldevilla", role: "Doña Lola" },
+      { name: "Patricio Wood", role: "Julito Orozco" },
+      { name: "Lili Rentería", role: "Finita Orozco" }
     ],
     notes: "Alegoría sobre la resistencia al cambio y la decadencia de la clase burguesa."
   },
@@ -723,8 +730,8 @@ const movies1970s: Movie[] = [
     cast: [
       { name: "Daisy Granados", role: "Teresa" },
       { name: "Adolfo Llauradó", role: "Ramón" },
-      { name: "Alina Sánchez", role: "Personaje" },
-      { name: "Raúl Pomares", role: "Personaje" },
+      { name: "Alina Sánchez", role: "" },
+      { name: "Raúl Pomares", role: "" },
       { name: "Miguel Benavides", role: "" },
       { name: "Samuel Claxton", role: "" },
       { name: "Elsa Gay", role: "" },
@@ -1111,7 +1118,7 @@ const movies1980s: Movie[] = [
     awards: [],
     cast: [
       { name: "Miguel Benavides", role: "" },
-      { name: "Asenneh Rodríguez", role: "" },
+      { name: "Asenet Rodríguez", role: "" },
       { name: "Enrique Arredondo", role: "" }
     ],
     notes: "País: Cuba. Producción: ICAIC. Guion de Manuel Octavio Gómez, a partir de la obra teatral de Eugenio Hernández Espinosa. Considerada por la crítica como el primer musical cubano (J. Hoberman, Village Voice)."
@@ -1237,8 +1244,9 @@ const movies1980s: Movie[] = [
     cast: [
       { name: "Rosita Fornés", role: "Gloria" },
       { name: "Isabel Santos", role: "Yolanda" },
-      { name: "Luis Alberto García (hijo)", role: "Eugenio" },
-      { name: "Mario Balmaseda", role: "Personaje" },
+      { name: "Mario Balmaseda", role: "" },
+      { name: "Ramón Veloz", role: "" },
+      { name: "Silvia Planas", role: "" },
       { name: "Reynaldo Cruz", role: "" },
       { name: "Mirta Ibarra", role: "" },
       { name: "Manuel Porto", role: "" },
@@ -1262,8 +1270,8 @@ const movies1980s: Movie[] = [
     ],
     cast: [
       { name: "Samuel Claxton", role: "El entrenador" },
-      { name: "Mario Balmaseda", role: "Personaje principal" },
-      { name: "Luis Alberto García", role: "Jugador" },
+      { name: "Mario Balmaseda", role: "" },
+      { name: "Luis Alberto García", role: "" },
       { name: "Luis Alberto García (hijo)", role: "" },
       { name: "Elvira Cervera", role: "" },
       { name: "Enrique Molina", role: "" },
@@ -1345,9 +1353,10 @@ const movies1980s: Movie[] = [
     videoUrl: "https://archive.org/download/un-hombre-de-exito/Un%20Hombre%20De%20%C3%89xito.mp4",
     cast: [
       { name: "César Évora", role: "Javier" },
-      { name: "Daisy Granados", role: "Julia" },
+      { name: "Raquel Revuelta", role: "" },
+      { name: "Daisy Granados", role: "" },
       { name: "Jorge Trinchet", role: "Darío" },
-      { name: "Raúl Pomares", role: "Jacinto" },
+      { name: "Rubens de Falco", role: "" },
       { name: "Mabel Roch", role: "" },
       { name: "Miguel Navarro", role: "" },
       { name: "Omar Valdés", role: "" },
@@ -1439,13 +1448,13 @@ const movies1980s: Movie[] = [
     trailerUrl: "https://www.youtube.com/embed/xWEimAgTGic",
     cast: [
       { name: "Beatriz Valdés", role: "Rachel" },
-      { name: "César Évora", role: "Adolfo" },
+      { name: "César Évora", role: "" },
       { name: "Omar Valdés", role: "Federico" },
       { name: "Isabel Moreno", role: "" },
       { name: "Jorge Martínez", role: "" },
       { name: "Miguel Gutiérrez", role: "" },
       { name: "Miguel Navarro", role: "" },
-      { name: "Carlos Cruz", role: "" }
+      { name: "Carlos Cruz", role: "Adolfito" }
     ],
     notes: "Ganadora del primer Goya a Mejor Película Extranjera de Habla Hispana."
   },
@@ -1953,7 +1962,7 @@ const movies1990s: Movie[] = [
     cast: [
       { name: "Alina Rodríguez", role: "María Antonia" },
       { name: "Alexis Valdés", role: "Julián" },
-      { name: "Assenech Rodríguez", role: "" },
+      { name: "Asenet Rodríguez", role: "" },
       { name: "Elena Huerta", role: "" },
       { name: "Tito Junco", role: "" },
       { name: "Daisy Granados", role: "Nena Capitolio (aparición especial)" },
@@ -1977,7 +1986,7 @@ const movies1990s: Movie[] = [
     cast: [
       { name: "Isabel Santos", role: "Nancy" },
       { name: "Luis Alberto García (hijo)", role: "Lombardi" },
-      { name: "Mirta Ibarra", role: "Personaje" },
+      { name: "Mirta Ibarra", role: "" },
       { name: "Miguel Gutiérrez", role: "" },
       { name: "Alicia Bustamante", role: "" },
       { name: "Ernesto Tapia", role: "" },
@@ -2050,8 +2059,8 @@ const movies1990s: Movie[] = [
     ],
     videoUrl: "https://archive.org/download/el-elefante-y-la-bicicleta/El%20Elefante%20y%20la%20Bicicleta.mp4",
     cast: [
-      { name: "Luis Alberto García (hijo)", role: "Jefe del pueblo" },
-      { name: "Lilliam Vega", role: "Personaje" }
+      { name: "Luis Alberto García (hijo)", role: "" },
+      { name: "Lilliam Vega", role: "" }
     ],
     notes: "Una celebración poética del cine."
   },
@@ -2071,8 +2080,9 @@ const movies1990s: Movie[] = [
     ],
     videoUrl: 'https://archive.org/download/madagascar_202601/Madagascar.mp4',
     cast: [
-      { name: "Laura de la Uz", role: "Laura" },
-      { name: "Zaida Castellanos", role: "Laura madre" },
+      { name: "Zaida Castellanos", role: "" },
+      { name: "Laura de la Uz", role: "" },
+      { name: "Elena Bolaños", role: "" },
       { name: "Jorge Molina", role: "" },
       { name: "Roberto Delgado", role: "" },
       { name: "Nancy Rodríguez", role: "" }
@@ -2104,7 +2114,7 @@ const movies1990s: Movie[] = [
       { name: "Luis Alberto García (hijo)", role: "Tony" },
       { name: "Conchita Brando", role: "Yoyita" },
       { name: "Suset Pérez Malberti", role: "Ikú" },
-      { name: "Asenneh Rodríguez", role: "Mujer de luto" },
+      { name: "Asenet Rodríguez", role: "Mujer de luto" },
       { name: "Luisa Pérez Nieto", role: "Marilis" },
       { name: "Idalmis del Risco", role: "Hilda" },
       { name: "Ikay Romay", role: "Wina" },
@@ -2230,9 +2240,11 @@ const movies1990s: Movie[] = [
       { name: "Festival de La Habana", year: 1997, category: "Premio del Público" }
     ],
     cast: [
-      { name: "Luis Alberto García (hijo)", role: "Ignacio" },
-      { name: "Sirio Soto", role: "Miguelito" },
+      { name: "Luis Alberto García (hijo)", role: "Miguelito" },
+      { name: "Sirio Soto", role: "" },
+      { name: "Bárbaro Marín", role: "" },
       { name: "Néstor Jiménez", role: "El Chino" },
+      { name: "Nancy González", role: "" },
       { name: "Miriam Socarrás", role: "" }
     ]
   },
@@ -2280,9 +2292,12 @@ const movies1990s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
-      { name: "Peter Lohmeyer", role: "Klaus" },
-      { name: "Vladimir Cruz", role: "Herman" },
-      { name: "Coralia Veloz", role: "Mireya" }
+      { name: "Peter Lohmeyer", role: "Hermann" },
+      { name: "Vladimir Cruz", role: "Lorenzo" },
+      { name: "Corina Mestre", role: "" },
+      { name: "Thais Valdés", role: "" },
+      { name: "Enrique Molina", role: "" },
+      { name: "Carlos Cruz", role: "" }
     ]
   },
   {
@@ -2302,7 +2317,13 @@ const movies1990s: Movie[] = [
     ],
     cast: [
       { name: "Daisy Granados", role: "Amanda" },
-      { name: "Laura Moras", role: "Hija" }
+      { name: "Laura Ramos", role: "Amanda joven" },
+      { name: "Doren Granados", role: "Amanda niña" },
+      { name: "Luis Alberto García (hijo)", role: "Fernando" },
+      { name: "Luisa Pérez Nieto", role: "Madre de Amanda" },
+      { name: "Rogelio Blaín", role: "Padre de Amanda" },
+      { name: "Consuelo Vidal", role: "" },
+      { name: "Adolfo Llauradó", role: "" }
     ],
   },
   {
@@ -2371,8 +2392,13 @@ const movies1990s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
+      { name: "Ernesto Alterio", role: "Walter" },
       { name: "Mirta Ibarra", role: "Lita" },
-      { name: "Daisy Granados", role: "Nereida" }
+      { name: "Javier Cámara", role: "" },
+      { name: "Laura Ramos", role: "" },
+      { name: "Daisy Granados", role: "Nereida" },
+      { name: "María Esteve", role: "" },
+      { name: "Mónica Cano", role: "" }
     ],
     notes: "País: España (rodada en La Habana). Producción: Aurum Producciones, con El Paso Producciones Cinematográficas y StudioCanal; productor: Francisco Ramos. Guion: Julio Carrillo y Fernando Colomo. Fotografía: Livio Delgado. Incluida en el catálogo como excepción por su rodaje en La Habana y su reparto cubano. Otras fuentes dan una duración de 105 y 113 minutos; la copia dura 101."
   },
@@ -2390,8 +2416,14 @@ const movies1990s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
+      { name: "Darío Grandinetti", role: "Juan Manuel Fangio" },
+      { name: "Laura Ramos", role: "Pilar" },
+      { name: "Ernesto Tapia", role: "Julián" },
+      { name: "Fernando Guillén", role: "Giambini" },
+      { name: "Gustavo Salmerón", role: "Sánchez Plaza" },
       { name: "Néstor Jiménez", role: "" },
-      { name: "Susana Pérez", role: "" }
+      { name: "Arturo Maly", role: "Embajador Quintana" },
+      { name: "Susana Pérez", role: "Ana" }
     ],
     notes: "País: Argentina, España y Cuba (coproducción). Producción: ICAIC (Cuba); Hasta la Victoria S.A., El Puente Producciones y Aleph Producciones (Argentina); El Paso Producciones y Televisión Española (España). Guion: Claudia Furiati, Claudio Pustelnik y Manuel Pérez Paredes. Rodada en La Habana. Basada en el secuestro del piloto Juan Manuel Fangio en febrero de 1958. Incluida en el catálogo como excepción por su producción conjunta con el ICAIC, su rodaje en La Habana y su reparto cubano. La copia dura 93 minutos; otras fuentes dan 105."
   },
