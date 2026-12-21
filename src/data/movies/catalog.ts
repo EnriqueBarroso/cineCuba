@@ -1014,7 +1014,7 @@ const movies1980s: Movie[] = [
       { name: "María de los Ángeles Santana", role: "" },
       { name: "Parmenia Silva", role: "" },
       { name: "Juan Carlos Romero", role: "" },
-      { name: "Alberto Pujols", role: "" },
+      { name: "Alberto Pujol", role: "" },
       { name: "Lili Rentería", role: "" },
       { name: "Annia Linares", role: "" }
     ],
@@ -1207,6 +1207,7 @@ const movies1980s: Movie[] = [
       { name: "Luis Alberto García", role: "Carlos" },
       { name: "Thais Valdés", role: "Ofelia" },
       { name: "Consuelo Vidal", role: "La madre" },
+      { name: "Alberto Pujol", role: "" },
       { name: "César Évora", role: "El padre" },
       { name: "Silvia Planas", role: "" },
       { name: "Néstor Jiménez", role: "" },
@@ -1773,7 +1774,7 @@ const movies1980s: Movie[] = [
       { name: "José Antonio Rodríguez", role: "" },
       { name: "Broselianda Hernández", role: "Vivian" },
       { name: "Orlando Casín", role: "" },
-      { name: "Alberto Pujols", role: "" }
+      { name: "Alberto Pujol", role: "" }
     ],
     notes: "País: Cuba (producción ICAIC). Guion de Reinaldo Montero a partir de la obra teatral «Accidente», de Roberto Orihuela. Fotografía de Adriano Moreno, edición de Gladys Cambre, sonido de Ricardo Istueta, producción de José Ramón Pérez. Las fuentes (ENDAC, FilmAffinity) dan 100 min; la copia de archive.org dura unos 102 min. Datos de ENDAC y FilmAffinity."
   },
@@ -3647,7 +3648,7 @@ const movies2010s: Movie[] = [
   cast: [
     { name: "Yadier Fernández", role: "Esteban" },
     { name: "Daisy Quintana", role: "Laura" },
-    { name: "Alberto Pujols", role: "Diego" },
+    { name: "Alberto Pujol", role: "Diego" },
     { name: "Adria Santana", role: "Onelia" },
     { name: "Susana Tejera", role: "Dalia" },
     { name: "Isabel Santos", role: "Flora" },
