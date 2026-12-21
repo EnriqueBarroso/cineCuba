@@ -584,7 +584,7 @@ const movies1970s: Movie[] = [
       { name: "Yolanda Cuéllar", role: "Yolanda" },
       { name: "Mario Balmaseda", role: "Mario" },
       { name: "Mario Limonta", role: "Humberto" },
-      { name: "Isaura Mendoza", role: "Personaje" },
+      { name: "Isaura Mendoza", role: "" },
       { name: "Bobby Carcasés", role: "" },
       { name: "Sarita Reyes", role: "" }
     ],
@@ -640,9 +640,6 @@ const movies1970s: Movie[] = [
       { name: "René de la Cruz", role: "" },
       { name: "Salvador Wood", role: "" },
       { name: "Patricio Wood", role: "" },
-      { name: "Jorge Villazón", role: "Eladio" },
-      { name: "Idalia Anreus", role: "Clarita" },
-      { name: "Raúl Pomares", role: "Ciro" },
       { name: "Mario Limonta", role: "" },
       { name: "Luis Rielo", role: "" },
       { name: "Javier González", role: "" },
@@ -694,13 +691,16 @@ const movies1970s: Movie[] = [
       { name: "Festival de San Sebastián", year: 1979, category: "Premio Especial del Jurado" }
     ],
     cast: [
-      { name: "Enrique Santiesteban", role: "Sebastián" },
-      { name: "Reinaldo Miravalles", role: "Olegario" },
-      { name: "Germán Pinelli", role: "Ramiro" },
-      { name: "Ana Viña", role: "María" },
-      { name: "Vicente Revuelta", role: "Fernando" },
-      { name: "Leonor Borrero", role: "" },
-      { name: "Juanita Caldevilla", role: "" }
+      { name: "Enrique Santiesteban", role: "Sebastián Orozco" },
+      { name: "Reinaldo Miravalles", role: "Vicente Cuervo" },
+      { name: "Germán Pinelli", role: "Pascual Orozco" },
+      { name: "Ana Viña", role: "Fina Orozco" },
+      { name: "Vicente Revuelta", role: "Julio Orozco" },
+      { name: "Carlos Ruiz de la Tejera", role: "Manuel Orozco" },
+      { name: "Leonor Borrero", role: "Cuca" },
+      { name: "Juanita Caldevilla", role: "Doña Lola" },
+      { name: "Patricio Wood", role: "Julito Orozco" },
+      { name: "Lili Rentería", role: "Finita Orozco" }
     ],
     notes: "Alegoría sobre la resistencia al cambio y la decadencia de la clase burguesa."
   },
@@ -723,8 +723,8 @@ const movies1970s: Movie[] = [
     cast: [
       { name: "Daisy Granados", role: "Teresa" },
       { name: "Adolfo Llauradó", role: "Ramón" },
-      { name: "Alina Sánchez", role: "Personaje" },
-      { name: "Raúl Pomares", role: "Personaje" },
+      { name: "Alina Sánchez", role: "" },
+      { name: "Raúl Pomares", role: "" },
       { name: "Miguel Benavides", role: "" },
       { name: "Samuel Claxton", role: "" },
       { name: "Elsa Gay", role: "" },
