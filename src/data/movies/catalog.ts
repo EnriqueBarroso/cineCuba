@@ -1207,6 +1207,7 @@ const movies1980s: Movie[] = [
       { name: "Luis Alberto García", role: "Carlos" },
       { name: "Thais Valdés", role: "Ofelia" },
       { name: "Consuelo Vidal", role: "La madre" },
+      { name: "Alberto Pujol", role: "" },
       { name: "César Évora", role: "El padre" },
       { name: "Silvia Planas", role: "" },
       { name: "Néstor Jiménez", role: "" },
