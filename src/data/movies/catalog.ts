@@ -2241,8 +2241,10 @@ const movies1990s: Movie[] = [
     ],
     cast: [
       { name: "Luis Alberto García", role: "Ignacio" },
-      { name: "Sirio Soto", role: "Miguelito" },
+      { name: "Sirio Soto", role: "" },
+      { name: "Bárbaro Marín", role: "" },
       { name: "Néstor Jiménez", role: "El Chino" },
+      { name: "Nancy González", role: "" },
       { name: "Miriam Socarrás", role: "" }
     ]
   },
@@ -2290,9 +2292,12 @@ const movies1990s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
-      { name: "Peter Lohmeyer", role: "Klaus" },
-      { name: "Vladimir Cruz", role: "Herman" },
-      { name: "Coralia Veloz", role: "Mireya" }
+      { name: "Peter Lohmeyer", role: "Hermann" },
+      { name: "Vladimir Cruz", role: "Lorenzo" },
+      { name: "Corina Mestre", role: "" },
+      { name: "Thais Valdés", role: "" },
+      { name: "Enrique Molina", role: "" },
+      { name: "Carlos Cruz", role: "" }
     ]
   },
   {
@@ -2312,7 +2317,12 @@ const movies1990s: Movie[] = [
     ],
     cast: [
       { name: "Daisy Granados", role: "Amanda" },
-      { name: "Laura Moras", role: "Hija" }
+      { name: "Laura Ramos", role: "Amanda joven" },
+      { name: "Doren Granados", role: "Amanda niña" },
+      { name: "Luisa Pérez Nieto", role: "Madre de Amanda" },
+      { name: "Rogelio Blaín", role: "Padre de Amanda" },
+      { name: "Consuelo Vidal", role: "" },
+      { name: "Adolfo Llauradó", role: "" }
     ],
   },
   {
@@ -2381,8 +2391,13 @@ const movies1990s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
+      { name: "Ernesto Alterio", role: "Walter" },
       { name: "Mirta Ibarra", role: "Lita" },
-      { name: "Daisy Granados", role: "Nereida" }
+      { name: "Javier Cámara", role: "" },
+      { name: "Laura Ramos", role: "" },
+      { name: "Daisy Granados", role: "Nereida" },
+      { name: "María Esteve", role: "" },
+      { name: "Mónica Cano", role: "" }
     ],
     notes: "País: España (rodada en La Habana). Producción: Aurum Producciones, con El Paso Producciones Cinematográficas y StudioCanal; productor: Francisco Ramos. Guion: Julio Carrillo y Fernando Colomo. Fotografía: Livio Delgado. Incluida en el catálogo como excepción por su rodaje en La Habana y su reparto cubano. Otras fuentes dan una duración de 105 y 113 minutos; la copia dura 101."
   },
@@ -2400,8 +2415,14 @@ const movies1990s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
+      { name: "Darío Grandinetti", role: "Juan Manuel Fangio" },
+      { name: "Laura Ramos", role: "Pilar" },
+      { name: "Ernesto Tapia", role: "Julián" },
+      { name: "Fernando Guillén", role: "Giambini" },
+      { name: "Gustavo Salmerón", role: "Sánchez Plaza" },
       { name: "Néstor Jiménez", role: "" },
-      { name: "Susana Pérez", role: "" }
+      { name: "Arturo Maly", role: "Embajador Quintana" },
+      { name: "Susana Pérez", role: "Ana" }
     ],
     notes: "País: Argentina, España y Cuba (coproducción). Producción: ICAIC (Cuba); Hasta la Victoria S.A., El Puente Producciones y Aleph Producciones (Argentina); El Paso Producciones y Televisión Española (España). Guion: Claudia Furiati, Claudio Pustelnik y Manuel Pérez Paredes. Rodada en La Habana. Basada en el secuestro del piloto Juan Manuel Fangio en febrero de 1958. Incluida en el catálogo como excepción por su producción conjunta con el ICAIC, su rodaje en La Habana y su reparto cubano. La copia dura 93 minutos; otras fuentes dan 105."
   },
