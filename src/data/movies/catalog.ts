@@ -3117,7 +3117,16 @@ const movies2000s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
-      { name: "Renny Arozarena", role: "Mambí" }
+      { name: "Pilar Punzano", role: "" },
+      { name: "Álvaro de Luna", role: "" },
+      { name: "Lieter Ledesma", role: "" },
+      { name: "Carlos Ever Fonseca", role: "" },
+      { name: "Limara Meneses", role: "" },
+      { name: "Asenet Rodríguez", role: "" },
+      { name: "Fernando Hechavarría", role: "" },
+      { name: "Mario Guerra", role: "" },
+      { name: "Salvador Palomino", role: "" },
+      { name: "Raúl Pomares", role: "" }
     ]
   },
 {
@@ -3133,7 +3142,7 @@ const movies2000s: Movie[] = [
   videoUrl: "https://archive.org/download/el-mani-es-asi/Rosa%20La%20China.mp4",
   cast: [
     { name: "Mirta Ibarra", role: "Rosa" },
-    { name: "Azucena De La Fuente", role: "Amiga" }
+    { name: "Azucena De La Fuente", role: "" }
   ]
 },
 {
@@ -3150,7 +3159,7 @@ const movies2000s: Movie[] = [
   cast: [
     { name: "Audry Gutiérrez Alea", role: "Mariana" },
     { name: "Joel Joan", role: "Tony" },
-    { name: "Vladimir Cruz", role: "Amigo" }
+    { name: "Vladimir Cruz", role: "" }
   ]
 },
 {
@@ -3167,7 +3176,7 @@ const movies2000s: Movie[] = [
   videoUrl:"https://archive.org/download/el-mani-es-asi/Hormigas%20En%20La%20Boca..mp4",
   cast: [
     { name: "Eduard Fernández", role: "Martín" },
-    { name: "Jorge Perugorría", role: "Actor" },
+    { name: "Jorge Perugorría", role: "" },
     { name: "Ariadna Gil", role: "Julia" }
   ]
 },
@@ -3333,8 +3342,10 @@ const movies2000s: Movie[] = [
   poster: posterCiudadEnRojo,
   videoUrl: "https://archive.org/download/el-argentino/Ciudad%20En%20Rojo.mp4",
   cast: [
-    { name: "Rafael Ernesto Hernández", role: "Protagonista" },
-    { name: "Eman Xor Oña", role: "Protagonista" },
+    { name: "Rafael Ernesto Hernández", role: "" },
+    { name: "Eman Xor Oña", role: "" },
+    { name: "Carlos Enrique Almirante", role: "" },
+    { name: "Leonardo Benítez", role: "" },
     { name: "Fernando Hechavarría", role: "" },
     { name: "Mario Guerra", role: "" }
   ]
@@ -3382,7 +3393,8 @@ const movies2000s: Movie[] = [
   videoUrl: "https://archive.org/download/los-dioses-rotos_202601/EL%20PREMIO%20FLACO%20VCD.mp4",
   cast: [
     { name: "Rosa Vasconcelos", role: "Iluminada" },
-    { name: "Alina Rodríguez", role: "Vecina" },
+    { name: "Alina Rodríguez", role: "" },
+    { name: "Blanca Rosa Blanco", role: "Azucena del Río" },
     { name: "Carlos Gonzalvo", role: "" }
   ]
 },
@@ -3399,7 +3411,8 @@ const movies2000s: Movie[] = [
   videoUrl: "https://archive.org/download/los-dioses-rotos_202601/La%20anunciacion.mp4",
   cast: [
     { name: "Verónica Lynn", role: "Amada" },
-    { name: "Héctor Noas", role: "Hijo" }
+    { name: "Héctor Noas", role: "Hijo" },
+    { name: "Broselianda Hernández", role: "" }
   ]
 },
   {
