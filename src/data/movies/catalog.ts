@@ -1439,13 +1439,13 @@ const movies1980s: Movie[] = [
     trailerUrl: "https://www.youtube.com/embed/xWEimAgTGic",
     cast: [
       { name: "Beatriz Valdés", role: "Rachel" },
-      { name: "César Évora", role: "Adolfo" },
+      { name: "César Évora", role: "" },
       { name: "Omar Valdés", role: "Federico" },
       { name: "Isabel Moreno", role: "" },
       { name: "Jorge Martínez", role: "" },
       { name: "Miguel Gutiérrez", role: "" },
       { name: "Miguel Navarro", role: "" },
-      { name: "Carlos Cruz", role: "" }
+      { name: "Carlos Cruz", role: "Adolfito" }
     ],
     notes: "Ganadora del primer Goya a Mejor Película Extranjera de Habla Hispana."
   },
