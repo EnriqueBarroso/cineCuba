@@ -3,6 +3,10 @@
  * para uso local (no se suben a git: la carpeta exports/ está en .gitignore).
  *
  * Uso:  npm run export:catalog        (equivale a: tsx scripts/export-catalog.ts)
+ *       tsx scripts/export-catalog.ts --web dist
+ *         Solo el HTML, en dist/catalogo-busqueda.html. Lo usa `npm run build`, así que cada
+ *         despliegue de Vercel publica el buscador al día en https://cine-cubano.com/catalogo-busqueda
+ *         (página oculta: noindex, fuera del sitemap y de los menús).
  *
  * Genera, en exports/ (raíz del repo):
  *   - catalogo.csv              UTF-8 con BOM, separador ";" (se abre con doble clic en Excel en español)
@@ -352,6 +356,7 @@ const HTML_TEMPLATE = String.raw`<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>Catálogo CineCuba — búsqueda local</title>
 <style>
   :root { --bg:#0a0a0a; --panel:#121212; --line:#262626; --text:#ededed; --muted:#9ca3af; --gold:#d1a347; --ok:#4ade80; --bad:#f87171; }
@@ -884,6 +889,17 @@ async function main() {
   const identityEntries = buildIdentityEntries(data);
   const actorRows = buildActorRows(data, rows);
   const { list: directorRows, splitSagas } = buildDirectorRows(data, rows);
+
+  // Modo web (build): solo el buscador HTML, dentro de la carpeta publicada.
+  const webIndex = process.argv.indexOf("--web");
+  if (webIndex !== -1) {
+    const webDir = resolve(ROOT, process.argv[webIndex + 1] ?? "dist");
+    mkdirSync(webDir, { recursive: true });
+    const webPath = resolve(webDir, "catalogo-busqueda.html");
+    writeFileSync(webPath, toHtml(rows, actorRows, directorRows), "utf-8");
+    console.log(`✓ Buscador del catálogo (${rows.length} entradas) publicado en ${relative(ROOT, webPath)}`);
+    return;
+  }
 
   mkdirSync(OUT_DIR, { recursive: true });
   const csvPath = resolve(OUT_DIR, "catalogo.csv");
