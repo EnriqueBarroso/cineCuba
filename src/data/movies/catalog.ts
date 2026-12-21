@@ -1986,7 +1986,7 @@ const movies1990s: Movie[] = [
     cast: [
       { name: "Isabel Santos", role: "Nancy" },
       { name: "Luis Alberto García", role: "Lombardi" },
-      { name: "Mirta Ibarra", role: "Personaje" },
+      { name: "Mirta Ibarra", role: "" },
       { name: "Miguel Gutiérrez", role: "" },
       { name: "Alicia Bustamante", role: "" },
       { name: "Ernesto Tapia", role: "" },
@@ -2060,7 +2060,7 @@ const movies1990s: Movie[] = [
     videoUrl: "https://archive.org/download/el-elefante-y-la-bicicleta/El%20Elefante%20y%20la%20Bicicleta.mp4",
     cast: [
       { name: "Luis Alberto García", role: "Jefe del pueblo" },
-      { name: "Lilliam Vega", role: "Personaje" }
+      { name: "Lilliam Vega", role: "" }
     ],
     notes: "Una celebración poética del cine."
   },
@@ -2080,8 +2080,9 @@ const movies1990s: Movie[] = [
     ],
     videoUrl: 'https://archive.org/download/madagascar_202601/Madagascar.mp4',
     cast: [
-      { name: "Laura de la Uz", role: "Laura" },
-      { name: "Zaida Castellanos", role: "Laura madre" },
+      { name: "Zaida Castellanos", role: "" },
+      { name: "Laura de la Uz", role: "" },
+      { name: "Elena Bolaños", role: "" },
       { name: "Jorge Molina", role: "" },
       { name: "Roberto Delgado", role: "" },
       { name: "Nancy Rodríguez", role: "" }
