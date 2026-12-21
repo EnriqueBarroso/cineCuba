@@ -362,9 +362,15 @@ export const actors: Actor[] = [
   {
     id: 'aramis-delgado',
     name: 'Aramís Delgado',
+    birthYear: 1942,
+    birthPlace: 'La Habana, Cuba',
     nationality: 'Cubano',
-    biography: '',
-    awards: [],
+    photo: '/images/actors/aramis-delgado.jpg',
+    biography:
+      "Aramís Delgado nació en La Habana el 25 de abril de 1942. Se inició en grupos de aficionados de las Brigadas Juveniles y del MINFAR, y en 1962 entró como actor profesional en el grupo de teatro Rita Montaner. Se formó con Adela Escartín, Vicente y Raquel Revuelta y José Antonio Rodríguez, entre otros. Formó parte de Los Doce desde 1968 y de Teatro Estudio entre 1969 y 1983, año en que pasó a El Buscón; con Héctor Quintero hizo comedias como La última carta de la baraja. Ha actuado en más de ochenta obras de teatro y en giras por Europa y América Latina. En el cine debutó en Soy Cuba (1964), de Mijaíl Kalatózov, y ha trabajado en más de treinta películas, entre ellas Lucía, La primera carga al machete, Baraguá, Amor vertical (1997), Mambí (1998), José Martí: el ojo del canario y Pablo (2012). En televisión es conocido por telenovelas como Magdalena, Entre mamparas, Si me pudieras querer y Las huérfanas de la Obrapía. En 2023 recibió el Premio Nacional de Teatro.",
+    awards: [
+      "Premio Nacional de Teatro — Cuba (2023)",
+    ],
   },
   {
     id: 'ariadna-gil',
@@ -409,6 +415,19 @@ export const actors: Actor[] = [
     awards: [
       'Premio Adolfo Llauradó de Actuación en Cine — por Conducta (2013)',
       'Doble nominación al Premio Caricato — por La emboscada y El acompañante (2016)',
+    ],
+  },
+  {
+    id: 'armando-tomey',
+    name: 'Armando Tomey',
+    birthYear: 1955,
+    birthPlace: 'Camagüey, Cuba',
+    nationality: 'Cubano',
+    photo: '/images/actors/armando-tomey.jpg',
+    biography:
+      "Armando Tomey Díaz nació en Camagüey en 1955. Se licenció en Artes Escénicas en el Instituto Superior de Arte en 1981 y se formó en el teatro, donde interpretó a Aniceto en Andoba, a Leonardo en Bodas de sangre, con dirección de Berta Martínez, y a Tartufo en la obra de Molière. En la televisión se dio a conocer con la telenovela Sol de batey y durante tres décadas fue una presencia habitual en telenovelas, series policiacas, comedias y programas infantiles. Su papel de Mario en la telenovela La cara oculta de la luna le valió el premio de actuación masculina del Festival de la Televisión. En el cine protagonizó Kangamba (2008), de Rogelio París, su primera película con el ICAIC, y trabajó en las coproducciones italocubanas El soñador (2004) y Cuando la verdad despierta (2008). En 2013 se instaló en Miami con su familia, donde ha seguido trabajando en el teatro y la televisión.",
+    awards: [
+      "Premio de Actuación Masculina — Festival de la Televisión Cubana, por La cara oculta de la luna",
     ],
   },
   {
@@ -898,7 +917,8 @@ export const actors: Actor[] = [
     id: 'eman-xor-ona',
     name: 'Eman Xor Oña',
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Eman Xor Oña se crió en el barrio de Los Quemados, en Marianao (La Habana). En la televisión cubana trabajó en las telenovelas Las huérfanas de la Obrapía (2000), La cara oculta de la luna (2005) y Bajo el mismo sol (2011). En el cine ha intervenido en una decena de películas, entre ellas Frutas en el café (2005), Malas temporadas (2005), Los dioses rotos (2008), Ciudad en rojo, La mirada (2010) y AM-PM (2023). En 2016 actuó en la producción de la ópera Carmen del Théâtre du Châtelet de París, su primera experiencia en el teatro musical.",
     awards: [],
   },
   {
@@ -1377,8 +1397,12 @@ export const actors: Actor[] = [
   {
     id: 'jacqueline-arenal',
     name: 'Jacqueline Arenal',
+    birthYear: 1968,
+    birthPlace: 'La Habana, Cuba',
     nationality: 'Cubana',
-    biography: '',
+    photo: '/images/actors/jacqueline-arenal.jpg',
+    biography:
+      "Jacqueline Arenal Farré nació en La Habana el 10 de abril de 1968, hija del escritor y dramaturgo Humberto Arenal y de la actriz Martha Farré. Estudió ballet clásico en la Escuela Nacional de Ballet antes de formarse como actriz en el Instituto Superior de Arte, donde se graduó en 1990. En el cine trabajó en Plaff o demasiado miedo a la vida (1988), de Juan Carlos Tabío, El siglo de las luces (1992), de Humberto Solás, y Un paraíso bajo las estrellas (1999), de Gerardo Chijona. En la televisión cubana se hizo muy popular con el personaje de Verena Contreras en la telenovela Tierra brava (1997), y participó también en Si me pudieras querer (1998) y Ellas son así de feas (1999). Fuera de Cuba intervino en El misterio Galíndez, de Gerardo Herrero, y en Las cinco obstrucciones (2003), de Lars von Trier. En 2005 se estableció en Colombia con un contrato de RCN Televisión, donde actuó en series como Los Reyes. Más tarde interpretó a Greta Volcán en la serie de Netflix Pálpito (2022).",
     awards: [],
   },
   {
@@ -1478,9 +1502,15 @@ export const actors: Actor[] = [
   {
     id: 'jorge-cao',
     name: 'Jorge Cao',
+    birthPlace: 'Caibarién, Villa Clara, Cuba',
     nationality: 'Cubano',
-    biography: '',
-    awards: [],
+    photo: '/images/actors/jorge-cao.jpg',
+    biography:
+      "Jorge Cao nació en Caibarién, en la antigua provincia de Las Villas. Ganó por oposición una beca para la Academia de Artes Dramáticas de La Habana, donde se graduó en 1964, y amplió estudios en el Instituto Lunacharski de Moscú. En el teatro cubano trabajó en obras como Cyrano de Bergerac, El burgués gentilhombre y Fulgor y muerte de Joaquín Murrieta, y en la televisión en la serie Shiralad. En el cine participó en Plácido (1986), de Sergio Giral; Plaff o demasiado miedo a la vida (1988), de Juan Carlos Tabío, y Derecho de asilo (1993), de Octavio Cortázar. En diciembre de 1994 se instaló en Colombia, donde ha desarrollado la mayor parte de su carrera en la televisión, con telenovelas como Pecado santo (1995), La mujer del presidente (1997), La venganza (2002) y Pasión de gavilanes (2003), en la que interpretó al coronel Martín Acevedo. Tiene también la nacionalidad colombiana.",
+    awards: [
+      "Premio India Catalina al Mejor Actor Extranjero — Festival de Cine de Cartagena (1996)",
+      "Premio Mara al Mejor Primer Actor — por La mujer del presidente (1997)",
+    ],
   },
   {
     id: 'jorge-garcia-porrua',
@@ -1721,6 +1751,14 @@ export const actors: Actor[] = [
     name: 'Liberto Rabal',
     nationality: 'Español',
     biography: '',
+    awards: [],
+  },
+  {
+    id: 'lili-renteria',
+    name: 'Lili Rentería',
+    nationality: 'Cubana',
+    biography:
+      "Lili Rentería debutó en el cine en Los sobrevivientes, de Tomás Gutiérrez Alea, y se graduó en la Escuela Nacional de Arte en 1982. Durante años presentó el programa Para bailar en la televisión cubana, y en el cine trabajó en Tiempo de amar (1983), Una casa colonial (1984) y Amor en campo minado (1987). En el teatro formó parte durante seis años de Teatro Irrumpe, el grupo de Roberto Blanco, y actuó en El rey Lear con Carlos Díaz. En 1991 salió de Cuba para dar talleres de teatro en Venezuela, donde también hizo telenovelas, y después vivió en Argentina antes de instalarse en Miami. Allí fundó la compañía Teatro Abanico y fue cofundadora de la escuela Arts & Minds Center. Tras nueve años sin poder entrar en Cuba, volvió a un escenario de La Habana en 2013 con Ana en el trópico, de Nilo Cruz, dirigida por Carlos Díaz con Teatro El Público.",
     awards: [],
   },
   {
@@ -2018,9 +2056,16 @@ export const actors: Actor[] = [
   {
     id: 'miriam-learra',
     name: 'Miriam Learra',
+    birthYear: 1936,
+    birthPlace: 'La Habana, Cuba',
+    deathYear: 2025,
     nationality: 'Cubana',
-    biography: '',
-    awards: [],
+    biography:
+      "Miriam Obdulia Learra Roig nació en La Habana el 19 de noviembre de 1936. En 1962 entró en el taller de actuación de Julio Matos y poco después obtuvo una beca para estudiar actuación y dirección en la DAMU de Praga, donde se graduó en 1966. Ese año ingresó en Teatro Estudio, grupo que dirigió entre 1993 y 1995, y desde los años noventa trabajó con la Compañía Hubert de Blanck. Entre sus montajes figuran La ronda, Doña Rosita la soltera, Bodas de sangre, Galileo Galilei y Don Gil de las calzas verdes. Fue profesora de la Escuela Nacional de Arte y presidió la sección de teatro de la Asociación de Artes Escénicas de la UNEAC. En el cine trabajó en Un día de noviembre (1972), de Humberto Solás, El brigadista (1977), Aquella larga noche (1979), Mambí (1998) y Esther en alguna parte (2013). En televisión intervino en La séptima familia, Las honradas, El año que viene, Entre mamparas y Tierra brava. Murió en La Habana en octubre de 2025, a los 88 años.",
+    awards: [
+      "Premio a la Mejor Actuación Femenina — Festival de Teatro de La Habana (primera edición)",
+      "Premio a la Mejor Actuación Femenina — Festival de Teatro de Sitges",
+    ],
   },
   {
     id: 'miriam-socarras',
@@ -2191,8 +2236,10 @@ export const actors: Actor[] = [
   {
     id: 'orlando-casin',
     name: 'Orlando Casín',
+    deathYear: 2019,
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Orlando Casín trabajó en la televisión, el teatro y el cine cubanos entre 1967 y 1991, y en 1979 se licenció en Historia del Arte por la Universidad de La Habana. Fue un rostro habitual de la televisión de los años setenta y ochenta, con títulos como la serie de aventuras Hermanos y la telenovela La séptima familia, y participó en más de quince películas, entre ellas Tiempo de amar (1983), De tal Pedro, tal astilla (1985) y Plácido (1986). A comienzos de los noventa se trasladó a Venezuela, donde trabajó para Venevisión en nueve telenovelas, y en 1997 se instaló en Miami. Allí intervino en telenovelas como Aguamarina, La mujer de mi vida, Enamorada y La revancha, colaboró con Radio Martí y actuó en el Teatro Trail. Murió en Miami el 28 de abril de 2019, a los 71 años, a causa de un cáncer.",
     awards: [],
   },
   {
@@ -2340,6 +2387,14 @@ export const actors: Actor[] = [
     name: 'Rafael Ernesto Hernández',
     nationality: 'Cubano',
     biography: '',
+    awards: [],
+  },
+  {
+    id: 'rafael-lahera',
+    name: 'Rafael Lahera',
+    nationality: 'Cubano',
+    biography:
+      "Rafael Lahera, conocido como Felito Lahera, empezó en el movimiento de aficionados como figurante y doble, y pasó por el Ejército Juvenil del Trabajo, donde obtuvo un premio de actuación. En la televisión debutó en el espacio Aventuras y después trabajó en el Teatro de Arte Popular y en el teatro profesional con Eugenio Hernández Espinosa. Formó parte de grupos como Anaquillé, Teatro Caribeño y Teatro El Público, con el que hizo La gaviota, Así es si así os parece y Réquiem por Yarini. En la televisión interpretó a Yassel en la telenovela La cara oculta de la luna. En el cine dio vida a Santos en Barrio Cuba (2005), de Humberto Solás, al capitán Mayito en Kangamba (2008) y a Carlos Manuel de Céspedes en El Mayor (2020), y trabajó también en Boleto al paraíso, El regreso (2018) y Agosto, de Armando Capó. Tras unos cuatro años en Colombia se instaló en Miami, donde sigue trabajando en series de televisión y en el teatro.",
     awards: [],
   },
   {
@@ -2970,6 +3025,15 @@ export const actors: Actor[] = [
     name: 'Wember Bros',
     nationality: 'Cubano',
     biography: '',
+    awards: [],
+  },
+  {
+    id: 'yadier-fernandez',
+    name: 'Yadier Fernández',
+    birthPlace: 'El Cerro, La Habana, Cuba',
+    nationality: 'Cubano',
+    biography:
+      "Yadier Fernández nació en el municipio del Cerro, en La Habana. Sin formación académica, aprendió el oficio junto a actores veteranos como Reinaldo Miravalles, Albertico Pujol y Luis Alberto García, y se dio a conocer en la televisión con el personaje de Lino en la telenovela Oh, La Habana. Trabajó también en el teleplay Aficionada a la fotografía y en las series Coco verde y Deporte y amor. En el cine Pavel Giroud lo eligió para Omertá (2008) tras verlo en televisión, e interpretó a Esteban en Casa vieja (2010), de Lester Hamlet. Protagonizó El regreso (2018), dirigida por Blanca Rosa Blanco y Alberto Luberta, y participó en Buscando a Casal, de Jorge Luis Sánchez. Ha trabajado también en España.",
     awards: [],
   },
   {
