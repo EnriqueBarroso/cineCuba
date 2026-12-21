@@ -1819,8 +1819,8 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
-    id: 'luis-alberto-garcia',
-    name: 'Luis Alberto García',
+    id: 'luis-alberto-garcia-hijo',
+    name: 'Luis Alberto García (hijo)',
     birthYear: 1961,
     birthPlace: 'La Habana, Cuba',
     nationality: 'Cubano',

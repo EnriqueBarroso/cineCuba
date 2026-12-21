@@ -152,7 +152,7 @@ export const sagas: Saga[] = [
       },
     ],
     cast: [
-      { name: "Luis Alberto García", role: "Nicanor O'Donnell" },
+      { name: "Luis Alberto García (hijo)", role: "Nicanor O'Donnell" },
       { name: "Néstor Jiménez", role: "Rodríguez" },
       { name: "Osvaldo Doimeadiós", role: "Elenco recurrente" },
       { name: "Mario Guerra", role: "Elenco recurrente" },
@@ -230,7 +230,7 @@ export const sagas: Saga[] = [
     ],
     cast: [
       { name: "Patricio Wood", role: "Carlos Manuel" },
-      { name: "Luis Alberto García", role: "Antonio" },
+      { name: "Luis Alberto García (hijo)", role: "Antonio" },
       { name: "Isabel Santos", role: "protagonista" },
       { name: "Beatriz Valdés", role: "protagonista" },
       { name: "Rolando Brito", role: "Ignacio" },

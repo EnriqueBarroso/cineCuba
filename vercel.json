@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/actor/luis-alberto-garcia",
+      "destination": "/actor/luis-alberto-garcia-hijo",
+      "statusCode": 301
+    },
+    {
       "source": "/director/alberto-luberta",
       "destination": "/director/alberto-luberta-martinez",
       "statusCode": 301

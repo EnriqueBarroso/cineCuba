@@ -1386,7 +1386,7 @@ const movies1980s: Movie[] = [
     videoUrl: "https://archive.org/download/clandestinos-01/Clandestinos01.mp4",
     trailerUrl: "https://www.youtube.com/embed/E5UI-pav-Xo",
     cast: [
-      { name: "Luis Alberto García", role: "Ernesto" },
+      { name: "Luis Alberto García (hijo)", role: "Ernesto" },
       { name: "Isabel Santos", role: "Nereida" },
       { name: "Susana Pérez", role: "" },
       { name: "Amado del Pino", role: "" },
@@ -1417,7 +1417,7 @@ const movies1980s: Movie[] = [
       { name: "Daisy Granados", role: "Concha" },
       { name: "Thais Valdés", role: "Clarita" },
       { name: "Raúl Pomares", role: "" },
-      { name: "Luis Alberto García", role: "José Ramón" },
+      { name: "Luis Alberto García (hijo)", role: "José Ramón" },
       { name: "Jorge Cao", role: "" },
       { name: "Alicia Bustamante", role: "" },
       { name: "Ana Vivian Mora", role: "" },
@@ -1890,7 +1890,7 @@ const movies1990s: Movie[] = [
       { name: "Álvaro de Luna", role: "" },
       { name: "Rubén Breña", role: "" },
       { name: "José Raúl Cruz", role: "" },
-      { name: "Luis Alberto García", role: "" },
+      { name: "Luis Alberto García (hijo)", role: "" },
       { name: "Aramis Delgado", role: "" },
       { name: "René de la Cruz", role: "" },
       { name: "Miriam Learra", role: "" }
@@ -1985,7 +1985,7 @@ const movies1990s: Movie[] = [
     ],
     cast: [
       { name: "Isabel Santos", role: "Nancy" },
-      { name: "Luis Alberto García", role: "Lombardi" },
+      { name: "Luis Alberto García (hijo)", role: "Lombardi" },
       { name: "Mirta Ibarra", role: "" },
       { name: "Miguel Gutiérrez", role: "" },
       { name: "Alicia Bustamante", role: "" },
@@ -2059,7 +2059,7 @@ const movies1990s: Movie[] = [
     ],
     videoUrl: "https://archive.org/download/el-elefante-y-la-bicicleta/El%20Elefante%20y%20la%20Bicicleta.mp4",
     cast: [
-      { name: "Luis Alberto García", role: "Jefe del pueblo" },
+      { name: "Luis Alberto García (hijo)", role: "" },
       { name: "Lilliam Vega", role: "" }
     ],
     notes: "Una celebración poética del cine."
@@ -2111,7 +2111,7 @@ const movies1990s: Movie[] = [
       { name: "Jorge Perugorría", role: "Mariano" },
       { name: "Raúl Eguren", role: "Cándido" },
       { name: "Pedro Fernández", role: "Ramón" },
-      { name: "Luis Alberto García", role: "Tony" },
+      { name: "Luis Alberto García (hijo)", role: "Tony" },
       { name: "Conchita Brando", role: "Yoyita" },
       { name: "Suset Pérez Malberti", role: "Ikú" },
       { name: "Asenet Rodríguez", role: "Mujer de luto" },
@@ -2240,7 +2240,7 @@ const movies1990s: Movie[] = [
       { name: "Festival de La Habana", year: 1997, category: "Premio del Público" }
     ],
     cast: [
-      { name: "Luis Alberto García", role: "Ignacio" },
+      { name: "Luis Alberto García (hijo)", role: "Miguelito" },
       { name: "Sirio Soto", role: "" },
       { name: "Bárbaro Marín", role: "" },
       { name: "Néstor Jiménez", role: "El Chino" },
@@ -2265,7 +2265,7 @@ const movies1990s: Movie[] = [
       { name: "Premios Goya", year: 2000, category: "Mejor Película Extranjera de Habla Hispana" }
     ],
     cast: [
-      { name: "Luis Alberto García", role: "Elpidio" },
+      { name: "Luis Alberto García (hijo)", role: "Elpidio" },
       { name: "Coralia Veloz", role: "Julia" },
       { name: "Isabel Santos", role: "" },
       { name: "Claudia Rojas", role: "Mariana" },
@@ -2319,6 +2319,7 @@ const movies1990s: Movie[] = [
       { name: "Daisy Granados", role: "Amanda" },
       { name: "Laura Ramos", role: "Amanda joven" },
       { name: "Doren Granados", role: "Amanda niña" },
+      { name: "Luis Alberto García (hijo)", role: "Fernando" },
       { name: "Luisa Pérez Nieto", role: "Madre de Amanda" },
       { name: "Rogelio Blaín", role: "Padre de Amanda" },
       { name: "Consuelo Vidal", role: "" },
@@ -2348,7 +2349,7 @@ const movies1990s: Movie[] = [
       { name: "Jacqueline Arenal", role: "Sonia" },
       { name: "José Manuel (Lítico) Rodríguez", role: "Promedio" },
       { name: "Alicia Bustamante", role: "Josefa" },
-      { name: "Luis Alberto García", role: "Maestro de ceremonias / policía" },
+      { name: "Luis Alberto García (hijo)", role: "Maestro de ceremonias / policía" },
     ]
   },
   {
@@ -2845,7 +2846,7 @@ const movies2000s: Movie[] = [
       { name: "Festival de La Habana", year: 2004, category: "Premio de la Popularidad" }
     ],
     cast: [
-      { name: "Luis Alberto García", role: "Julio" },
+      { name: "Luis Alberto García (hijo)", role: "Julio" },
       { name: "Susana Pérez", role: "Esposa" }
     ]
   },
@@ -3407,7 +3408,7 @@ const movies2000s: Movie[] = [
       { name: "Mirella Guillot", role: "" },
       { name: "Carlos González", role: "" },
       { name: "Jorge Perugorría", role: "" },
-      { name: "Luis Alberto García", role: "" },
+      { name: "Luis Alberto García (hijo)", role: "" },
       { name: "Rigoberto Ferrera", role: "" },
       { name: "Raúl Espinosa", role: "" },
       { name: "Leonardo Pérez", role: "" }
@@ -3435,7 +3436,7 @@ const movies2000s: Movie[] = [
       { name: "Liety Chaviano", role: "" },
       { name: "Carlos Enrique Almirante", role: "" },
       { name: "Ana de Armas", role: "" },
-      { name: "Luis Alberto García", role: "" },
+      { name: "Luis Alberto García (hijo)", role: "" },
       { name: "Carla Sánchez", role: "" },
       { name: "Yailene Sierra", role: "" },
       { name: "Armando Fernández Soler", role: "" },
@@ -3837,7 +3838,7 @@ const movies2010s: Movie[] = [
     { name: "Reinaldo Miravalles", role: "Lino" },
     { name: "Enrique Molina", role: "Larry" },
     { name: "Daisy Granados", role: "Maruja" },
-    { name: "Luis Alberto García", role: "Teniente Chang" },
+    { name: "Luis Alberto García (hijo)", role: "Teniente Chang" },
     { name: "Laura de la Uz", role: "Ofelia" },
     { name: "Héctor Medina", role: "Ismael" },
     { name: "Danae Hernández", role: "Sofía" },
@@ -3973,7 +3974,7 @@ const movies2010s: Movie[] = [
   trailerUrl: "",
   cast: [
     { name: "Laura de la Uz", role: "" },
-    { name: "Luis Alberto García", role: "" },
+    { name: "Luis Alberto García (hijo)", role: "" },
     { name: "Alina Rodríguez", role: "" },
     { name: "Jorge Perugorría", role: "" },
     { name: "Mario Guerra", role: "" },
@@ -4216,7 +4217,7 @@ const movies2010s: Movie[] = [
     cast: [
       { name: "Héctor Medina", role: "Jesús" },
       { name: "Jorge Perugorría", role: "Ángel" },
-      { name: "Luis Alberto García", role: "" },
+      { name: "Luis Alberto García (hijo)", role: "" },
       { name: "Renata Maikel Machín Blanco", role: "" },
       { name: "Laura Alemán", role: "" }
     ]
@@ -4319,7 +4320,7 @@ const movies2010s: Movie[] = [
     ],
     cast: [
       { name: "Isabel Santos", role: "Mayra" },
-      { name: "Luis Alberto García", role: "Esteban" }
+      { name: "Luis Alberto García (hijo)", role: "Esteban" }
     ],
     notes: "País: Cuba. Guion de Lester Hamlet y Mijaíl Rodríguez, adaptación de la obra de teatro Weekend en Bahía, de Alberto Pedro. Banda sonora original de Harold López Nussa. Duración: 93 min según el archivo de archive.org; 92 min según Cuba50 y OnCuba. Año: 2016 según EcuRed (estreno en el Festival de La Habana, diciembre de 2016); el item de archive.org y el estreno comercial en Cuba (febrero-marzo de 2017) apuntan a 2017."
   },
@@ -4532,7 +4533,7 @@ const movies2010s: Movie[] = [
     trailerUrl: "",
     awards: [],
     cast: [
-      { name: "Luis Alberto García", role: "Barman" },
+      { name: "Luis Alberto García (hijo)", role: "Barman" },
       { name: "Enrique Molina", role: "Manolo" }
     ],
     notes: "País: Cuba (producción independiente). Producción: Green Line Pictures y Fenix Pictures, en asociación con Producciones de la 5ta Avenida y con la colaboración especial de Teatro El Público. Rodada en La Habana. Filmaffinity la lista como coproducción Ecuador-Alemania-Cuba y Cinando como producción de EE. UU.; los títulos de la copia mencionan a Green Line Pictures, Medaril S.A. y Producciones de la 5ta Avenida. Agradece a la Oficina de Creación Artística del ICAIC y al Festival de Cine Pobre de Gibara."
@@ -4576,7 +4577,7 @@ const movies2010s: Movie[] = [
       { name: "Salvador Sánchez", role: "Alacrán" },
       { name: "Camille Natta", role: "Camille" },
       { name: "Enrique Molina", role: "Alberto" },
-      { name: "Luis Alberto García", role: "" },
+      { name: "Luis Alberto García (hijo)", role: "" },
       { name: "Azalia Ortiz", role: "Conchita" },
       { name: "Juan Carlos Colombo", role: "" },
       { name: "Santiago Alfonso", role: "" },
@@ -4600,7 +4601,7 @@ const movies2010s: Movie[] = [
       { name: "Jorge Perugorría", role: "Teniente Mario Conde" },
       { name: "Juana Acosta", role: "Karina" },
       { name: "Carlos Enrique Almirante", role: "Sargento Manuel Palacios" },
-      { name: "Luis Alberto García", role: "Carlos «el Flaco»" },
+      { name: "Luis Alberto García (hijo)", role: "Carlos «el Flaco»" },
       { name: "Enrique Molina", role: "Mayor Antonio Rangel" },
       { name: "Vladimir Cruz", role: "Fabricio" },
       { name: "Mariam Hernández", role: "Lissette Núñez" },
