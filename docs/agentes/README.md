@@ -24,5 +24,5 @@ Tres agentes trabajan sobre el catálogo, cada uno con su guía:
 - `npx tsc --noEmit` sin errores.
 - `npm run lint` sin errores nuevos.
 - `npm run build` sin errores (genera el sitemap, comprueba `routeIds.ts` y la codificación de `dist/`).
-- `npm run export:catalog` para regenerar el catálogo HTML local (`exports/catalogo-busqueda.html`, no se sube a git).
+- `npm run export:catalog` para regenerar el catálogo HTML local (`exports/catalogo-busqueda.html`, no se sube a git). No hace falta para Enrique: cada despliegue de Vercel publica el buscador al día en https://cine-cubano.com/catalogo-busqueda (página oculta, noindex).
 - Informe corto: qué se añadió, fuentes usadas, dudas abiertas para Enrique y tareas para los otros agentes.
