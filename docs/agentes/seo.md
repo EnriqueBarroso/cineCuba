@@ -30,4 +30,4 @@ Mejora cómo aparecen las páginas en Google. Lee antes [README.md](README.md) (
 - **Osvaldo Doimeadiós:** nombre completo (una sola fuente).
 - **José Massip:** su cargo en la UNEAC (una sola fuente).
 - **Elio Mesa:** sin datos nuevos fiables.
-- **Fotos:** José Massip, Elio Mesa y Nicolás Guillén Landrián.
+- **Fotos:** Elio Mesa y Nicolás Guillén Landrián (Enrique no las tiene).

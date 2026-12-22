@@ -52,6 +52,7 @@ import jorgeDyszelPhoto from "@/assets/directors/jorge-dyszel.jpg";
 import virgenTabaresPhoto from "@/assets/directors/virgen-tabares.jpg";
 import carlosLechugaPhoto from "@/assets/directors/carlos-lechuga.jpg";
 import santiagoAlvarezPhoto from "@/assets/directors/santiago-alvarez.jpg";
+import joseMassipPhoto from "@/assets/directors/jose-massip.jpg";
 import charlieMedinaPhoto from "@/assets/directors/charlie-medina.jpg";
 import marianoBarrosoPhoto from "@/assets/directors/mariano-barroso.jpg";
 import manuelGutierrezAragonPhoto from "@/assets/directors/manuel-gutierrez-aragon.jpg";
@@ -916,6 +917,7 @@ export const directors: Director[] = [
   {
     id: "jose-massip",
     name: "José Massip",
+    photo: joseMassipPhoto,
     birthYear: 1926,
     deathYear: 2014,
     nationality: "Cubano",
