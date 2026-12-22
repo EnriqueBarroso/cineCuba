@@ -1,3 +1,5 @@
+import { isFeminine, withNationality } from "@/lib/people";
+
 /** Campo `director` de una película: un nombre, o varios para obras colectivas. */
 export type DirectorField = string | string[];
 
@@ -29,16 +31,13 @@ export const sortByMovieCount = <D extends { name: string }>(
     .map((director) => ({ director, movieCount: moviesOfDirector(list, director.name).length }))
     .sort((a, b) => b.movieCount - a.movieCount || a.director.name.localeCompare(b.director.name, "es"));
 
-/**
- * «Director» o «Directora» según el género gramatical de `nationality` («Cubana», «Española»...).
- * Por eso `nationality` debe concordar con la persona.
- */
+/** «Director» o «Directora» (ver `isFeminine`). */
 export const directorRole = (person: { nationality: string }): string =>
-  /^\S*a(\s|$)/.test(person.nationality) ? "Directora" : "Director";
+  isFeminine(person) ? "Directora" : "Director";
 
 /** «Directora cubana», «Director español»: para alt y descripciones. */
 export const directorRoleLabel = (person: { nationality: string }): string =>
-  `${directorRole(person)} ${person.nationality.charAt(0).toLowerCase()}${person.nationality.slice(1)}`;
+  withNationality(directorRole(person), person);
 
 /** Sagas cuyo campo `director` incluye a `name`. */
 export const sagasOfDirector = <T extends { director: string }>(list: T[], name: string): T[] =>

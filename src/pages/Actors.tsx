@@ -9,6 +9,7 @@ import { movies } from "@/data/movies";
 import { cn } from "@/lib/utils";
 import { normalizeText } from "@/lib/text";
 import { useScrollToHash } from "@/hooks/useScrollToHash";
+import { actorRoleLabel } from "@/lib/actors";
 
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 
@@ -51,7 +52,7 @@ const ActorCard = ({ actor }: { actor: Actor }) => {
           {actor.photo && !photoError ? (
             <img
               src={actor.photo} loading="lazy" decoding="async" width={450} height={600}
-              alt={`${actor.name} - Actor cubano`}
+              alt={`${actor.name} - ${actorRoleLabel(actor)}`}
               onError={() => setPhotoError(true)}
               className="w-full h-full object-cover"
             />
