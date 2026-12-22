@@ -50,6 +50,8 @@ import carlosMarcovichPhoto from "@/assets/directors/carlos-marcovich.jpg";
 import valeriaSarmientoPhoto from "@/assets/directors/valeria-sarmiento.jpg";
 import jorgeDyszelPhoto from "@/assets/directors/jorge-dyszel.jpg";
 import virgenTabaresPhoto from "@/assets/directors/virgen-tabares.jpg";
+import carlosLechugaPhoto from "@/assets/directors/carlos-lechuga.jpg";
+import santiagoAlvarezPhoto from "@/assets/directors/santiago-alvarez.jpg";
 import charlieMedinaPhoto from "@/assets/directors/charlie-medina.jpg";
 import marianoBarrosoPhoto from "@/assets/directors/mariano-barroso.jpg";
 import manuelGutierrezAragonPhoto from "@/assets/directors/manuel-gutierrez-aragon.jpg";
@@ -923,6 +925,7 @@ export const directors: Director[] = [
   {
     id: "carlos-lechuga",
     name: "Carlos Lechuga",
+    photo: carlosLechugaPhoto,
     birthYear: 1983,
     nationality: "Cubano",
     biography: "Director y guionista cubano nacido en La Habana en 1983. Estudió en el Instituto Superior de Arte de La Habana y se especializó en guion en la Escuela Internacional de Cine y Televisión de San Antonio de los Baños. Su primer largometraje, Melaza (2012), ganó la Biznaga de Plata en el Festival de Málaga; después dirigió Santa y Andrés (2016) y Vicenta B (2022), ambas estrenadas en el Festival de Toronto. Entre sus cortometrajes están Cuca y el pollo y Los bañistas. Ha escrito además los guiones de películas como Club Habana (2010), El Edén perdido (2007) y Penumbras (2012).",
@@ -1158,6 +1161,7 @@ export const directors: Director[] = [
   {
     id: "santiago-alvarez",
     name: "Santiago Álvarez",
+    photo: santiagoAlvarezPhoto,
     birthYear: 1919,
     deathYear: 1998,
     nationality: "Cubano",
