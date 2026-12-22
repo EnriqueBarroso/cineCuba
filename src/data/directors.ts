@@ -82,6 +82,12 @@ export interface Director {
   biography: string;
   activeYears?: string;
   awards: string[];
+  /** Filmografía con fuentes, esté o no en el catálogo. Sin `year` si las fuentes no coinciden. */
+  filmography?: { title: string; year?: number }[];
+  /** Meta descripción propia (máx. 160 caracteres). Si falta, se genera con la biografía. */
+  seoDescription?: string;
+  /** Ficha sin contenido suficiente: lleva robots noindex y no entra en el sitemap. */
+  noindex?: boolean;
 }
 
 export const directors: Director[] = [
@@ -229,11 +235,28 @@ export const directors: Director[] = [
     birthYear: 1942,
     deathYear: 1974,
     nationality: "Cubana",
-    biography: "Pionera y primera mujer en dirigir un largometraje en Cuba. Su obra maestra 'De cierta manera' (1974) mezcla documental y ficción para explorar raza, género y clase en barrios marginales. Falleció trágicamente joven, dejando un legado fundamental.",
+    seoDescription: "Biografía y filmografía de Sara Gómez, la primera mujer que dirigió un largometraje en Cuba: De cierta manera y sus documentales para el ICAIC.",
+    biography: "Sara Gómez (Guanabacoa, La Habana, 1942 — La Habana, 2 de junio de 1974) fue la primera mujer que dirigió un largometraje en Cuba. Trabajó como periodista antes de entrar en el ICAIC, donde fue ayudante de dirección y colaboró con Agnès Varda en Salut les Cubains (1963). Debutó con el documental Iré a Santiago (1964) y volvió a su propio entorno en Guanabacoa: crónicas de mi familia (1966). Entre 1968 y 1969 rodó en Isla de Pinos una trilogía: En la otra isla, Una isla para Miguel e Isla del tesoro. Sus documentales tratan la raza, la clase y el lugar de la mujer en la Cuba de su tiempo. De cierta manera, su único largometraje, mezcla documental y ficción para contar la relación entre una maestra y un obrero en un barrio marginal de La Habana, y forma parte del catálogo de CineCuba. Murió de un ataque de asma a los 31 años, durante la posproducción de la película, que terminaron sus colaboradores, entre ellos Tomás Gutiérrez Alea, y que se estrenó en 1977.",
+    filmography: [
+      { title: "Iré a Santiago", year: 1964 },
+      { title: "Excursión a Vueltabajo", year: 1965 },
+      { title: "Guanabacoa: crónicas de mi familia", year: 1966 },
+      { title: "...Y tenemos sabor", year: 1967 },
+      { title: "En la otra isla", year: 1968 },
+      { title: "Una isla para Miguel", year: 1968 },
+      { title: "Isla del tesoro", year: 1969 },
+      { title: "Poder local, poder popular", year: 1970 },
+      { title: "Un documental a propósito del tránsito", year: 1971 },
+      { title: "De bateyes", year: 1971 },
+      { title: "Atención prenatal", year: 1972 },
+      { title: "Año uno", year: 1972 },
+      { title: "Mi aporte", year: 1972 },
+      { title: "Sobre horas extras y trabajo voluntario", year: 1973 },
+      { title: "De cierta manera", year: 1974 }
+    ],
     activeYears: "1961-1974",
     awards: [
-      "Reconocimiento póstumo como pionera del cine cubano",
-      "Premio a la trayectoria del Festival de Cine de La Habana"
+      "Reconocimiento póstumo como pionera del cine cubano"
     ]
   },
   {
@@ -711,7 +734,9 @@ export const directors: Director[] = [
     nationality: "Cubana",
     biography: "Directora de televisión y cine. Se destacó enormemente por sus teleplays como 'Dos en busca de una', que abordaban con realismo, humor y sensibilidad los agudos problemas de vivienda y convivencia en la sociedad cubana.",
     activeYears: "1990-presente",
-    awards: ["Premios Caracol de la UNEAC"]
+    awards: ["Premios Caracol de la UNEAC"],
+    // Una sola fuente (ENDAC) para su filmografía: fuera de Google hasta tener una segunda.
+    noindex: true
   },
   {
     id: "charlie-medina",
@@ -870,7 +895,7 @@ export const directors: Director[] = [
     photo: laurentCantetPhoto,
     birthYear: 1961,
     deathYear: 2024,
-    nationality: "Francesa",
+    nationality: "Francés",
     biography: "Director y guionista francés, nacido en Melle en 1961 y fallecido en París en 2024. Su cine, de mirada social y humanista, ganó la Palma de Oro de Cannes en 2008 con Entre los muros (La clase). Ambientó en Cuba dos de sus trabajos: dirigió el episodio La fuente del colectivo 7 días en La Habana (2012) y Regreso a Ítaca (2014), con guion suyo y de Leonardo Padura a partir de un episodio de la novela La novela de mi vida, en la que cinco amigos se reúnen en una azotea de La Habana tras años de exilio y desencanto. En CineCuba figuran estas dos obras.",
     activeYears: "1994-2021",
     awards: ["Palma de Oro del Festival de Cannes por Entre los muros (2008)", "Premio Venice Days del Festival de Venecia por Regreso a Ítaca (2014)"]
@@ -892,7 +917,7 @@ export const directors: Director[] = [
     birthYear: 1926,
     deathYear: 2014,
     nationality: "Cubano",
-    biography: "José Massip (La Habana, 1926 — 2014) fue cineasta y ensayista, una de las figuras fundadoras del cine cubano posterior a 1959. Estudió Filosofía y Letras en la Universidad de La Habana y Sociología en Harvard, y fue uno de los fundadores del ICAIC. Buena parte de su obra mira a la historia y a la figura de José Martí, como el documental Los tiempos del joven Martí (1960), premiado en el Festival de Leipzig en 1961, y el largometraje Páginas del diario de José Martí (1971). Dirigió también Baraguá (1986), película histórica sobre la Protesta de Baraguá, y la serie En silencio ha tenido que ser (1979). En 2012 recibió el Premio Nacional de Cine.",
+    biography: "José Massip (La Habana, 1926 — 2014) fue cineasta y ensayista, una de las figuras fundadoras del cine cubano posterior a 1959. Estudió Filosofía y Letras en la Universidad de La Habana y Sociología en Harvard, y fue uno de los fundadores del ICAIC. En 1955 participó con Julio García Espinosa, Tomás Gutiérrez Alea y Alfredo Guevara en El Mégano, documental considerado un antecedente del cine de la Revolución. Buena parte de su obra mira a la historia y a la figura de José Martí, como el documental Los tiempos del joven Martí (1960), premiado en el Festival de Leipzig en 1961, y el largometraje Páginas del diario de José Martí (1971). Dirigió también La decisión (1964), Baraguá (1986), película histórica sobre la Protesta de Baraguá, y la serie En silencio ha tenido que ser (1979). En 2012 recibió el Premio Nacional de Cine.",
     awards: ["Premio Nacional de Cine de Cuba (2012)"]
   },
   {
@@ -900,7 +925,7 @@ export const directors: Director[] = [
     name: "Carlos Lechuga",
     birthYear: 1983,
     nationality: "Cubano",
-    biography: "Director y guionista cubano nacido en La Habana en 1983. Estudió en el Instituto Superior de Arte de La Habana y se especializó en guion en la Escuela Internacional de Cine y Televisión de San Antonio de los Baños. Su primer largometraje, Melaza (2012), ganó la Biznaga de Plata en el Festival de Málaga; después dirigió Santa y Andrés (2016). Ha escrito además los guiones de películas como Club Habana (2010), El Edén perdido (2007) y Penumbras (2012).",
+    biography: "Director y guionista cubano nacido en La Habana en 1983. Estudió en el Instituto Superior de Arte de La Habana y se especializó en guion en la Escuela Internacional de Cine y Televisión de San Antonio de los Baños. Su primer largometraje, Melaza (2012), ganó la Biznaga de Plata en el Festival de Málaga; después dirigió Santa y Andrés (2016) y Vicenta B (2022), ambas estrenadas en el Festival de Toronto. Entre sus cortometrajes están Cuca y el pollo y Los bañistas. Ha escrito además los guiones de películas como Club Habana (2010), El Edén perdido (2007) y Penumbras (2012).",
     awards: ["Biznaga de Plata, Festival de Málaga (2013) — Melaza", "Premio SGAE de Guion Julio Alejandro (2014)"]
   },
   {
@@ -1129,6 +1154,51 @@ export const directors: Director[] = [
     nationality: "Cubano",
     biography: "Director y camarógrafo cubano. Se formó en el oficio como ayudante de cámara y después como camarógrafo, y dirigió videoclips musicales como ¿Quién fue?, de la cantante Haila. Su primer largometraje, La mirada (2010), road movie sobre un emigrante que vuelve a Cuba para la boda de su hermana, forma parte del catálogo de CineCuba. Después dirigió La guarida del topo (2011).",
     awards: []
+  },
+  {
+    id: "santiago-alvarez",
+    name: "Santiago Álvarez",
+    birthYear: 1919,
+    deathYear: 1998,
+    nationality: "Cubano",
+    seoDescription: "Biografía y filmografía de Santiago Álvarez, documentalista cubano y director del Noticiero ICAIC Latinoamericano: Now, Hanoi, martes 13 y 79 primaveras.",
+    biography: "Santiago Álvarez (8 de marzo de 1919 — La Habana, 20 de mayo de 1998) fue uno de los principales documentalistas cubanos. Estudió en Estados Unidos y en 1959 formó parte del grupo fundador del ICAIC. Desde 1960 dirigió el Noticiero ICAIC Latinoamericano, el informativo semanal de cine cuyos fondos la UNESCO inscribió después en el registro Memoria del Mundo. Trabajaba con material ajeno, como fotografías, recortes, fragmentos de películas y dibujos, y lo unía con un montaje rápido apoyado en la música. Con ese método hizo Now (1965), sobre la discriminación racial en Estados Unidos, que suele citarse como precursor del videoclip; Hanoi, martes 13 (1967), rodado en Vietnam; L.B.J. (1968); y 79 primaveras (1969), dedicado a Ho Chi Minh. En 1983 dirigió el largometraje de ficción Los refugiados de la Cueva del Muerto. El festival de documentales de Santiago de Cuba lleva su nombre.",
+    filmography: [
+      { title: "Ciclón", year: 1963 },
+      { title: "Now", year: 1965 },
+      { title: "Cerro Pelado", year: 1966 },
+      { title: "Hanoi, martes 13", year: 1967 },
+      { title: "L.B.J.", year: 1968 },
+      { title: "79 primaveras", year: 1969 },
+      { title: "El sueño del pongo", year: 1970 },
+      { title: "De América soy hijo... y a ella me debo", year: 1972 },
+      { title: "Y el cielo fue tomado por asalto", year: 1973 },
+      { title: "El tigre saltó y mató, pero morirá... morirá...", year: 1973 },
+      { title: "Abril de Vietnam en el año del gato", year: 1975 },
+      { title: "Mi hermano Fidel", year: 1977 },
+      { title: "Los refugiados de la Cueva del Muerto", year: 1983 }
+    ],
+    awards: []
+  },
+  {
+    id: "nicolas-guillen-landrian",
+    name: "Nicolás Guillén Landrián",
+    birthYear: 1938,
+    deathYear: 2003,
+    nationality: "Cubano",
+    seoDescription: "Biografía y filmografía de Nicolás Guillén Landrián, documentalista cubano censurado en su época: Coffea arábiga, Ociel del Toa y En un barrio viejo.",
+    biography: "Nicolás Guillén Landrián (Camagüey, 1938 — Miami, 23 de julio de 2003) fue documentalista y pintor, y sobrino del poeta Nicolás Guillén. Estudió Ciencias Sociales en la Universidad de La Habana y entró en el ICAIC en 1962, donde se formó con el documentalista Joris Ivens. En un barrio viejo (1963) fue premiado en el Festival de Cracovia. Después rodó en el oriente de Cuba Ociel del Toa (1965), Retornar a Baracoa (1966) y Reportaje (1966). Coffea arábiga (1968), un encargo del ICAIC sobre el plan cafetalero, mezcla rótulos, música y montaje experimental, y acabó prohibida. Buena parte de su obra fue censurada y él sufrió prisión, internamientos psiquiátricos y electrochoques. Salió del ICAIC a comienzos de los años setenta. En 1989 se exilió en Estados Unidos y vivió en Miami, donde pintó y codirigió su último documental, Inside Downtown (2001). Sus películas volvieron a verse décadas después, y Ernesto Daranas le dedicó el documental Landrián.",
+    filmography: [
+      { title: "En un barrio viejo", year: 1963 },
+      { title: "Ociel del Toa", year: 1965 },
+      { title: "Los del baile", year: 1965 },
+      { title: "Retornar a Baracoa", year: 1966 },
+      { title: "Reportaje", year: 1966 },
+      { title: "Coffea arábiga", year: 1968 },
+      { title: "Taller de Línea y 18", year: 1971 },
+      { title: "Inside Downtown", year: 2001 }
+    ],
+    awards: ["Premio en el Festival de Cine de Cracovia, por En un barrio viejo"]
   }
 ];
 

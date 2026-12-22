@@ -6,6 +6,8 @@ import { MovieCard } from "@/components/MovieGrid";
 import { useFavorites } from "@/hooks/useFavorites";
 import { genreFromSlug, genrePageTexts } from "@/data/movies/genres";
 import { getMoviesOfGenre } from "@/lib/genres";
+import { getTopActors } from "@/lib/actors";
+import { ActorLinks } from "@/components/ActorLinks";
 import NotFound from "./NotFound";
 
 const GenreDetail = () => {
@@ -18,6 +20,7 @@ const GenreDetail = () => {
   if (!genre || movies.length === 0) return <NotFound />;
 
   const count = movies.length;
+  const topActors = getTopActors(movies);
   const { title, description } = genrePageTexts(genre, count);
 
   return (
@@ -54,6 +57,13 @@ const GenreDetail = () => {
               />
             ))}
           </div>
+
+          {topActors.length > 0 && (
+            <section className="mt-16 border-t border-hairline pt-10">
+              <h2 className="font-serif text-2xl text-foreground mb-6">Actores y actrices de estas películas</h2>
+              <ActorLinks actors={topActors} />
+            </section>
+          )}
         </div>
       </main>
 

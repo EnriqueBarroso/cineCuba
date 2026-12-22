@@ -14,6 +14,10 @@ export interface Actor {
   biography: string;
   photo?: string;
   awards: string[];
+  /** Título propio para buscadores (sin el sufijo «| CineCuba»). Si falta, se usa el nombre. */
+  seoTitle?: string;
+  /** Meta descripción propia (máx. 160 caracteres). Si falta, se genera con la biografía. */
+  seoDescription?: string;
 }
 
 // Variantes ortográficas que aparecen en el catálogo → nombre canónico
@@ -245,18 +249,20 @@ export const actors: Actor[] = [
   {
     id: 'ana-de-armas',
     name: 'Ana de Armas',
+    seoTitle: 'Ana de Armas: películas y biografía',
+    seoDescription: 'Biografía de Ana de Armas, la actriz cubana de Blonde y Blade Runner 2049, y sus películas en CineCuba: Una rosa de Francia, El Edén perdido y Madrigal.',
     birthYear: 1988,
     birthPlace: 'Santa Cruz del Norte, La Habana, Cuba',
     nationality: 'Cubana',
     photo: '/images/actors/ana-de-armas.jpg',
-    biography: "Ana Celia de Armas Caso nació el 30 de abril de 1988 en Santa Cruz del Norte, La Habana. Con 14 años ingresó en la Escuela Nacional de Arte de Cuba y con solo 16 protagonizó su primera película, Una rosa de Francia (2006), rodada en Cuba junto a Jorge Perugorría. Ese papel le abrió las puertas de Madrid, donde se mudó a los 18 años y protagonizó la serie El internado durante cuatro temporadas. En 2014 dio el salto a Hollywood con una sola habitación compartida en Los Ángeles y sin hablar inglés — lo aprendió en dos años a base de audiciones y determinación. La consagración internacional llegó con Blade Runner 2049 (2017) y se consolidó con Puñales por la espalda (2019) de Rian Johnson. Su interpretación de Marilyn Monroe en Blonde (2022) le ganó nominaciones al Oscar, BAFTA, Globos de Oro y SAG Awards. Ha protagonizado también Sin tiempo para morir (2021) en la saga James Bond. Es la actriz cubana con mayor proyección internacional de la historia.",
+    biography: "Ana Celia de Armas Caso nació el 30 de abril de 1988 en Santa Cruz del Norte, La Habana. Con 14 años ingresó en la Escuela Nacional de Arte de Cuba y con solo 16 protagonizó su primera película, Una rosa de Francia (2005), rodada en Cuba junto a Jorge Perugorría. Ese papel le abrió las puertas de Madrid, donde se mudó a los 18 años y protagonizó la serie El internado durante cuatro temporadas. En 2014 dio el salto a Hollywood con una sola habitación compartida en Los Ángeles y sin hablar inglés — lo aprendió en dos años a base de audiciones y determinación. La consagración internacional llegó con Blade Runner 2049 (2017) y se consolidó con Puñales por la espalda (2019) de Rian Johnson. Su interpretación de Marilyn Monroe en Blonde (2022) le ganó nominaciones al Oscar, BAFTA, Globos de Oro y SAG Awards. Ha protagonizado también Sin tiempo para morir (2021) en la saga James Bond. Es la actriz cubana con mayor proyección internacional de la historia.",
     awards: [
       'Nominación Oscar a la Mejor Actriz — por Blonde (2023)',
       'Nominación BAFTA a la Mejor Actriz — por Blonde (2023)',
       'Nominación Globo de Oro a la Mejor Actriz de Drama — por Blonde (2023)',
       'Nominación SAG Award a la Mejor Actriz — por Blonde (2023)',
       'Nominación Globo de Oro a la Mejor Actriz de Comedia — por Puñales por la espalda (2020)',
-      'Saturn Award a la Mejor Actriz — por Puñales por la espalda (2020)',
+      'Saturn Award a la Mejor Actriz de Reparto — por Puñales por la espalda (2021)',
       'Time 100 Next — Personas más influyentes del mundo (2021)',
     ],
   },
@@ -1587,6 +1593,8 @@ export const actors: Actor[] = [
   {
     id: 'jorge-perugorria',
     name: 'Jorge Perugorría',
+    seoTitle: 'Jorge Perugorría: películas y biografía',
+    seoDescription: 'Biografía, premios y películas de Jorge Perugorría, el Diego de Fresa y chocolate: Guantanamera, Lista de espera, Miel para Oshún y más, en CineCuba.',
     birthYear: 1965,
     birthPlace: 'Wajay, La Habana, Cuba',
     nationality: 'Cubano',
@@ -1597,7 +1605,7 @@ export const actors: Actor[] = [
       'Premio Kikito al Mejor Actor — Festival de Gramado, Brasil (1994)',
       'Premio Goya a la Mejor Película Extranjera de habla hispana — por Fresa y Chocolate (1995)',
       'Nominación Oscar a la Mejor Película Extranjera — por Fresa y Chocolate (1995)',
-      'Caballo de Honor — Festival de Cine de Salamanca (2019)',
+      'Caballo de Honor — Certamen Internacional de Cortos Ciudad de Soria (2019)',
       'Premio Nacional de Cine de Cuba (2024)',
     ],
   },
@@ -2293,7 +2301,7 @@ export const actors: Actor[] = [
     birthYear: 1964,
     birthPlace: 'Holguín, Cuba',
     nationality: 'Cubano',
-    biography: "Actor, humorista y director cubano nacido en Holguín en 1964. Estudió actuación en el Instituto Superior de Arte de La Habana y, siendo aún estudiante, fundó el grupo humorístico Sala-Manca, con el que trabajó desde su graduación en 1987. Es conocido por personajes como Margot y combina el teatro, la televisión y el cine; en la pantalla grande ha participado en títulos como Amor vertical (1997) y Personal Belongings (2006). Es el padre de la actriz Andrea Doimeadiós.",
+    biography: "Actor, humorista y director cubano nacido en Holguín el 26 de noviembre de 1964. En 1982 empezó a estudiar actuación en el Instituto Superior de Arte de La Habana, donde se graduó en 1987 con Diploma de Oro. Siendo aún estudiante fundó el grupo humorístico Sala-Manca, con el que trabajó desde su graduación. Es conocido por personajes como Margot y combina el teatro, la televisión y el cine; en la pantalla grande ha participado en títulos como Amor vertical (1997), Habana Blues (2005) y Personal Belongings (2006). Ha recibido el premio Caricato de la UNEAC. Es el padre de la actriz Andrea Doimeadiós.",
     awards: [],
   },
   {

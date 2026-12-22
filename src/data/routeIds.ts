@@ -289,6 +289,8 @@ export const directorIds: string[] = [
   "alberto-luberta-martinez",
   "jonal-cosculluela",
   "alfredo-ureta",
+  "santiago-alvarez",
+  "nicolas-guillen-landrian",
 ];
 
 export const eraIds: string[] = [

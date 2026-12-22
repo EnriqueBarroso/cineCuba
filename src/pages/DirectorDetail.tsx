@@ -9,7 +9,8 @@ import { SagaPosterPlaceholder } from "@/components/SagaPosterPlaceholder";
 import { useFavorites } from "@/hooks/useFavorites";
 import { SEO } from "@/components/SEO";
 import { useBackLink } from "@/hooks/useBackLink";
-import { directorLabel, moviesOfDirector } from "@/lib/directors";
+import { directorLabel, directorRole, directorRoleLabel, moviesOfDirector, sagasOfDirector } from "@/lib/directors";
+import { absoluteUrl } from "@/lib/seo";
 
 const DirectorInitials = ({ name }: { name: string }) => {
   const initials = name
@@ -125,7 +126,7 @@ const DirectorDetail = () => {
     : [];
 
   const directorSagas = director
-    ? sagas.filter((s) => s.director.includes(director.name))
+    ? sagasOfDirector(sagas, director.name)
     : [];
 
   if (!director) {
@@ -153,9 +154,29 @@ const DirectorDetail = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title={director.name}
-        description={`Biografía y filmografía de ${director.name}. ${director.activeYears ? `Director cubano activo ${director.activeYears}. ` : ""}${director.biography.slice(0, 120)}...`}
+        description={director.seoDescription ?? `Biografía y filmografía de ${director.name}. ${director.activeYears ? `${directorRoleLabel(director)}, ${director.activeYears}. ` : ""}${director.biography.slice(0, 120)}...`}
         image={director.photo}
         url={`https://cine-cubano.com/director/${director.id}`}
+        robots={director.noindex ? "noindex, follow" : undefined}
+      />
+
+      {/* Schema.org Person */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Person",
+            name: director.name,
+            jobTitle: `${directorRole(director)} de cine`,
+            nationality: director.nationality,
+            url: `https://cine-cubano.com/director/${director.id}`,
+            ...(director.birthYear && { birthDate: String(director.birthYear) }),
+            ...(director.deathYear && { deathDate: String(director.deathYear) }),
+            description: director.biography,
+            ...(director.photo && { image: absoluteUrl(director.photo) }),
+          }),
+        }}
       />
 
       <section className="pt-32 pb-16 lg:pb-24 animate-fade-in">
@@ -178,7 +199,7 @@ const DirectorDetail = () => {
                 {director.photo ? (
                   <img
                     src={director.photo}
-                    alt={`${director.name} - Director de cine cubano`}
+                    alt={`${director.name} - ${directorRoleLabel(director)}`}
                     className="w-full h-full object-cover"
                   />
                 ) : (
@@ -190,7 +211,7 @@ const DirectorDetail = () => {
             <div className="space-y-8">
               <div className="space-y-4">
                 <span className="section-label">
-                  Director
+                  {directorRole(director)}
                 </span>
                 <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold">
                   {director.name}
@@ -240,6 +261,20 @@ const DirectorDetail = () => {
                   {director.biography}
                 </p>
               </div>
+
+              {director.filmography && (
+                <div className="space-y-4 border-t border-hairline pt-8">
+                  <h2 className="font-serif text-2xl">Filmografía seleccionada</h2>
+                  <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2">
+                    {director.filmography.map((film) => (
+                      <li key={film.title} className="text-muted-foreground pl-4 border-l-2 border-turquesa/30">
+                        {film.title}
+                        {film.year && ` (${film.year})`}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
 
               {director.awards.length > 0 && (
                 <div className="space-y-4 border-t border-hairline pt-8">
