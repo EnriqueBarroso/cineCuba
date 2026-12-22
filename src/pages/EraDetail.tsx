@@ -1,11 +1,26 @@
 import { useParams, Link } from "react-router-dom";
 import { Footer } from "@/components/Footer";
 import { getEraById, eras } from "@/data/eras";
-import { getMovieById } from "@/data/movies";
+import { getMovieById, movies } from "@/data/movies";
+import { directors } from "@/data/directors";
+import { getTopActors } from "@/lib/actors";
+import { ActorLinks } from "@/components/ActorLinks";
 import { ArrowLeft, Calendar, Film, Users, Sparkles, ChevronRight, ChevronLeft } from "lucide-react";
 import { motion } from "framer-motion";
 import { SEO } from "@/components/SEO";
 import { directorLabel } from "@/lib/directors";
+
+/** «Santiago Álvarez (documentalista)» → su ficha de director, si existe con ese nombre exacto. */
+const directorOfFigure = (figure: string) => {
+  const name = figure.replace(/\s*\([^)]*\)\s*$/, "");
+  return directors.find((d) => d.name === name);
+};
+
+/** Películas del catálogo dentro del periodo de la época («1970-1989», «2010-Presente»). */
+const moviesOfPeriod = (period: string) => {
+  const [from, to] = period.split("-").map(Number);
+  return movies.filter((m) => m.year >= from && (Number.isNaN(to) || m.year <= to));
+};
 
 const EraDetail = () => {
   const { id } = useParams<{ id: string }>();
@@ -32,6 +47,8 @@ const EraDetail = () => {
     );
   }
   
+  const topActors = getTopActors(moviesOfPeriod(era.period));
+
   // Get representative movies
   const representativeMovies = era.representativeMovieIds
     .map(movieId => getMovieById(movieId))
@@ -177,6 +194,13 @@ const EraDetail = () => {
                   </div>
                 </motion.section>
               )}
+
+              {topActors.length > 0 && (
+                <section>
+                  <h2 className="font-serif text-2xl text-foreground mb-6">Actores y actrices de la época</h2>
+                  <ActorLinks actors={topActors} />
+                </section>
+              )}
             </div>
             
             {/* Sidebar */}
@@ -198,7 +222,16 @@ const EraDetail = () => {
                       key={index}
                       className="text-muted-foreground border-b border-hairline pb-3 last:border-0 last:pb-0"
                     >
-                      {figure}
+                      {directorOfFigure(figure) ? (
+                        <Link
+                          to={`/director/${directorOfFigure(figure)!.id}`}
+                          className="hover:text-turquesa transition-colors"
+                        >
+                          {figure}
+                        </Link>
+                      ) : (
+                        figure
+                      )}
                     </li>
                   ))}
                 </ul>

@@ -52,6 +52,7 @@ export const eras: Era[] = [
       "Tomás Gutiérrez Alea",
       "Humberto Solás",
       "Santiago Álvarez (documentalista)",
+      "Nicolás Guillén Landrián (documentalista)",
       "Sara Gómez",
       "Julio García Espinosa"
     ],

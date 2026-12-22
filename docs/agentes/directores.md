@@ -29,11 +29,13 @@ import rigobertoLopezPhoto from "@/assets/directors/rigoberto-lopez.jpg";
 |---|---|---|
 | `id` | Sí | Nombre en minúsculas, sin tildes, con guiones. Único. Es la URL `/director/<id>`. |
 | `name` | Sí | Nombre con el que firma, con tildes. **Es la clave del enlace** con las películas. |
-| `nationality` | Sí | `Cubano`, `Cubana`, `Español`, `Irlandés`… |
+| `nationality` | Sí | `Cubano`, `Cubana`, `Español`, `Irlandés`… Debe concordar con la persona (`Cubana`): de ahí sale «Directora» en la página. |
 | `biography` | Sí | Párrafo de 4 a 10 frases: nacimiento, formación, entrada en el ICAIC u otra productora, obras principales, premios, muerte si procede, y qué películas suyas hay en CineCuba. Redactada por el agente. |
 | `awards` | Sí | Array de textos `"Premio — Festival, por Obra (año)"`. `[]` si no hay. Solo con fuente. |
 | `birthYear`, `deathYear` | No | Números, con dos fuentes que coincidan. |
 | `activeYears` | No | `"AAAA-AAAA"` (primera y última obra) o `"AAAA-presente"`. |
+| `filmography` | No | Lista `{ title, year }` de obras con dos fuentes, estén o no en el catálogo. Sin `year` si las fuentes no coinciden. |
+| `seoDescription`, `noindex` | No | Los lleva el agente de SEO: ver [seo.md](seo.md). |
 | `photo` | No | Import de una imagen en `src/assets/directors/` (nombre en minúsculas con guiones, `.jpg` o `.webp`). Sin foto, se omite el campo y el import. |
 
 Directores nuevos: al final del array `directors` (antes de `// === FUNCIONES DE BÚSQUEDA ===`), y su import en la cabecera. **Nunca** se importa una foto que no existe en el disco: rompe el build.

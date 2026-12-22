@@ -1,14 +1,15 @@
 # Agentes del catálogo de CineCuba
 
-Tres agentes trabajan sobre el catálogo, cada uno con su guía:
+Cuatro agentes trabajan sobre el catálogo, cada uno con su guía:
 
 | Agente | Guía | Toca |
 |---|---|---|
 | Películas | [peliculas.md](peliculas.md) | `src/data/movies/catalog.ts`, pósters, `routeIds.ts` |
 | Actores | [actores.md](actores.md) | `src/data/actors.ts`, `public/images/actors/` |
 | Directores | [directores.md](directores.md) | `src/data/directors.ts`, `src/assets/directors/`, `routeIds.ts` |
+| SEO | [seo.md](seo.md) | Títulos, descripciones, enlazado interno, datos estructurados y sitemap |
 
-## Reglas comunes a los tres
+## Reglas comunes a todos
 
 1. **Las dudas sobre nombres las decide Enrique.** Grafías distintas, tildes, nombres artísticos frente a nombres completos, posibles duplicados, o si dos personas son la misma: el agente lo pregunta y no lo resuelve por su cuenta.
 2. **Dos fuentes como mínimo** para cada dato que no sea obvio (año, duración, reparto, fechas de nacimiento y muerte, premios). Si las fuentes no coinciden, se explica en `notes` (películas) o se pregunta (personas).

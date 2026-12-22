@@ -25,7 +25,8 @@ const assetPathPlugin: Plugin = {
   },
 };
 
-async function checkRouteIds(): Promise<void> {
+/** Devuelve los ids de directores con `noindex`, que no deben entrar en el sitemap. */
+async function checkRouteIds(): Promise<Set<string>> {
   // El catálogo y los directores importan imágenes que tsx no sabe cargar: se empaquetan con esbuild.
   const result = await build({
     stdin: {
@@ -50,7 +51,7 @@ async function checkRouteIds(): Promise<void> {
   });
   const mod = { exports: {} as Record<string, unknown> };
   new Function("module", "exports", result.outputFiles[0].text)(mod, mod.exports);
-  const data = mod.exports as Record<string, { id: string }[]>;
+  const data = mod.exports as Record<string, { id: string; noindex?: boolean }[]>;
 
   const checks: [string, { id: string }[], string[]][] = [
     ["películas (movieIds)", data.movies, movieIds],
@@ -86,9 +87,11 @@ async function checkRouteIds(): Promise<void> {
     );
     process.exit(1);
   }
+
+  return new Set(data.directors.filter((d) => d.noindex).map((d) => d.id));
 }
 
-await checkRouteIds();
+const noindexDirectorIds = await checkRouteIds();
 
 interface SitemapEntry {
   path: string;
@@ -118,7 +121,7 @@ const dynamicRoutes: SitemapEntry[] = [
     priority:    "0.8",
     changefreq:  "monthly",
   })),
-  ...directorIds.map((id) => ({
+  ...directorIds.filter((id) => !noindexDirectorIds.has(id)).map((id) => ({
     path:        `/director/${id}`,
     priority:    "0.7",
     changefreq:  "monthly",

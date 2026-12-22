@@ -165,8 +165,8 @@ const ActorDetail = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title={actor.name}
-        description={`Ficha y filmografía de ${actor.name}. ${actorMovies.length} ${actorMovies.length === 1 ? "película" : "películas"} en el catálogo de CineCuba.${actor.biography ? " " + actor.biography.slice(0, 100) + "..." : ""}`}
+        title={actor.seoTitle ?? actor.name}
+        description={actor.seoDescription ?? `Ficha y filmografía de ${actor.name}. ${actorMovies.length} ${actorMovies.length === 1 ? "película" : "películas"} en el catálogo de CineCuba.${actor.biography ? " " + actor.biography.slice(0, 100) + "..." : ""}`}
         image={actor.photo}
         url={`https://cine-cubano.com/actor/${actor.id}`}
       />

@@ -6,11 +6,22 @@ import { Input } from "@/components/ui/input";
 import { directors } from "@/data/directors";
 import { movies } from "@/data/movies";
 import { SEO } from "@/components/SEO";
-import { sortByMovieCount } from "@/lib/directors";
+import { sagas } from "@/data/sagas";
+import { directorRoleLabel, sagasOfDirector, sortByMovieCount } from "@/lib/directors";
 import { normalizeText } from "@/lib/text";
 
 // Se calcula una vez con los datos (también en el prerender): más películas primero, desempate alfabético.
 const rankedDirectors = sortByMovieCount(directors, movies);
+
+/** «3 Películas», «1 Película · 2 Sagas»; sin obras en el catálogo, «Ficha biográfica». */
+const worksLabel = (name: string, movieCount: number): string => {
+  const sagaCount = sagasOfDirector(sagas, name).length;
+  const parts = [
+    ...(movieCount ? [`${movieCount} ${movieCount === 1 ? "Película" : "Películas"}`] : []),
+    ...(sagaCount ? [`${sagaCount} ${sagaCount === 1 ? "Saga" : "Sagas"}`] : []),
+  ];
+  return parts.join(" · ") || "Ficha biográfica";
+};
 
 const Directors = () => {
   const [searchQuery, setSearchQuery] = useState("");
@@ -52,7 +63,7 @@ const Directors = () => {
                     {director.photo ? (
                       <img
                         src={director.photo} loading="lazy" decoding="async" width={450} height={600}
-                        alt={`${director.name} - Director de cine cubano`}
+                        alt={`${director.name} - ${directorRoleLabel(director)}`}
                         className="w-full h-full object-cover"
                       />
                     ) : (
@@ -77,7 +88,7 @@ const Directors = () => {
                     </h3>
                     <p className="text-sm text-muted-foreground mt-1">
                       {/* Aquí mostramos el número real calculado */}
-                      {movieCount} {movieCount === 1 ? 'Película' : 'Películas'}
+                      {worksLabel(director.name, movieCount)}
                     </p>
                   </div>
                 </article>
