@@ -628,6 +628,7 @@ export const actors: Actor[] = [
     id: 'carlos-ever-fonseca',
     name: 'Carlos Ever Fonseca',
     nationality: 'Cubano',
+    photo: '/images/actors/carlos-ever-fonseca.jpg',
     biography: "Carlos Ever Fonseca es un actor cubano, graduado de la Escuela Nacional de Arte y del Instituto Superior de Arte en la especialidad de actuación. Es hijo del artista plástico Ever Fonseca, Premio Nacional de Artes Plásticas 2012, y ha sabido combinar en su vida las artes plásticas y la actuación. Fue uno de los rostros jóvenes más habituales de la televisión cubana y se abrió camino en el cine con El Benny (2006) y, sobre todo, con Los dioses rotos (2008), de Ernesto Daranas, donde interpretó a Alberto, la versión actual del célebre proxeneta habanero Alberto Yarini; su papel fue elogiado por la gracia y la vehemencia que dio al personaje. Se estableció en Colombia, donde ha actuado en casi diez telenovelas, como Mujeres al límite, La madame y La viuda negra, y se ha dedicado también a la creación digital con su empresa Hologram Colombia.",
     awards: [],
   },
@@ -2227,6 +2228,7 @@ export const actors: Actor[] = [
     id: 'omar-franco',
     name: 'Omar Franco',
     nationality: 'Cubano',
+    photo: '/images/actors/omar-franco.jpg',
     biography: "Actor y humorista cubano. Se graduó como ingeniero electrónico, profesión que ejerció durante cuatro años antes de dedicarse a la actuación. Con más de tres décadas de trayectoria en el teatro, el cine y la televisión, es especialmente popular por interpretar a Ruperto en el programa Vivir del cuento. En el cine ha participado en títulos como El cuerno de la abundancia (2008), Pablo (2012) y Penumbras (2012); por Pablo recibió el premio al mejor actor de reparto en el Festival Internacional de Cine de Nueva York.",
     awards: [
       'Premio al Mejor Actor de Reparto — Festival Internacional de Cine de Nueva York, por Pablo (2013)',
@@ -2762,6 +2764,7 @@ export const actors: Actor[] = [
     birthYear: 1939,
     birthPlace: 'La Habana, Cuba',
     nationality: 'Cubano',
+    photo: '/images/actors/santiago-alfonso.jpg',
     biography: "Santiago Alfonso (La Habana, 1939) es un bailarín, coreógrafo y maestro de la danza cubano. Se formó con Ramiro Guerra y fue bailarín fundador, en 1959, de la compañía que hoy es Danza Contemporánea de Cuba. Su nombre está ligado sobre todo al cabaret Tropicana, donde trabajó como bailarín, coreógrafo, jefe de escena y director artístico del espectáculo durante más de cuarenta años. Se le reconoce además como intérprete del folclore afrocubano, el llamado «Changó de Cuba». En 2006 recibió el Premio Nacional de Danza. En 2024, coincidiendo con su 85.º cumpleaños, se estrenó en La Habana el documental Santiago, la gloria eres tú, dirigido por Pedro Maytín y producido por el Consejo Nacional de las Artes Escénicas. Como actor aparece en Un paraíso bajo las estrellas (1999), de Gerardo Chijona, y en Yuli (2018), de Icíar Bollaín, donde interpreta a Pedro, el padre del bailarín Carlos Acosta.",
     awards: ['Premio Nacional de Danza — Cuba (2006)'],
   },
@@ -2830,6 +2833,7 @@ export const actors: Actor[] = [
     birthYear: 1971,
     birthPlace: 'La Habana, Cuba',
     nationality: 'Cubana',
+    photo: '/images/actors/silvia-aguila.jpg',
     biography: "Silvia Águila Pérez (La Habana, 25 de marzo de 1971) es una actriz cubana de cine, radio y televisión. Su carrera comenzó en la infancia: desde 1975, con solo cuatro años, actuó en la televisión en cuentos, teleteatros, series y novelas como Cumbres borrascosas, y en 1990, ya como actriz profesional, protagonizó novelas radiales como El callejón de la esperanza e Intolerancia. Con el tiempo se consolidó en la televisión con títulos como Pasión y prejuicio, Las huérfanas de la Obra Pía y Lo que me queda por vivir. Su debut en el cine fue Amor vertical (1997), de Arturo Sotto, junto a Jorge Perugorría, que le valió el Catalina de Oro a la mejor actuación femenina en el Festival de Cartagena de Indias de 1998. Después participó en Malhabana, Los dioses rotos (2008) y Conducta (2014). Ha ganado en varias ocasiones el Premio Caricato de la UNEAC.",
     awards: [
       "Catalina de Oro a la Mejor Actuación Femenina — Festival Internacional de Cine de Cartagena, por Amor vertical (1998)",
