@@ -1,5 +1,6 @@
 import { actorsWithProfile, getActorProfileByName, type Actor } from "@/data/actors";
 import type { Movie } from "@/data/movies";
+import { isFeminine, withNationality } from "@/lib/people";
 
 /** Fichas que se destacan primero en géneros y épocas, siempre que tengan alguna película en la lista. */
 const FEATURED_ACTOR_IDS = ["ana-de-armas", "jorge-perugorria"];
@@ -20,3 +21,9 @@ export const getTopActors = (movies: Movie[], limit = 10): Actor[] => {
     )
     .slice(0, limit);
 };
+
+/** «Actor» o «Actriz» (ver `isFeminine`). */
+export const actorRole = (person: { nationality: string }): string => (isFeminine(person) ? "Actriz" : "Actor");
+
+/** «Actriz cubana», «Actor español»: para alt. */
+export const actorRoleLabel = (person: { nationality: string }): string => withNationality(actorRole(person), person);

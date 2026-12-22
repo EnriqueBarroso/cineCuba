@@ -2598,7 +2598,7 @@ export const actors: Actor[] = [
   {
     id: 'reynaldo-cruz',
     name: 'Reynaldo Cruz',
-    nationality: 'Cubana',
+    nationality: 'Cubano',
     photo: '/images/actors/reynaldo-cruz.jpg',
     biography: "Actor cubano conocido artísticamente como Rini Cruz. Debutó en la televisión cubana, donde se le recuerda por Pasión y prejuicio y se le asocia con la serie Hermanos. Tras trabajar en Angola como asesor de la televisión pública y formador de actores, se estableció en Estados Unidos, donde participó en telenovelas como Secreto de amor y Amor comprado. Trabaja junto a su esposa, Anabel Leal, en la productora audiovisual Imago Studio.",
     awards: [],

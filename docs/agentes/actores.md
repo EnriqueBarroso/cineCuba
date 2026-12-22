@@ -31,7 +31,7 @@ Solo los actores **conocidos** tienen ficha con biografía. Los de poca repercus
 |---|---|---|
 | `id` | Sí | Nombre en minúsculas, sin tildes, con guiones (`alexis-diaz-de-villegas`). Único. Es la URL `/actor/<id>`: no se cambia una vez publicado sin avisar a Enrique. |
 | `name` | Sí | Nombre artístico con el que aparece en los créditos, con tildes. **Es la clave del enlace** con el reparto. |
-| `nationality` | Sí | En femenino o masculino según la persona: `Cubana`, `Cubano`, `Español`… |
+| `nationality` | Sí | En femenino o masculino según la persona: `Cubana`, `Cubano`, `Español`… De ahí sale «Actriz» o «Actor» en la página. |
 | `biography` | Sí | `''` si no hay ficha. Con ficha: **mínimo 50 caracteres** (`MIN_BIO_LENGTH`); en la práctica, un párrafo de 4 a 10 frases: nacimiento, formación, trayectoria (cine, teatro, televisión), películas del catálogo de CineCuba, y muerte si procede. Redactada por el agente, sin copiar literal. |
 | `awards` | Sí | Array de textos `'Premio — Festival/Institución, por Obra (año)'`. `[]` si no hay. Solo con fuente. |
 | `birthYear`, `deathYear` | No | Números. Solo con dos fuentes que coincidan; si discrepan, pregunta o déjalo fuera. |

@@ -11,6 +11,7 @@ import { sagas, Saga } from "@/data/sagas";
 import { SagaPosterPlaceholder } from "@/components/SagaPosterPlaceholder";
 import { useFavorites } from "@/hooks/useFavorites";
 import { directorLabel } from "@/lib/directors";
+import { actorRole, actorRoleLabel } from "@/lib/actors";
 import NotFound from "@/pages/NotFound";
 
 const ActorInitials = ({ name }: { name: string }) => {
@@ -206,7 +207,7 @@ const ActorDetail = () => {
                 {actor.photo && !photoError ? (
                   <img
                     src={actor.photo}
-                    alt={`${actor.name} - Actor cubano`}
+                    alt={`${actor.name} - ${actorRoleLabel(actor)}`}
                     onError={() => setPhotoError(true)}
                     className="w-full h-full object-cover"
                   />
@@ -219,7 +220,7 @@ const ActorDetail = () => {
             <div className="space-y-8">
               <div className="space-y-4">
                 <span className="section-label">
-                  Actor
+                  {actorRole(actor)}
                 </span>
                 <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold">
                   {actor.name}
