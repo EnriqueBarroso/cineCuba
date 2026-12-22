@@ -2298,6 +2298,7 @@ export const actors: Actor[] = [
   {
     id: 'osvaldo-doimeadios',
     name: 'Osvaldo Doimeadiós',
+    photo: '/images/actors/osvaldo-doimeadios.jpg',
     birthYear: 1964,
     birthPlace: 'Holguín, Cuba',
     nationality: 'Cubano',
@@ -3019,6 +3020,7 @@ export const actors: Actor[] = [
   {
     id: 'vicente-revuelta',
     name: 'Vicente Revuelta',
+    photo: '/images/actors/vicente-revuelta.jpg',
     birthYear: 1929,
     birthPlace: 'La Habana, Cuba',
     deathYear: 2012,
