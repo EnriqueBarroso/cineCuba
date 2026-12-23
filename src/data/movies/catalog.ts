@@ -3395,7 +3395,8 @@ const movies2000s: Movie[] = [
     { name: "Rosa Vasconcelos", role: "Iluminada" },
     { name: "Alina Rodríguez", role: "" },
     { name: "Blanca Rosa Blanco", role: "Azucena del Río" },
-    { name: "Carlos Gonzalvo", role: "" }
+    { name: "Carlos Gonzalvo", role: "" },
+    { name: "Luis Alberto García (hijo)", role: "" }
   ]
 },
 {
@@ -3735,7 +3736,8 @@ const movies2010s: Movie[] = [
     { name: "Fidel Betancourt", role: "" },
     { name: "Aramís Delgado", role: "" },
     { name: "Laura Ramos", role: "" },
-    { name: "Alina Rodríguez", role: "" }
+    { name: "Alina Rodríguez", role: "" },
+    { name: "Luis Alberto García (hijo)", role: "" }
   ]
 },
 {
