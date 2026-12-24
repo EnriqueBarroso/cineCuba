@@ -200,3 +200,4 @@ export { default as posterUnDiaDeNoviembre } from './un-dia-de-noviembre.jpg';
 // === 2020s ===
 export { default as posterElMundoDeNelsito } from './el-mundo-de-nelsito.jpg';
 export { default as posterElMayor } from './el-mayor.jpg';
+export { default as posterLaTierraYElCielo } from './la-tierra-y-el-cielo.jpg';

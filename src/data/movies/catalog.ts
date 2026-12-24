@@ -11,7 +11,7 @@ import {
   // 60s
   posterLucia, posterBurocrata, poster12Sillas, posterJuanQuinQuin, posterMemoriasSub, posterSoyCuba, posterHistoriasRevolucion, posterPrimeraCargaMachete, posterElHuesped, posterPapelesSonPapeles, posterElJovenRebelde,
   // 70s
-  posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes,
+  posterMaisinicu, posterDeCiertaManera, posterUltimaCena, posterRetratoTeresa, posterNoHaySabadoSinSol, posterMaluala, posterAquellaLargaNoche, posterPattyCandela, posterRancheador, posterMella, posterPeleaCubanaDemonios, posterDiasDelAgua, posterLargaDistancia, posterKangamba, poster7DiasEnLaHabana, posterElSonador, posterSobrevivientes, posterBrigadista, posterElpidioValdes, posterLaTierraYElCielo,
   // 80s
   posterBajoPresion, posterCecilia, posterAmada, posterHombreExito, posterLosPajaros, posterSePermuta, posterVampirosHabana, posterMasVampiros, posterMadrigal, posterElSigloDeLasLuces, posterElRegreso, posterElTecho, posterPolvoRojo, posterPorQueLloranMisAmigas, posterAmorEnCampoMinado, posterTiempoDeAmar, posterDeTalPedroTalAstilla, posterPlacido, posterCabinda, posterBaragua, posterUnDiaEnElSolar, posterLaDecision, posterClubHabana, posterCuartetoDeLaHabana, posterLaNocheDeLosInocentes, posterOperacionFangio, posterVinci, posterCumbite, posterOmerta, posterElOtroFrancisco, posterAcorazado, posterManana, posterUnDiaDeNoviembre,posterLasNochesDeConstantinopla, posterEnTresYDos, posterNoviaDavid, posterClandestinos, posterPlaff, posterBellaAlhambra, posterPapelesSecundarios, posterPatakin, posterGallego, posterInutilMuerteSocioManolo, posterCartasDelParque, posterUnaCasaColonial, posterLaVidaEnRosa, posterHabanera, posterCapablanca, posterHastaCiertoPunto,
   // 90s
@@ -955,6 +955,29 @@ const movies1970s: Movie[] = [
       { name: "Jorge Fraga", role: "" }
     ],
     notes: "País: Cuba. Producción: ICAIC. Guion: Humberto Solás y Nelson Rodríguez. Fotografía: Pablo Martínez (blanco y negro). Música: Leo Brouwer. Montaje: Nelson Rodríguez. Sonido: Jerónimo Labrada. Otras fuentes dan una duración de 110 minutos; la copia disponible dura 93 minutos."
+  },
+  {
+    id: "la-tierra-y-el-cielo-1976",
+    addedAt: "2026-12-24",
+    title: "La tierra y el cielo",
+    year: 1976,
+    director: "Manuel Octavio Gómez",
+    poster: posterLaTierraYElCielo,
+    duration: "84 min",
+    genre: ["Drama", "Histórico"],
+    synopsis: "Pedro Limón, nacido en Cuba de padres haitianos, vuelve a su pueblo después de muchos años y lo encuentra cambiado. Recuerda la dura vida de los braceros haitianos, la repatriación forzosa que lo separó de sus padres, su paso por la guerrilla de la Sierra Maestra y su amistad con Aristón, heredero de las tradiciones mágicas de su religión. Al final tendrá que elegir entre el mundo mágico y el mundo real.",
+    videoUrl: "https://archive.org/download/la-tierra-y-el-cielo-pelicula-130-ano-1976.-samuel-claxton-tito-junco-martha-jean-claude/La%20Tierra%20y%20el%20Cielo%2C%20Pel%C3%ADcula%20%23130%20A%C3%B1o%201976.%20Samuel%20Claxton%2C%20Tito%20Junco%2C%20Martha%20Jean%20Claude.mp4",
+    trailerUrl: "",
+    awards: [],
+    cast: [
+      { name: "Samuel Claxton", role: "" },
+      { name: "Tito Junco", role: "" },
+      { name: "José Díaz Diosnier", role: "" },
+      { name: "Idelfonso Tamayo", role: "" },
+      { name: "Martha Jean Claude", role: "" },
+      { name: "Manuel Porto", role: "" }
+    ],
+    notes: "País: Cuba. Producción: ICAIC; productor, Humberto Hernández (ENDAC). Guion de Antonio Benítez Rojo y Manuel Octavio Gómez, a partir de un relato de Benítez Rojo (ENDAC y Festival de San Sebastián). Fotografía: Livio Delgado. Música: Sergio Vitier. Montaje: Nelson Rodríguez (ENDAC y Festival de San Sebastián). Sonido: Ricardo Istuera. Dirección artística: Luis Lacosta (ENDAC). En color. Hablada en español y en criollo haitiano; gran parte del reparto eran miembros no profesionales de la comunidad haitiana de Cuba (entrevista al director en Jump Cut). Sección Oficial del Festival de San Sebastián de 1977. Año: 1976 según ENDAC y el título del ítem de archive.org; San Sebastián y TMDB dan 1977. Duración: 84 min en la copia de archive.org; ENDAC y San Sebastián dan 87 min. No se ha encontrado qué personaje hace cada actor."
   },
 ];
 
