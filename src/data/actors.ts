@@ -515,8 +515,11 @@ export const actors: Actor[] = [
   {
     id: 'barbaro-marin',
     name: 'Bárbaro Marín',
+    birthYear: 1961,
+    birthPlace: 'La Habana, Cuba',
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Bárbaro Marín nació en La Habana el 4 de marzo de 1961. Se formó en la Escuela Nacional de Instructores de Arte y empezó a trabajar como actor en 1979. En televisión se hizo conocido con Tren de noviembre, La casa de las flores, Pasión y prejuicio y la serie policíaca Día y noche, y más tarde trabajó en producciones colombianas. En el cine aparece en Caravana (1990), Zafiros, locura azul (1997), Las profecías de Amanda (1999), Aunque estés lejos (2003) y El cuerno de la abundancia (2008). De vuelta en la televisión cubana, participó en las series Promesas y Rompiendo el silencio y en la telenovela Tú.",
     awards: [],
   },
   {
@@ -739,8 +742,9 @@ export const actors: Actor[] = [
     id: 'claudia-rojas',
     name: 'Claudia Rojas',
     nationality: 'Cubana',
-    biography: '',
-    awards: [],
+    biography:
+      "Claudia Rojas trabajó en el teatro en Cuba y en México antes de llegar al cine con La vida es silbar (1998), de Fernando Pérez. Después actuó en Miel para Oshún (2001), de Humberto Solás, y en la película española La novia de Lázaro, de Fernando Merinero, por la que recibió el premio a la mejor interpretación femenina en el Festival de Málaga de 2002. También aparece en 90 millas (2005).",
+    awards: ["Mejor interpretación femenina — Festival de Málaga 2002, por La novia de Lázaro"],
   },
   {
     id: 'conchita-brando',
@@ -965,7 +969,8 @@ export const actors: Actor[] = [
     id: 'eduardo-moure',
     name: 'Eduardo Moure',
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Eduardo Moure trabajó en el teatro habanero entre mediados de los años cincuenta y finales de los sesenta, en salas como Prometeo, El Sótano y Hubert de Blanck, con obras como Calígula, Electra Garrigó, Un tranvía llamado deseo y El caballero de Olmedo. En el cine aparece en Historias de la Revolución (1960), de Tomás Gutiérrez Alea, Lucía (1968), de Humberto Solás, y La primera carga al machete (1969), de Manuel Octavio Gómez.",
     awards: [],
   },
   {
@@ -1935,7 +1940,8 @@ export const actors: Actor[] = [
     id: 'luisa-perez-nieto',
     name: 'Luisa Pérez Nieto',
     nationality: 'Cubana',
-    biography: '',
+    biography:
+      "Luisa Pérez Nieto formó parte del Teatro Musical de La Habana, donde en los años ochenta actuó en espectáculos como Decamerón, Tres mujeres y él, Mi solar y Maestra vida. En el cine trabajó en Papeles secundarios (1989), de Orlando Rojas, Derecho de asilo (1993), Guantanamera (1995), de Tomás Gutiérrez Alea y Juan Carlos Tabío, Kleines Tropicana y Las profecías de Amanda (1999), en la que interpretó a la madre de la protagonista.",
     awards: [],
   },
   {
@@ -2223,7 +2229,8 @@ export const actors: Actor[] = [
     id: 'nancy-gonzalez',
     name: 'Nancy González',
     nationality: 'Cubana',
-    biography: '',
+    biography:
+      "Nancy González empezó en el teatro con el Conjunto Dramático de Matanzas, más tarde llamado Mirón Cubano. Debutó en el cine con Jíbaro, de Daniel Díaz Torres, y después trabajó en De tal Pedro, tal astilla (1985), Caravana (1990) y Zafiros, locura azul (1997). En televisión se hizo popular desde mediados de los años ochenta con series y telenovelas como Un bolero para Eduardo, Atrévete, Rebelión y Mestizo, y más recientemente con Ruta 10 y Viceversa.",
     awards: [],
   },
   {
@@ -2495,7 +2502,8 @@ export const actors: Actor[] = [
     id: 'rafael-ernesto-hernandez',
     name: 'Rafael Ernesto Hernández',
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Rafael Ernesto Hernández se formó como actor en la Escuela Nacional de Arte y en el Instituto Superior de Arte, y trabajó en el teatro con el grupo El Público, de Carlos Díaz. También ha trabajado en la televisión cubana. En el cine aparece en Mañana (2006), Ciudad en rojo (2008), de Rebeca Chávez, y Lisanka (2010), de Daniel Díaz Torres, y participó en Alina de Cuba: la hija rebelde.",
     awards: [],
   },
   {
