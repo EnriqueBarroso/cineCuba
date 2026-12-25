@@ -470,12 +470,9 @@ export const directors: Director[] = [
     photo: arturoSottoPhoto,
     birthYear: 1967,
     nationality: "Cubano",
-    biography: "Graduado de la EICTV y el ISA, Arturo Sotto es una voz versátil del cine cubano. Desde el drama de 'Pon tu pensamiento en mí' hasta la comedia romántica 'Amor vertical' (1997), su cine explora las relaciones humanas con frescura y a menudo con un toque teatral.",
+    biography: "Director y guionista cubano nacido en La Habana en 1967. Estudió Artes Escénicas en el Instituto Superior de Arte y cine en la EICTV. Tras el cortometraje 'Talco para lo negro' (1992), dirigió los largometrajes 'Pon tu pensamiento en mí' (1995), 'Amor vertical' (1997), comedia que fue la candidata de Cuba al Óscar, 'La noche de los inocentes' (2007), 'Boccaccerías habaneras' (2013) y 'Nido de mantis' (2018). También realizó el documental 'Breton es un bebé' (2008).",
     activeYears: "1992-presente",
-    awards: [
-      "Nominación al Goya a Mejor Película Extranjera",
-      "Premios ACE de Nueva York"
-    ]
+    awards: []
   },
   {
     id: "manuel-herrera",
@@ -519,12 +516,9 @@ export const directors: Director[] = [
     birthYear: 1944,
     deathYear: 2020,
     nationality: "Cubano",
-    biography: "Destacado crítico de cine (famoso por su programa '24 x Segundo') y realizador. Su estilo irónico se plasmó en documentales como 'Vecinos' y en su largometraje de ficción 'Entre ciclones' (2003), una comedia ácida sobre la picaresca habanera.",
+    biography: "Crítico y cineasta cubano (La Habana, 1944-2020). Desde 1968 trabajó como crítico en el centro de información del ICAIC y durante unos treinta años presentó el programa de televisión '24 por segundo', con el que se dio a conocer entre el público. Como documentalista se caracterizó por un tono irónico al retratar la vida cotidiana, en títulos como 'Estética', 'Vecinos' (1985), 'Más vale tarde... que nunca' (1987), 'Chapucerías' (1988), 'Jau', 'El unicornio' y 'La vaca de mármol'. Su único largometraje de ficción fue la comedia 'Entre ciclones' (2003). Murió en La Habana en octubre de 2020, a los 76 años.",
     activeYears: "1970-2020",
-    awards: [
-      "Premio Nacional de la Crítica",
-      "Múltiples Premios Caracol de la UNEAC"
-    ]
+    awards: []
   },
   {
     id: "humberto-padron",
@@ -558,12 +552,9 @@ export const directors: Director[] = [
     photo: benitoZambranoPhoto,
     birthYear: 1965,
     nationality: "Español",
-    biography: "Director español formado en la EICTV de San Antonio de los Baños. Su película 'Habana Blues' (2005) capturó la energía y contradicciones de la escena musical underground habanera de los 2000, convirtiéndose en un referente generacional.",
+    biography: "Director y guionista español nacido en Lebrija (Sevilla) en 1965. Estudió arte dramático y se graduó en la Escuela Internacional de Cine y Televisión de San Antonio de los Baños (EICTV). Su primer largometraje, 'Solas' (1999), se presentó en la sección Panorama de la Berlinale y obtuvo cinco premios Goya. Rodó en La Habana 'Habana Blues' (2005), sobre dos músicos de la escena alternativa de la ciudad, que se estrenó en la sección Un Certain Regard de Cannes. Después ha dirigido 'La voz dormida' (2011), 'Intemperie' (2019), 'Pan de limón con semillas de amapola' (2021) y 'El salto' (2023).",
     activeYears: "1999-presente",
-    awards: [
-      "Premios Goya (Mejor Guion Original, Música, Montaje)",
-      "Premio del Jurado Un Certain Regard (Cannes - Solas)"
-    ]
+    awards: ["Goya a la Mejor Dirección Novel, por Solas (2000)", "Goya al Mejor Guion Original, por Solas (2000)"]
   },
   {
     id: "alejandro-brugues",
@@ -571,12 +562,9 @@ export const directors: Director[] = [
     photo: alejandroBruguesPhoto,
     birthYear: 1976,
     nationality: "Cubano-Argentino",
-    biography: "Graduado de la EICTV. Revolucionó el cine cubano reciente con 'Juan de los Muertos' (2011), la primera película de zombis cubana, una sátira política hilarante que ganó el Goya. Su cine apuesta por el género y el entretenimiento inteligente.",
+    biography: "Director y guionista nacido en Buenos Aires en 1976 y formado en Cuba, donde estudió en la EICTV. Debutó en el largometraje con 'Personal Belongings' (2006), sobre un joven que espera una salida del país. Su segunda película, 'Juan de los Muertos' (2011), una comedia de zombis ambientada en La Habana, ganó el Goya a la Mejor Película Iberoamericana. Después ha trabajado sobre todo en el cine de terror en Estados Unidos, con segmentos en 'The ABCs of Death 2' (2014), 'Nightmare Cinema' (2018) y 'Satanic Hispanics' (2022), el largometraje 'The Inheritance' (2024) y episodios de la serie 'From Dusk till Dawn'.",
     activeYears: "2005-presente",
-    awards: [
-      "Premio Goya a Mejor Película Iberoamericana",
-      "Premio de la Popularidad Festival de La Habana"
-    ]
+    awards: ["Goya a la Mejor Película Iberoamericana, por Juan de los Muertos (2012)"]
   },
   {
     id: "ian-padron",
@@ -597,12 +585,9 @@ export const directors: Director[] = [
     photo: alejandroGilPhoto,
     birthYear: 1958,
     nationality: "Cubano",
-    biography: "Director que rescató un episodio doloroso de la historia cubana con 'Inocencia' (2018), sobre el fusilamiento de los estudiantes de medicina en 1871. La película conectó emocionalmente con el público cubano y reafirmó la vigencia del cine histórico.",
+    biography: "Director cubano procedente del periodismo y la televisión, donde realizó, entre otros trabajos, la serie 'Historia del arte militar en Cuba' junto a Eusebio Leal. En el cine dirigió 'La pared', 'La emboscada' y 'Extravíos' (2011). 'Inocencia' (2018), con guion de Amílcar Salatti, reconstruye el fusilamiento de ocho estudiantes de medicina en La Habana en 1871 a partir del testimonio de Fermín Valdés Domínguez; en el Festival de La Habana de 2018 ganó el Premio del Público y recibió una mención especial del jurado de ficción.",
     activeYears: "1984-presente",
-    awards: [
-      "Premio Especial del Jurado Festival de La Habana",
-      "Premio del Público Festival de La Habana"
-    ]
+    awards: ["Premio del Público del Festival de La Habana, por Inocencia (2018)"]
   },
   {
     id: "jorge-luis-sanchez",
@@ -703,9 +688,9 @@ export const directors: Director[] = [
     photo: valeriaSarmientoPhoto,
     birthYear: 1948,
     nationality: "Chilena",
-    biography: "Destacada directora y montadora, viuda del cineasta Raúl Ruiz. Ha desarrollado una carrera propia explorando el melodrama y las pasiones femeninas. Rodó en Cuba 'Rosa la China', aportando una mirada externa estilizada.",
+    biography: "Directora y montadora chilena nacida en Valparaíso en 1948. Casada desde 1969 con el cineasta Raúl Ruiz, de quien fue montadora habitual, se exilió con él en París tras el golpe de Estado de 1973. Debutó con el documental 'Un sueño como de colores' (1972) y ganó atención internacional con 'El hombre cuando es hombre' (1982), un documental sobre el machismo en Costa Rica. En Cuba rodó el melodrama 'Rosa la china' (2002).",
     activeYears: "1970-presente",
-    awards: ["Concha de Plata en San Sebastián (por otra obra)"]
+    awards: []
   },
   {
     id: "jorge-dyszel",
@@ -735,9 +720,9 @@ export const directors: Director[] = [
     photo: charlieMedinaPhoto,
     birthYear: 1960, 
     nationality: "Cubano",
-    biography: "Director con una sólida carrera en la televisión y el cine. Sus obras, como 'Penumbras' y 'Pompas de jabón', suelen explorar los márgenes de la sociedad, la prostitución y los conflictos éticos en situaciones límite del Período Especial.",
+    biography: "Director cubano nacido en 1960. Se formó como actor en el Instituto Superior de Arte y desarrolló la mayor parte de su carrera en la televisión como director y productor. Su primer largometraje para cine, 'Penumbras' (2012), es un drama en blanco y negro rodado en unos veinte días, con Omar Franco, Ysmercy Salomón y Tomás Cao en el reparto; compitió en el Festival de La Habana y obtuvo premios de interpretación y fotografía en el primer Festival Internacional de Cine de Puerto Rico (2013). Está casado con la directora Magda González Grau.",
     activeYears: "1990-presente",
-    awards: ["Premios Caracol"]
+    awards: []
   },
   {
     id: "mariano-barroso",
@@ -765,9 +750,9 @@ export const directors: Director[] = [
     photo: rebecaChavezPhoto,
     birthYear: 1946,
     nationality: "Cubana",
-    biography: "Historiadora y cineasta, comenzó como documentalista registrando momentos clave de la Revolución junto a los grandes maestros. 'Ciudad en Rojo' fue su salto a la ficción, manteniendo su rigor histórico sobre la lucha clandestina en Santiago.",
+    biography: "Cineasta cubana nacida en 1946. Durante las décadas de 1970 y 1980 trabajó sobre todo en el documental, con obras centradas en la historia y la vida social de Cuba. Su primer largometraje de ficción, 'Ciudad en rojo' (2008), está ambientado en Santiago de Cuba a finales de los años cincuenta y sigue a un grupo de jóvenes que conspiran contra la dictadura de Batista; la película conserva el interés por la reconstrucción histórica que había marcado su etapa documental.",
     activeYears: "1970-presente",
-    awards: ["Distinción por la Cultura Nacional"]
+    awards: []
   },
   {
     id: "angelo-rizzo",
@@ -785,9 +770,9 @@ export const directors: Director[] = [
     photo: vladimirCruzPhoto,
     birthYear: 1965,
     nationality: "Cubano",
-    biography: "Actor icónico del cine cubano ('Fresa y Chocolate'). Debutó en la dirección junto a Perugorría con 'Afinidades', mostrando una faceta introspectiva y psicológica detrás de la cámara, explorando el vacío existencial.",
+    biography: "Actor y director cubano nacido en Placetas en 1965. Se graduó en Artes Escénicas en el Instituto Superior de Arte en 1988 y alcanzó notoriedad con el papel de David en 'Fresa y chocolate' (1993), de Tomás Gutiérrez Alea y Juan Carlos Tabío. Ha desarrollado una larga carrera como actor en Cuba y España. Debutó en la dirección con 'Afinidades' (2010), codirigida con Jorge Perugorría, su compañero de reparto en 'Fresa y chocolate', un drama sobre dos parejas que pasan un fin de semana juntas.",
     activeYears: "1990-presente",
-    awards: ["Reconocimientos como Actor y Director en festivales internacionales"]
+    awards: []
   },
   {
     id: "jorge-perugorria",
@@ -795,9 +780,9 @@ export const directors: Director[] = [
     photo: jorgePerugorriaPhoto,
     birthYear: 1965,
     nationality: "Cubano",
-    biography: "El rostro más internacional del cine cubano actual. Además de su legendaria carrera actoral, ha dirigido películas como 'Afinidades', 'Amor Crónico' y 'Fátima', demostrando una gran sensibilidad hacia la música y la diversidad de género.",
+    biography: "Actor y director cubano nacido en El Wajay (La Habana) en 1965, conocido como «Pichi». Empezó en el teatro en 1984 y en 1992 participó en la fundación de Teatro El Público. Su interpretación de Diego en 'Fresa y chocolate' (1993) le dio proyección internacional, y desde entonces ha intervenido en más de sesenta películas, entre ellas 'Lista de espera', 'Amor vertical' y 'Che'. Como director ha firmado 'Afinidades' (2010), junto a Vladimir Cruz, 'Se vende' (2012), 'Amor crónico' y 'Fátima o el parque de la Fraternidad'. En 2024 recibió el Premio Nacional de Cine de Cuba.",
     activeYears: "1990-presente",
-    awards: ["Gloria del Cine (Festival de La Habana)", "Miembro de la Academia de Hollywood"]
+    awards: ["Premio Nacional de Cine de Cuba (2024)"]
   },
   {
     id: "jorge-molina",
