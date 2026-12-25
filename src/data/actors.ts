@@ -240,6 +240,17 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'alvaro-de-luna',
+    name: 'Álvaro de Luna',
+    birthYear: 1935,
+    birthPlace: 'Madrid, España',
+    deathYear: 2018,
+    nationality: 'Español',
+    biography:
+      "Álvaro de Luna nació en Madrid el 10 de abril de 1935. Estudió Medicina y empezó en el cine como especialista en escenas de acción, entre otras en Espartaco (1960), de Stanley Kubrick. Debutó como actor en 1963 y trabajó en más de cien películas, entre ellas El verdugo (1963), de Luis García Berlanga, y numerosos wésterns rodados en España. En televisión fue El Algarrobo en la serie Curro Jiménez (1976-1978) y Carlos Vergara en Farmacia de guardia. En coproducciones con Cuba participó en Gallego (1988), Mambí (1998) y Camino al Edén (2007). Murió en Madrid el 2 de noviembre de 2018.",
+    awards: [],
+  },
+  {
     id: 'amelita-pita',
     name: 'Amelita Pita',
     nationality: 'Cubana',
@@ -475,7 +486,8 @@ export const actors: Actor[] = [
     id: 'asenet-rodriguez',
     name: 'Asenet Rodríguez',
     nationality: 'Cubana',
-    biography: '',
+    biography:
+      "Asenet Rodríguez empezó a actuar de niña en la radio. En 1958 entró en el grupo de teatro Prometeo y en los años sesenta trabajó en escena con el Conjunto Dramático Nacional y el Teatro Musical de La Habana, en obras como Medea en el espejo y La ópera de tres centavos. En el cine aparece en Un día en el solar (1965), El bautizo (1968), ¡Patakín! quiere decir ¡fábula! (1982), María Antonia (1990), Guantanamera (1995) y Camino al Edén (2007). En televisión trabajó, entre otras, en la serie Los papaloteros (1990) y en Soledad.",
     awards: [],
   },
   {
@@ -541,6 +553,16 @@ export const actors: Actor[] = [
       'Nominación BAFTA al Mejor Actor de Reparto — por Sicario (2016)',
       'Nominación Emmy al Mejor Actor de Miniserie — por Escape at Dannemora (2019)',
     ],
+  },
+  {
+    id: 'blanca-rosa-blanco',
+    name: 'Blanca Rosa Blanco',
+    birthYear: 1972,
+    birthPlace: 'La Habana, Cuba',
+    nationality: 'Cubana',
+    biography:
+      "Blanca Rosa Blanco nació en La Habana en 1972. Se graduó en la Facultad de Artes Escénicas del Instituto Superior de Arte, donde después dio clases de actuación. Su primera película fue Kleines Tropicana, de Daniel Díaz Torres, y más tarde trabajó en El premio flaco (2009), Lisanka (2010), Habanastation y Juan de los muertos. En televisión se hizo popular con la serie policíaca Tras la huella, que protagonizó durante una década, y antes había participado en Día y noche. En 2018 codirigió con Alberto Luberta Martínez El regreso, su primer largometraje como directora, en el que también actúa.",
+    awards: [],
   },
   {
     id: 'blanquita-contreras',
@@ -656,6 +678,15 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'carlos-ruiz-de-la-tejera',
+    name: 'Carlos Ruiz de la Tejera',
+    deathYear: 2015,
+    nationality: 'Cubano',
+    biography:
+      "Carlos Ruiz de la Tejera fue humorista y actor durante más de cincuenta años. Su estilo mezclaba la música, el verso y los textos humorísticos, y pasaba con facilidad de lo cómico a lo dramático. En el cine trabajó con Tomás Gutiérrez Alea en Las doce sillas (1962), La muerte de un burócrata (1966), en el papel del psiquiatra, y Los sobrevivientes (1979), y con Julio García Espinosa en Son o no son y El plano. También puso voz a un personaje de Meñique, el primer largometraje de animación en 3D hecho en Cuba. Desde 1992 organizó una peña en el Museo Napoleónico de La Habana. Murió en La Habana en julio de 2015, a los 82 años.",
+    awards: ["Premio Nacional de Humorismo (2006)"],
+  },
+  {
     id: 'carlos-sessano',
     name: 'Carlos Sessano',
     nationality: 'Cubano',
@@ -739,9 +770,13 @@ export const actors: Actor[] = [
   {
     id: 'corina-mestre',
     name: 'Corina Mestre',
+    birthYear: 1954,
+    birthPlace: 'La Habana, Cuba',
+    deathYear: 2024,
     nationality: 'Cubana',
-    biography: '',
-    awards: [],
+    biography:
+      "Corina Mestre nació en La Habana el 12 de octubre de 1954. Se graduó en Artes Escénicas en el Instituto Superior de Arte en 1981 y ese año entró en Teatro Estudio, el grupo de Raquel Revuelta, con el que hizo más de setenta obras, entre ellas Bodas de sangre, Macbeth y La casa de Bernarda Alba. En televisión trabajó en telenovelas como Pasión y prejuicio, El eco de las piedras y Salir de noche. En el cine aparece en Kleines Tropicana (1999), Esteban (2016) e Insumisas (2018). Fue profesora titular y jefa del departamento de actuación del Instituto Superior de Arte, y dio clases en la Escuela Internacional de Cine y Televisión de San Antonio de los Baños. Murió en La Habana el 1 de junio de 2024.",
+    awards: ["Premio Nacional de la Enseñanza Artística (2016)", "Premio Nacional de Teatro (2022)"],
   },
   {
     id: 'cristobal-gonzalez',
@@ -1384,6 +1419,17 @@ export const actors: Actor[] = [
     awards: ['Premio Caricato — UNEAC'],
   },
   {
+    id: 'isabel-moreno',
+    name: 'Isabel Moreno',
+    birthYear: 1942,
+    birthPlace: 'La Habana, Cuba',
+    deathYear: 2024,
+    nationality: 'Cubana',
+    biography:
+      "Isabel Moreno nació en La Habana el 28 de enero de 1942. Dedicó la mayor parte de su carrera al teatro: durante más de veinte años formó parte de Teatro Estudio, con papeles como Nora en Casa de muñecas y Blanche DuBois en Un tranvía llamado deseo. En el cine trabajó en Soy Cuba (1964), Lucía (1968), Un hombre de éxito (1986) y La bella del Alhambra (1989), en la que interpretó a La Mexicana. Dio clases en la Escuela Nacional de Arte y en el Instituto Superior de Arte. A principios de los noventa se fue a Venezuela, donde actuó en telenovelas, y en 2001 se instaló en Miami, donde trabajó en teatro y televisión, entre otras en Betty en NY. Murió en Miami en junio de 2024, a los 82 años.",
+    awards: ["Premio de la UNEAC a la mejor actriz (1987), por ¿Y quién va a tomar café?"],
+  },
+  {
     id: 'isabel-santos',
     name: 'Isabel Santos',
     birthYear: 1961,
@@ -1751,6 +1797,16 @@ export const actors: Actor[] = [
     nationality: 'Cubana',
     biography: '',
     awards: [],
+  },
+  {
+    id: 'laura-ramos',
+    name: 'Laura Ramos',
+    birthYear: 1978,
+    birthPlace: 'La Habana, Cuba',
+    nationality: 'Cubana',
+    biography:
+      "Laura Ramos nació en La Habana en 1978. Debutó en el cine con Cuarteto de La Habana (1999), de Fernando Colomo, y en Cuba se la recuerda sobre todo por Las profecías de Amanda (1999) y Operación Fangio (1999). También aparece en Aunque estés lejos (2003), Chamaco (2010) y Vientos de La Habana (2016). Ha trabajado en Brasil, Argentina, Colombia, Francia, México y España, donde ha hecho buena parte de su carrera. Allí se dio a conocer con la serie Entrevías, en el papel de Gladys.",
+    awards: ["Premio a la Excelencia Latina (2022)"],
   },
   {
     id: 'leandro-sen',
