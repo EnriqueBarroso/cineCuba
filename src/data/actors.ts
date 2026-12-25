@@ -32,6 +32,7 @@ const NAME_VARIANTS: Record<string, string> = {
   'Felito Lahera': 'Rafael (Felito) Lahera',
   'Alberto Pujols': 'Alberto Pujol',
   'Albertico Pujol': 'Alberto Pujol',
+  'Consuelito Vidal': 'Consuelo Vidal',
   'Albertico Pujols': 'Alberto Pujol',
   'Asenneh Rodríguez': 'Asenet Rodríguez',
   'Asseneth Rodríguez': 'Asenet Rodríguez',
@@ -746,6 +747,17 @@ export const actors: Actor[] = [
     name: 'Conchita Brando',
     nationality: 'Cubana',
     biography: '',
+    awards: [],
+  },
+  {
+    id: 'consuelo-vidal',
+    name: 'Consuelo Vidal',
+    birthYear: 1930,
+    birthPlace: 'La Habana, Cuba',
+    deathYear: 2004,
+    nationality: 'Cubana',
+    biography:
+      "Consuelo Vidal, conocida como Consuelito Vidal, nació en La Habana el 4 de diciembre de 1930. Empezó en la radio a finales de los años cuarenta y desde 1950 formó parte del programa humorístico La tremenda corte. Estuvo entre los fundadores de la televisión cubana, donde presentó programas infantiles como Amigo y sus amiguitos y Tía Tata cuenta cuentos, y se hizo popular con la comedia Detrás de la fachada. También condujo festivales y espectáculos durante décadas. En el cine trabajó en Los pájaros tirándole a la escopeta (1984), Reina y Rey (1994) y Las profecías de Amanda (1999). Murió en La Habana en 2004, a los 73 años.",
     awards: [],
   },
   {
