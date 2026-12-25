@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/director/angelo-rizzi",
+      "destination": "/director/angelo-rizzo",
+      "statusCode": 301
+    },
+    {
       "source": "/actor/luis-alberto-garcia",
       "destination": "/actor/luis-alberto-garcia-hijo",
       "statusCode": 301

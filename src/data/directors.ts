@@ -57,7 +57,7 @@ import charlieMedinaPhoto from "@/assets/directors/charlie-medina.jpg";
 import marianoBarrosoPhoto from "@/assets/directors/mariano-barroso.jpg";
 import manuelGutierrezAragonPhoto from "@/assets/directors/manuel-gutierrez-aragon.jpg";
 import rebecaChavezPhoto from "@/assets/directors/rebeca-chavez.jpg";
-import angeloRizziPhoto from "@/assets/directors/angelo-rizzi.jpg";
+import angeloRizzoPhoto from "@/assets/directors/angelo-rizzo.jpg";
 import vladimirCruzPhoto from "@/assets/directors/vladimir-cruz.jpg";
 import jorgePerugorriaPhoto from "@/assets/directors/jorge-perugorria.jpg";
 import jorgeMolinaPhoto from "@/assets/directors/jorge-molina.jpg";
@@ -770,9 +770,9 @@ export const directors: Director[] = [
     awards: ["Distinción por la Cultura Nacional"]
   },
   {
-    id: "angelo-rizzi",
-    name: "Angelo Rizzi",
-    photo: angeloRizziPhoto,
+    id: "angelo-rizzo",
+    name: "Angelo Rizzo",
+    photo: angeloRizzoPhoto,
     birthYear: 1957,
     nationality: "Italiano",
     biography: "Director y guionista italiano de documentales y reportajes, con varios trabajos rodados en Cuba. Dirigió y escribió Cuando la verdad despierta, documental filmado en La Habana entre 2005 y 2006 que reconstruye el atentado con bomba en un hotel habanero en el que murió el italiano Fabio Di Celmo y la detención de sus autores, con escenas rodadas también en Washington, Guatemala y El Salvador. En el catálogo de CineCuba figuran Cuando la verdad despierta y El soñador (2004).",

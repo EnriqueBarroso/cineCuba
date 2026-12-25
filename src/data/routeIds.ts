@@ -245,7 +245,7 @@ export const directorIds: string[] = [
   "mariano-barroso",
   "manuel-gutierrez-aragon",
   "rebeca-chavez",
-  "angelo-rizzi",
+  "angelo-rizzo",
   "vladimir-cruz",
   "jorge-perugorria",
   "jorge-molina",
