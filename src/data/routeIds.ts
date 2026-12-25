@@ -194,6 +194,7 @@ export const movieIds: string[] = [
   "el-mundo-de-nelsito-2022",
   "el-mayor-2020",
   "bajo-presion-1989",
+  "la-tierra-y-el-cielo-1976",
 ];
 
 export const directorIds: string[] = [
