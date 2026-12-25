@@ -57,7 +57,7 @@ import charlieMedinaPhoto from "@/assets/directors/charlie-medina.jpg";
 import marianoBarrosoPhoto from "@/assets/directors/mariano-barroso.jpg";
 import manuelGutierrezAragonPhoto from "@/assets/directors/manuel-gutierrez-aragon.jpg";
 import rebecaChavezPhoto from "@/assets/directors/rebeca-chavez.jpg";
-import angeloRizziPhoto from "@/assets/directors/angelo-rizzi.jpg";
+import angeloRizzoPhoto from "@/assets/directors/angelo-rizzo.jpg";
 import vladimirCruzPhoto from "@/assets/directors/vladimir-cruz.jpg";
 import jorgePerugorriaPhoto from "@/assets/directors/jorge-perugorria.jpg";
 import jorgeMolinaPhoto from "@/assets/directors/jorge-molina.jpg";
@@ -283,12 +283,9 @@ export const directors: Director[] = [
     birthYear: 1939,
     deathYear: 2025,
     nationality: "Cubano",
-    biography: "Fundador del ICAIC y director de 'El hombre de Maisinicú' (1973), un thriller político clásico. Su cine combina rigor narrativo con sensibilidad social. Fue reconocido con el Premio Nacional de Cine de Cuba.",
+    biography: "Director y guionista cubano nacido en La Habana en 1939 y fallecido en la misma ciudad en 2025, conocido como Manolito Pérez. Vinculado al ICAIC desde sus inicios, debutó en 1961 con el documental Cinco picos. Su primer largometraje de ficción, El hombre de Maisinicú (1973), thriller sobre la lucha contra bandidos en el Escambray, es uno de los clásicos del cine cubano; le siguieron Río Negro (1977), La segunda hora de Esteban Zayas (1984) y Páginas del diario de Mauricio (2006). Recibió el Premio Nacional de Cine en 2013. En el catálogo de CineCuba figuran El hombre de Maisinicú y Páginas del diario de Mauricio.",
     activeYears: "1960-2010",
-    awards: [
-      "Premio Nacional de Cine de Cuba (2013)",
-      "Premio Coral del Festival de La Habana"
-    ]
+    awards: ["Premio Nacional de Cine de Cuba (2013)"]
   },
   {
     id: "pastor-vega",
@@ -345,12 +342,9 @@ export const directors: Director[] = [
     photo: rolandoDiazPhoto,
     birthYear: 1947,
     nationality: "Cubano",
-    biography: "Conocido por sus comedias populares. Su película 'Los pájaros tirándole a la escopeta' (1984) es un clásico celebrado por su frescura y retrato de las relaciones familiares cubanas.",
+    biography: "Director y guionista cubano nacido en La Habana en 1947. Entró en el ICAIC en 1969 como microfonista del departamento de sonido y desde 1977 trabajó en el Noticiero ICAIC Latinoamericano, junto a Santiago Álvarez, donde dirigió decenas de ediciones y numerosos documentales cortos. Su primer largometraje, la comedia Los pájaros tirándole a la escopeta (1984), fue un gran éxito de público y obtuvo premios dentro y fuera de Cuba. Después dirigió En tres y dos, La vida en rosa y Melodrama, y su documental El largo viaje de Rústico fue candidato al Goya al mejor cortometraje documental. Desde 1994 vive en Tenerife, donde se dedica a la docencia y ha seguido rodando películas como Cercanía y documentales sobre el exilio cubano. En el catálogo de CineCuba figuran Los pájaros tirándole a la escopeta, En tres y dos, La vida en rosa y Cercanía.",
     activeYears: "1975-presente",
-    awards: [
-      "Premio de Comedia del Festival de Peñíscola",
-      "Premio Coral por Mejor Comedia"
-    ]
+    awards: []
   },
   {
     id: "miguel-coyula",
@@ -358,12 +352,9 @@ export const directors: Director[] = [
     photo: miguelCoyulaPhoto,
     birthYear: 1977,
     nationality: "Cubano",
-    biography: "Vanguardia del cine independiente. Cineasta autodidacta y experimental. 'Memorias del Desarrollo' (2010) le valió reconocimiento por su innovación visual. Reflexiona sobre la identidad y el exilio.",
+    biography: "Director, guionista y montador cubano nacido en La Habana en 1977. Estudió en la Escuela Internacional de Cine y Televisión de San Antonio de los Baños y empezó con cortometrajes experimentales como Clase Z Tropical (2000). Rodó casi sin presupuesto su primer largometraje, Cucarachas rojas (2003), en Nueva York, donde había obtenido una beca del Lee Strasberg Theatre and Film Institute. Con una beca Guggenheim desarrolló Memorias del desarrollo (2010), adaptación libre de la novela de Edmundo Desnoes que se estrenó en el Festival de Sundance y obtuvo, entre otros, el premio a la mejor película del Havana Film Festival de Nueva York y el de mejor dirección en la sección latinoamericana del Festival de Málaga. Después dirigió el documental Nadie (2017), sobre el escritor Rafael Alcides, y Corazón azul (2021), que compitió en el Festival de Moscú. Memorias del desarrollo forma parte del catálogo de CineCuba.",
     activeYears: "2001-presente",
-    awards: [
-      "Premio del Jurado en el Festival de Tribeca",
-      "Premio a Mejor Director en el Festival de La Habana"
-    ]
+    awards: ["Mejor Película — Havana Film Festival New York, por Memorias del desarrollo (2010)", "Mejor Dirección, sección latinoamericana — Festival de Málaga, por Memorias del desarrollo (2011)"]
   },
   {
     id: "gerardo-chijona",
@@ -391,12 +382,9 @@ export const directors: Director[] = [
     birthYear: 1947,
     deathYear: 2020,
     nationality: "Cubano",
-    biography: "El padre de la animación cubana y creador de 'Elpidio Valdés'. Con un humor criollo inigualable, dirigió clásicos como 'Vampiros en La Habana'. Definió la identidad gráfica y el humor de generaciones.",
+    biography: "Historietista, animador y director cubano nacido en Matanzas en 1947 y fallecido en La Habana en 2020. Desde 1963 publicó dibujos humorísticos en la prensa cubana y en 1970 creó a Elpidio Valdés, el mambí protagonista de más de veinte cortometrajes y tres largometrajes de animación, el primero de ellos Elpidio Valdés (1979). Con ¡Vampiros en La Habana! (1985), comedia de animación para adultos, alcanzó fama internacional y un público de culto, y en 2003 dirigió su continuación, ¡Más vampiros en La Habana! También creó las series de humor breve Filminutos y Quinoscopios. Recibió el Premio Nacional del Humor en 2004 y el Premio Nacional de Cine en 2008. En el catálogo de CineCuba figuran Elpidio Valdés, ¡Vampiros en La Habana! y ¡Más vampiros en La Habana!",
     activeYears: "1970-2020",
-    awards: [
-      "Premio Nacional de Cine (2008)",
-      "Premio Nacional de Humor (2004)"
-    ]
+    awards: ["Premio Nacional de Cine de Cuba (2008)", "Premio Nacional del Humor de Cuba (2004)"]
   },
   {
     id: "daniel-diaz-torres",
@@ -725,7 +713,7 @@ export const directors: Director[] = [
     photo: jorgeDyszelPhoto,
     birthYear: 1950, 
     nationality: "Argentino",
-    biography: "Director y guionista argentino que realizó la coproducción 'En fin, el mar' (Al fin, el mar), una historia que une a personajes de distintas orillas en el escenario cubano.",
+    biography: "Director, guionista y productor argentino. Se formó como contador público en la Universidad de Buenos Aires, donde se graduó en 1980, y se especializó en ingeniería financiera, profesión que compaginó con la producción de teatro, cortometrajes y series de televisión desde 1989. Debutó en la dirección con el largometraje ...Al fin, el mar (2003), coproducción entre Argentina y Cuba que coescribió con Audry Gutiérrez Alea y que rodó en Buenos Aires, Miami, Nueva York y La Habana, sobre un inversor de Wall Street que viaja a La Habana en busca de sus raíces. La película forma parte del catálogo de CineCuba.",
     activeYears: "1980-presente",
     awards: []
   },
@@ -757,9 +745,9 @@ export const directors: Director[] = [
     photo: marianoBarrosoPhoto,
     birthYear: 1959,
     nationality: "Español",
-    biography: "Director y guionista español, ganador del Goya. Su película 'Hormigas en la boca', rodada en La Habana, explora el género negro y el thriller político en el contexto histórico de la revolución cubana de 1958.",
+    biography: "Director, guionista y productor español nacido en Barcelona en 1959. Estudió dirección de cine en el American Film Institute y en el Sundance Institute. Debutó con Mi hermano del alma (1993), que le valió el Goya a la mejor dirección novel, y dirigió después Éxtasis (1995), Los lobos de Washington (1999) y Todas las mujeres (2013), con la que ganó el Goya al mejor guion adaptado. Entre 2018 y 2022 presidió la Academia de las Artes y las Ciencias Cinematográficas de España. En el catálogo de CineCuba figura Hormigas en la boca (2005), thriller rodado en La Habana y ambientado en los últimos días de la dictadura de Batista.",
     activeYears: "1990-presente",
-    awards: ["Premio Goya", "Premio Especial del Jurado en Málaga"]
+    awards: ["Goya a la Mejor Dirección Novel, por Mi hermano del alma (1994)", "Goya al Mejor Guion Adaptado, por Todas las mujeres (2014)"]
   },
   {
     id: "manuel-gutierrez-aragon",
@@ -767,9 +755,9 @@ export const directors: Director[] = [
     photo: manuelGutierrezAragonPhoto,
     birthYear: 1942,
     nationality: "Español",
-    biography: "Uno de los directores fundamentales del cine español post-franquista. Rodó en Cuba 'Una rosa de Francia', película de aventuras y romance que sirvió de plataforma internacional para la actriz Ana de Armas.",
+    biography: "Director, guionista y novelista español nacido en Torrelavega en 1942, una de las figuras principales del cine español de la Transición. Con Camada negra (1977) obtuvo el Oso de Plata a la mejor dirección en Berlín, y con La mitad del cielo (1986) la Concha de Oro del Festival de San Sebastián. Entre sus películas están también Sonámbulos, El corazón del bosque, Demonios en el jardín, Cosas que dejé en La Habana (1997) y Una rosa de Francia (2006), rodada en Cuba con Ana de Armas, que forma parte del catálogo de CineCuba. En 2005 recibió el Premio Nacional de Cinematografía y, ya retirado del cine, el Premio Herralde de novela por La vida antes de marzo.",
     activeYears: "1970-2010",
-    awards: ["Concha de Oro en San Sebastián", "Oso de Plata en Berlín"]
+    awards: ["Oso de Plata a la Mejor Dirección — Festival de Berlín, por Camada negra (1977)", "Concha de Oro — Festival de San Sebastián, por La mitad del cielo (1986)", "Premio Nacional de Cinematografía de España (2005)"]
   },
   {
     id: "rebeca-chavez",
@@ -782,12 +770,12 @@ export const directors: Director[] = [
     awards: ["Distinción por la Cultura Nacional"]
   },
   {
-    id: "angelo-rizzi",
-    name: "Angelo Rizzi",
-    photo: angeloRizziPhoto,
+    id: "angelo-rizzo",
+    name: "Angelo Rizzo",
+    photo: angeloRizzoPhoto,
     birthYear: 1957,
     nationality: "Italiano",
-    biography: "Director italiano que incursionó en el cine cubano con la coproducción 'Cuando la verdad despierta', un thriller psicológico sobre la memoria y el pasado.",
+    biography: "Director y guionista italiano de documentales y reportajes, con varios trabajos rodados en Cuba. Dirigió y escribió Cuando la verdad despierta, documental filmado en La Habana entre 2005 y 2006 que reconstruye el atentado con bomba en un hotel habanero en el que murió el italiano Fabio Di Celmo y la detención de sus autores, con escenas rodadas también en Washington, Guatemala y El Salvador. En el catálogo de CineCuba figuran Cuando la verdad despierta y El soñador (2004).",
     activeYears: "1990-presente",
     awards: []
   },
@@ -836,7 +824,7 @@ export const directors: Director[] = [
     photo: eduardoDelLlanoPhoto,
     birthYear: 1962,
     nationality: "Cubano",
-    biography: "Escritor, guionista y director, famoso por su serie de cortometrajes satíricos de 'Nicanor'. Su largometraje 'Omega 3' es una rara y audaz incursión del cine cubano en la ciencia ficción distópica.",
+    biography: "Escritor, guionista y director cubano nacido en Moscú en 1962. Se licenció en Historia del Arte en la Universidad de La Habana, donde fue profesor, y en 1982 fundó el grupo humorístico NOS-Y-OTROS. Como guionista coescribió con Daniel Díaz Torres Alicia en el pueblo de Maravillas (1991) y trabajó con Fernando Pérez en La vida es silbar y Madrigal. Desde 2004 dirigió la serie de cortometrajes satíricos protagonizados por Nicanor O'Donnell, iniciada con Monte Rouge, y firmó los largometrajes Vinci, sobre una supuesta visita de Leonardo da Vinci a Cuba, y Omega 3, considerada la primera película cubana de ciencia ficción. Como novelista recibió en 2018 el Premio Alejo Carpentier por El enemigo. En el catálogo de CineCuba figura Vinci.",
     activeYears: "1990-presente",
     awards: ["Premio Coral (como guionista)"]
   },
@@ -847,9 +835,9 @@ export const directors: Director[] = [
     birthYear: 1948,
     deathYear: 2019,
     nationality: "Cubano",
-    biography: "Cineasta prolífico, experimental y de culto. Su obra se distingue por una búsqueda estética constante, referencias literarias profundas y temas históricos, como en su homenaje 'Si vas a comer espera por Virgilio'.",
+    biography: "Director, guionista y profesor cubano nacido en La Habana en 1948 y fallecido en la misma ciudad en 2019. Empezó en el cine aficionado en los años setenta, y su película Ecos (1987), rodada en 16 mm y sin diálogos, se considera el primer largometraje de ficción del cine aficionado cubano. Trabajó durante años en la televisión y desarrolló una obra de autor muy personal, marcada por la literatura cubana: El viajero inmóvil (2008), basada en Paradiso de José Lezama Lima, Si vas a comer, espera por Virgilio (2013), sobre Virgilio Piñera, y La ciudad (2015), su última película. Recibió premios de la UNEAC y del Festival de La Habana. Si vas a comer, espera por Virgilio forma parte del catálogo de CineCuba.",
     activeYears: "1970-2019",
-    awards: ["Premio Nacional de Cine (nominado)", "Premios Caracol"]
+    awards: ["Premios Caracol — UNEAC"]
   },
   {
     id: "roberto-fandino",
@@ -1205,6 +1193,13 @@ export const directors: Director[] = [
       { title: "Inside Downtown", year: 2001 }
     ],
     awards: ["Premio en el Festival de Cine de Cracovia, por En un barrio viejo"]
+  },
+  {
+    id: "victor-casaus",
+    name: "Víctor Casaus",
+    nationality: "Cubano",
+    biography: "Poeta, cineasta y promotor cultural cubano. Estudió Letras, fue uno de los fundadores de la revista El Caimán Barbudo y se ha dedicado también al género testimonial. En el ICAIC escribió guiones y dirigió una quincena de documentales y dos largometrajes de ficción, entre ellos Bajo presión (1989), sobre un obrero veterano que, tras un accidente laboral, se replantea lo que ha sacrificado por el trabajo; la película forma parte del catálogo de CineCuba. Desde hace más de dos décadas dirige el Centro Cultural Pablo de la Torriente Brau, en La Habana.",
+    awards: []
   }
 ];
 
