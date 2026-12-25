@@ -290,6 +290,7 @@ export const directorIds: string[] = [
   "alberto-luberta-martinez",
   "jonal-cosculluela",
   "alfredo-ureta",
+  "victor-casaus",
   "santiago-alvarez",
   "nicolas-guillen-landrian",
 ];
