@@ -8,8 +8,10 @@ import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/Footer";
 import { SEO } from "@/components/SEO";
 import { useGoBack } from "@/hooks/useBackLink";
+import { ResumableVideo } from "@/components/ResumableVideo";
 import { VideoJsonLd } from "@/components/VideoJsonLd";
 import { isDirectVideoFile } from "@/lib/video";
+import { readProgress } from "@/lib/watchProgress";
 import { SagaPosterPlaceholder } from "@/components/SagaPosterPlaceholder";
 import { useFavorites } from "@/hooks/useFavorites";
 import { getDirectorByName } from "@/data/directors";
@@ -33,7 +35,10 @@ const SagaDetail = () => {
     if (!id) return;
     const found = sagas.find((s) => s.id === id);
     setSaga(found);
-    setActiveEpisode(found?.episodios.find((e) => e.videoUrl));
+    // Si hay un episodio a medias, se abre ese; si no, el primero con vídeo.
+    const last = readProgress().find((p) => p.type === "saga" && p.id === id);
+    const inProgress = last && found?.episodios.find((e) => e.id === last.episodeId && e.videoUrl);
+    setActiveEpisode(inProgress ?? found?.episodios.find((e) => e.videoUrl));
     if (typeof window !== "undefined") window.scrollTo(0, 0);
   }, [id]);
 
@@ -78,14 +83,11 @@ const SagaDetail = () => {
           <div className="max-w-5xl mx-auto aspect-video bg-black relative rounded-xl overflow-hidden shadow-2xl border border-white/10">
             {activeEpisode?.videoUrl ? (
               isDirectVideoFile(activeEpisode.videoUrl) ? (
-                <video
+                <ResumableVideo
                   key={activeEpisode.id}
+                  target={{ type: "saga", id: saga.id, episodeId: activeEpisode.id }}
                   src={activeEpisode.videoUrl}
                   title={activeEpisode.titulo}
-                  controls
-                  playsInline
-                  preload="metadata"
-                  className="w-full h-full bg-black"
                 />
               ) : (
                 <>

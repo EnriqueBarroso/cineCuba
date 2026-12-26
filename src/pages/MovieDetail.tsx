@@ -10,6 +10,7 @@ import { getActorProfileByName } from "@/data/actors";
 import { SEO } from "@/components/SEO";
 import { useGoBack } from "@/hooks/useBackLink";
 import { useMobilePlayer } from "@/hooks/useMobilePlayer";
+import { ResumableVideo } from "@/components/ResumableVideo";
 import { VideoJsonLd } from "@/components/VideoJsonLd";
 import { MovieJsonLd } from "@/components/MovieJsonLd";
 import { directorLabel, directorList } from "@/lib/directors";
@@ -190,15 +191,12 @@ const MovieDetail = () => {
               // Archivo directo (archive.org/download/...mp4): reproductor propio, sin el logo ni los menús del embed.
               // Embeds (YouTube, etc.): iframe como siempre.
               isDirectVideoFile(movie.videoUrl!) ? (
-                <video
+                <ResumableVideo
                   key={movie.id}
-                  src={movie.videoUrl}
+                  target={{ type: "pelicula", id: movie.id }}
+                  src={movie.videoUrl!}
                   title={`Película: ${movie.title}`}
                   poster={movie.backdrop || undefined}
-                  controls
-                  playsInline
-                  preload="metadata"
-                  className="w-full h-full bg-black"
                 />
               ) : (
                 <iframe

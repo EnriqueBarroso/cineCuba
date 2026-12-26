@@ -1,4 +1,5 @@
 import { HeroSection } from "@/components/HeroSection";
+import { ContinueWatching } from "@/components/ContinueWatching";
 import { SEO } from "@/components/SEO";
 import { Footer } from "@/components/Footer";
 import { MovieRow } from "@/components/catalog/MovieRow"; // Importamos el nuevo componente
@@ -30,6 +31,9 @@ const Index = () => {
       <main>
         {/* El Hero Principal (Slider grande) */}
         <HeroSection />
+
+        {/* Lo que se dejó a medias: justo debajo del hero, antes que el resto de filas */}
+        <ContinueWatching />
 
         {/* Últimas incorporaciones: primera fila, justo debajo del hero (como en las plataformas) */}
         <div className="relative pt-6 md:pt-10">
