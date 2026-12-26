@@ -8,6 +8,9 @@
  *         despliegue de Vercel publica el buscador al día en https://cine-cubano.com/catalogo-busqueda
  *         (página oculta: noindex, fuera del sitemap y de los menús).
  *
+ *       El modo --web también publica dist/data/social-catalog.json (catálogo público para los agentes
+ *         de marketing de n8n) y copia los carteles originales a dist/data/posters/.
+ *
  * Genera, en exports/ (raíz del repo):
  *   - catalogo.csv              UTF-8 con BOM, separador ";" (se abre con doble clic en Excel en español)
  *   - catalogo-busqueda.html    un solo archivo autocontenido, sin dependencias ni peticiones de red
@@ -21,8 +24,8 @@
  * cargar, así que se empaquetan en memoria con esbuild (ya instalado como dependencia de Vite),
  * sustituyendo cada imagen por su ruta de archivo.
  */
-import { mkdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from "fs";
-import { resolve, dirname, relative } from "path";
+import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from "fs";
+import { resolve, dirname, extname, relative } from "path";
 import { fileURLToPath } from "url";
 import { build, type Plugin } from "esbuild";
 
@@ -46,6 +49,8 @@ interface MovieLike {
   genre?: string[];
   synopsis?: string;
   videoUrl?: string;
+  /** Omitir equivale a true (solo los seriales lo usan para "próximamente"). */
+  disponible?: boolean;
   awards?: { name: string; year: number; category?: string }[];
   cast?: { name: string; role: string }[];
 }
@@ -324,6 +329,147 @@ function writeIdentitySnapshot(path: string, entries: IdentityEntry[]): void {
     try { unlinkSync(tempPath); } catch { /* the temporary file may not exist */ }
     throw error;
   }
+}
+
+// ---------------------------------------------------------------------------
+// 2b) Catálogo público para agentes de marketing (dist/data/social-catalog.json)
+// ---------------------------------------------------------------------------
+
+const SOCIAL_CATALOG_FILE = "data/social-catalog.json";
+const SOCIAL_POSTER_DIR = "data/posters";
+
+interface SocialItem {
+  id: string;
+  type: IdentityType;
+  /** Solo en sagas: "serial" o "corto" (las sagas sin `tipo` son de cortos, como en la web). */
+  subtype: "serial" | "corto" | null;
+  title: string;
+  year: number;
+  director: string | string[];
+  genre: string[];
+  synopsis: string;
+  /** Misma regla que las fichas de la web: hay vídeo que reproducir. */
+  available: boolean;
+  posterUrl: string | null;
+  /** En sagas, el vídeo del primer episodio que lo tiene. */
+  videoUrl: string | null;
+  url: string;
+}
+
+interface SocialCatalog {
+  schemaVersion: 1;
+  generatedAt: string;
+  source: "cine-cubano.com";
+  count: number;
+  items: SocialItem[];
+}
+
+/**
+ * Cartel público de un título. Los pósters de src/assets (que el bundler del exportador deja como ruta
+ * relativa al repo) se copian sin tocarlos a dist/data/posters/<tipo>-<id>.<ext>; los que ya viven en
+ * public/ (por ejemplo /images/sagas/...) se enlazan tal cual, comprobando que el archivo existe.
+ */
+function resolveSocialPoster(poster: string | undefined, tipo: IdentityType, id: string, webDir: string): string | null {
+  if (!poster?.trim()) return null;
+  if (poster.startsWith("/")) {
+    const publicFile = resolve(ROOT, "public", `.${poster}`);
+    if (!existsSync(publicFile)) throw new Error(`Cartel inexistente en public/: ${poster} (${tipo}/${id})`);
+    return `${BASE_URL}${poster}`;
+  }
+  const source = resolve(ROOT, poster);
+  if (!existsSync(source)) throw new Error(`Cartel inexistente: ${poster} (${tipo}/${id})`);
+  const fileName = `${tipo}-${id}${extname(source).toLowerCase()}`;
+  const target = resolve(webDir, SOCIAL_POSTER_DIR, fileName);
+  mkdirSync(dirname(target), { recursive: true });
+  copyFileSync(source, target);
+  return `${BASE_URL}/${SOCIAL_POSTER_DIR}/${fileName}`;
+}
+
+function buildSocialItems(data: CatalogData, webDir: string): SocialItem[] {
+  const fromMovieLike = (m: MovieLike, type: Exclude<IdentityType, "saga">): SocialItem => ({
+    id: m.id,
+    type,
+    subtype: null,
+    title: m.title,
+    year: m.year,
+    director: m.director,
+    genre: m.genre ?? [],
+    synopsis: m.synopsis ?? "",
+    // Seriales: "disponible: false" muestra "Próximamente" aunque tengan enlace. Películas y cortos: basta el vídeo.
+    available: Boolean(m.videoUrl) && m.disponible !== false,
+    posterUrl: resolveSocialPoster(m.poster, type, m.id, webDir),
+    videoUrl: m.videoUrl || null,
+    url: `${BASE_URL}/${type}/${m.id}`,
+  });
+  const fromSagaLike = (s: SagaLike): SocialItem => {
+    const firstVideo = s.episodios.find((e) => e.videoUrl)?.videoUrl;
+    return {
+      id: s.id,
+      type: "saga",
+      subtype: s.tipo ?? "corto",
+      title: s.title,
+      year: s.anioInicio,
+      director: s.director,
+      genre: s.genre ?? [],
+      synopsis: s.synopsis ?? "",
+      available: Boolean(firstVideo),
+      posterUrl: resolveSocialPoster(s.poster, "saga", s.id, webDir),
+      videoUrl: firstVideo || null,
+      url: `${BASE_URL}/saga/${s.id}`,
+    };
+  };
+  const items = [
+    ...data.movies.map((m) => fromMovieLike(m, "pelicula")),
+    ...data.serials.map((m) => fromMovieLike(m, "serial")),
+    ...data.shorts.map((m) => fromMovieLike(m, "corto")),
+    ...data.sagas.map(fromSagaLike),
+  ];
+  const seen = new Set<string>();
+  for (const item of items) {
+    const key = `${item.type}\0${item.id}`;
+    if (seen.has(key)) throw new Error(`ID duplicado en el catálogo social: ${item.type}/${item.id}`);
+    seen.add(key);
+  }
+  const rank = (t: IdentityType) => IDENTITY_TYPES.indexOf(t);
+  return items.sort((a, b) => rank(a.type) - rank(b.type) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+}
+
+function validateSocialCatalog(value: unknown, webDir: string, expectedCount: number): asserts value is SocialCatalog {
+  const c = value as Partial<SocialCatalog> | null;
+  if (!c || c.schemaVersion !== 1 || c.source !== "cine-cubano.com" || !Number.isFinite(Date.parse(String(c.generatedAt))) ||
+      !Array.isArray(c.items) || c.count !== c.items.length || c.count !== expectedCount) {
+    throw new Error("social-catalog.json no cumple el esquema esperado o no coincide con el catálogo");
+  }
+  const posterPrefix = `${BASE_URL}/${SOCIAL_POSTER_DIR}/`;
+  for (const item of c.items) {
+    if (!IDENTITY_TYPES.includes(item.type) || !item.id || !item.title || !Number.isInteger(item.year) ||
+        typeof item.available !== "boolean" || !item.url.startsWith(`${BASE_URL}/${item.type}/${item.id}`) ||
+        (item.type === "saga") !== (item.subtype !== null)) {
+      throw new Error(`Entrada inválida en social-catalog.json: ${item.type}/${item.id}`);
+    }
+    if (item.posterUrl?.startsWith(posterPrefix) && !existsSync(resolve(webDir, SOCIAL_POSTER_DIR, item.posterUrl.slice(posterPrefix.length)))) {
+      throw new Error(`Falta el cartel copiado de ${item.type}/${item.id}: ${item.posterUrl}`);
+    }
+  }
+}
+
+function writeSocialCatalog(webDir: string, data: CatalogData): { count: number; byType: Record<string, number>; available: number; withoutPoster: string[] } {
+  const items = buildSocialItems(data, webDir);
+  const catalog: SocialCatalog = { schemaVersion: 1, generatedAt: new Date().toISOString(), source: "cine-cubano.com", count: items.length, items };
+  const path = resolve(webDir, SOCIAL_CATALOG_FILE);
+  mkdirSync(dirname(path), { recursive: true });
+  const tempPath = `${path}.${process.pid}.${Date.now()}.tmp`;
+  try {
+    writeFileSync(tempPath, `${JSON.stringify(catalog, null, 2)}\n`, "utf-8");
+    validateSocialCatalog(JSON.parse(readFileSync(tempPath, "utf-8")), webDir, data.movies.length + data.serials.length + data.shorts.length + data.sagas.length);
+    renameSync(tempPath, path);
+  } catch (error) {
+    try { unlinkSync(tempPath); } catch { /* the temporary file may not exist */ }
+    throw error;
+  }
+  const byType: Record<string, number> = {};
+  items.forEach((i) => (byType[i.type] = (byType[i.type] ?? 0) + 1));
+  return { count: items.length, byType, available: items.filter((i) => i.available).length, withoutPoster: items.filter((i) => !i.posterUrl).map((i) => `${i.type}/${i.id}`) };
 }
 
 // ---------------------------------------------------------------------------
@@ -898,6 +1044,10 @@ async function main() {
     const webPath = resolve(webDir, "catalogo-busqueda.html");
     writeFileSync(webPath, toHtml(rows, actorRows, directorRows), "utf-8");
     console.log(`✓ Buscador del catálogo (${rows.length} entradas) publicado en ${relative(ROOT, webPath)}`);
+    const social = writeSocialCatalog(webDir, data);
+    console.log(`✓ Catálogo social (${social.count} entradas, ${social.available} con vídeo) publicado en ${relative(ROOT, resolve(webDir, SOCIAL_CATALOG_FILE))}`);
+    IDENTITY_TYPES.forEach((t) => console.log(`   social ${t.padEnd(9)} ${social.byType[t] ?? 0}`));
+    if (social.withoutPoster.length) console.warn(`   ⚠ sin cartel: ${social.withoutPoster.join(", ")}`);
     return;
   }
 
