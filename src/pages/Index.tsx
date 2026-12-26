@@ -1,4 +1,5 @@
 import { HeroSection } from "@/components/HeroSection";
+import { ContinueWatching } from "@/components/ContinueWatching";
 import { SEO } from "@/components/SEO";
 import { Footer } from "@/components/Footer";
 import { MovieRow } from "@/components/catalog/MovieRow"; // Importamos el nuevo componente
@@ -28,6 +29,9 @@ const Index = () => {
         url="https://cine-cubano.com/"
       />
       <main>
+        {/* Lo que se dejó a medias, arriba del todo: es lo primero que se busca al volver a abrir la app */}
+        <ContinueWatching />
+
         {/* El Hero Principal (Slider grande) */}
         <HeroSection />
 
