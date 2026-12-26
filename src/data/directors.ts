@@ -329,12 +329,9 @@ export const directors: Director[] = [
     birthYear: 1935,
     deathYear: 2008,
     nationality: "Cubano",
-    biography: "Documentalista destacado ('Por primera vez', 1967). Con 'El Brigadista' (1977) creó una película emblemática sobre la Campaña de Alfabetización, que obtuvo el Oso de Plata a la contribución artística destacada en el Festival de Berlín (1978). Cronista sensible de la realidad cubana.",
+    biography: "Director y guionista cubano (La Habana, 1935-Madrid, 2008). Entró en el ICAIC en 1959 y estudió dirección en la FAMU de Praga entre 1963 y 1967. Su documental 'Por primera vez' (1967), sobre un cine móvil que llega a una comunidad rural que nunca había visto una película, es uno de los más conocidos del cine cubano. En la ficción dirigió 'El brigadista' (1977), sobre la Campaña de Alfabetización, que ganó el Oso de Plata a la contribución artística en la Berlinale de 1978, 'Guardafronteras' (1980), 'La última rumba de Papá Montero' (1992) y 'Derecho de asilo' (1993).",
     activeYears: "1961-2008",
-    awards: [
-      "Oso de Plata a la contribución artística destacada — Festival Internacional de Cine de Berlín, por El Brigadista (1978)",
-      "Premio Nacional de Cine de Cuba"
-    ]
+    awards: ["Oso de Plata a la contribución artística destacada — Festival Internacional de Cine de Berlín, por El Brigadista (1978)"]
   },
   {
     id: "rolando-diaz",
@@ -428,12 +425,9 @@ export const directors: Director[] = [
     photo: orlandoRojasPhoto,
     birthYear: 1950,
     nationality: "Cubano",
-    biography: "Director conocido por su agudeza crítica y estilo visual depurado. Su debut en ficción 'Una novia para David' (1985) es una de las películas más queridas del cine cubano. Con 'Papeles secundarios' (1989) ofreció una mirada teatral y dramática a las tensiones internas del mundo cultural.",
+    biography: "Director cubano nacido en 1950. Su primer largometraje de ficción, 'Una novia para David' (1985), con guion de Senel Paz, es una comedia. El segundo, 'Papeles secundarios' (1989), sigue a una compañía de teatro de La Habana y sus rivalidades internas; se exhibió en el Festival de Sundance de 1991. Más tarde dirigió 'Las noches de Constantinopla' (2001) y 'Versos robados'.",
     activeYears: "1977-presente",
-    awards: [
-      "Premio de la Popularidad en Festival de La Habana",
-      "Premio Nacional de la Crítica"
-    ]
+    awards: []
   },
   {
     id: "sergio-giral",
@@ -526,12 +520,9 @@ export const directors: Director[] = [
     photo: humbertoPadronPhoto,
     birthYear: 1967,
     nationality: "Cubano",
-    biography: "Director que renovó el lenguaje del cine cubano a inicios de los 2000. Su mediometraje 'Video de familia' (2001) es una joya de culto sobre la emigración y la familia, narrada a través de una carta en video. 'Frutas en el café' (2005) mostró su faceta más experimental.",
+    biography: "Director cubano nacido en 1967 y graduado en el Instituto Superior de Arte. Tras los documentales 'Y todavía el sueño' (1999) y 'Los zapaticos me aprietan' (2000), rodó 'Video de familia' (2001), un mediometraje de ficción de 47 minutos grabado en cinco planos sin cortes: una familia habanera graba un vídeo para el hijo que emigró a Miami en balsa. La crítica cubana la eligió mejor película nacional de 2001. Su primer largometraje, 'Frutas en el café' (2005), se estrenó en el Festival de Gibara. Desde 2010 trabaja como productor para cadenas de televisión de Estados Unidos.",
     activeYears: "1995-presente",
-    awards: [
-      "Premio Coral al Mejor Cortometraje",
-      "Reconocimiento de la Crítica Cubana"
-    ]
+    awards: []
   },
   {
     id: "alexis-valdes",
@@ -539,12 +530,9 @@ export const directors: Director[] = [
     photo: alexisValdesPhoto,
     birthYear: 1963,
     nationality: "Cubano",
-    biography: "Actor, comediante y director enormemente popular. Tras triunfar en la televisión y cine de España, dirigió y protagonizó 'Un rey en La Habana' (2005), una comedia de enredos que fue un éxito comercial rotundo. Es una figura clave del humor caribeño.",
+    biography: "Actor, humorista y director cubano nacido en La Habana en 1963. Ingeniero de formación, empezó en la televisión cubana en 1981 con la serie 'Los pequeños fugitivos' y trabajó en televisión, radio y teatro en Cuba hasta los años noventa. En España fue conocido como monologuista en 'El club de la comedia' y por la serie 'Casi perfectos'. Escribió, dirigió y protagonizó 'Un rey en La Habana' (2005), su primera película como director. Desde 2005 trabaja en Miami, donde ha presentado programas como 'Seguro que yes' y 'Esta noche tu night'.",
     activeYears: "1985-presente",
-    awards: [
-      "Premio del Público en Festival de Peñíscola",
-      "Premios en festivales de comedia"
-    ]
+    awards: []
   },
   {
     id: "benito-zambrano",
@@ -572,12 +560,9 @@ export const directors: Director[] = [
     photo: ianPadronPhoto,
     birthYear: 1976,
     nationality: "Cubano",
-    biography: "Hijo de Juan Padrón y director versátil. Su documental 'Fuera de Liga' sobre béisbol fue polémico y aclamado. Con 'Habanastation' (2011) logró un éxito masivo al abordar las diferencias de clase en la Cuba actual desde una perspectiva infantil.",
+    biography: "Director cubano nacido en 1976, hijo mayor del dibujante y cineasta Juan Padrón, creador de Elpidio Valdés. De niño llegó a firmar algunos guiones de historietas de Elpidio Valdés para la revista Zunzún. Su documental 'Fuera de liga', sobre el equipo de béisbol Industriales, estuvo cinco años sin poder exhibirse. Con 'Habanastation' (2011), la historia de dos niños de La Habana de entornos sociales muy distintos, logró una amplia acogida del público. También ha dirigido videoclips para Los Van Van, Buena Fe y Vocal Sampling. Vive en Estados Unidos desde mediados de la década de 2010.",
     activeYears: "2000-presente",
-    awards: [
-      "Premio Founders en Traverse City Film Festival (Michael Moore)",
-      "Premio UNICEF"
-    ]
+    awards: []
   },
   {
     id: "alejandro-gil",
@@ -594,26 +579,20 @@ export const directors: Director[] = [
     name: "Jorge Luis Sánchez",
     photo: jorgeLuisSanchezPhoto,
     birthYear: 1960,
+    deathYear: 2025,
     nationality: "Cubano",
-    biography: "Cineasta con una fuerte vocación por la historia y la música. Comenzó como documentalista. Su ópera prima de ficción, 'El Benny' (2006), fue un éxito masivo que recuperó la figura de Benny Moré para las nuevas generaciones. Su cine se caracteriza por una visualidad barroca y expresiva.",
+    biography: "Director cubano (La Habana, 1960-2025). Graduado en Pedagogía, empezó a filmar como aficionado y participó en la fundación de la Federación Nacional de Cine Clubes. Entró en el ICAIC en 1981 como asistente de cámara y de dirección, y en 1990 y 1991 trabajó con Santiago Álvarez en el Noticiero ICAIC Latinoamericano. Dirigió los documentales 'Buscando a Casal' y 'El Fanguito' (ambos de 1990), y en 2006 estrenó su primer largometraje de ficción, 'El Benny', sobre el músico Benny Moré, con gran éxito de público. Después rodó el musical 'Irremediablemente juntos' (2012) y 'Cuba libre' (2015). Fue profesor en el ICAIC y en la EICTV. Murió en La Habana en enero de 2025.",
     activeYears: "1981-presente",
-    awards: [
-      "Premio Boccalino en el Festival de Locarno (El Benny)",
-      "Premio Coral a la Ópera Prima en La Habana"
-    ]
+    awards: []
   },
   {
     id: "pavel-giroud",
     name: "Pavel Giroud",
     photo: pavelGiroudPhoto,
-    birthYear: 1975,
     nationality: "Cubano",
-    biography: "Uno de los directores más destacados de su generación. Debutó con el segmento de '3 veces 2'. Su película 'La edad de la peseta' (2006) fue candidata al Goya. Recientemente, su documental 'El caso Padilla' (2022) ha recibido aclamación internacional por su rescate de la memoria histórica.",
+    biography: "Director y guionista cubano, graduado en el Instituto Superior de Diseño. Tras varios cortometrajes, dirigió uno de los tres episodios de '3 veces 2' (2004), junto a Esteban Insausti y Lester Hamlet. Su primer largometraje en solitario fue 'La edad de la peseta' (2006), y después rodó 'Omertà' (2008) y 'El acompañante' (2015), candidata de Cuba al Óscar. Su documental 'El caso Padilla' (2022), sobre la autocrítica pública del poeta Heberto Padilla en 1971, ganó el Premio Platino al mejor documental. Vive en España.",
     activeYears: "2004-presente",
-    awards: [
-      "Premio Platino a Mejor Documental (El Caso Padilla)",
-      "Zenith de Plata en Festival de Montreal"
-    ]
+    awards: ["Premio Platino al Mejor Documental, por El caso Padilla (2023)"]
   },
   {
     id: "lester-hamlet",
@@ -638,11 +617,9 @@ export const directors: Director[] = [
     photo: estebanInsaustiPhoto,
     birthYear: 1971,
     nationality: "Cubano",
-    biography: "Cineasta con una marcada voz autoral y estética experimental. Su segmento en '3 veces 2' mostró su estilo visual único. Su largometraje 'Larga distancia' (2010) aborda el tema de la emigración y la soledad desde una perspectiva íntima y dolorosa.",
+    biography: "Director y guionista cubano nacido en La Habana en 1971. Estudió en la Facultad de Arte de los Medios Audiovisuales del Instituto Superior de Arte y en la EICTV. Se dio a conocer con los cortometrajes 'Las manos y el ángel' y 'Existen', y en 2004 dirigió uno de los tres episodios de '3 veces 2', junto a Pavel Giroud y Lester Hamlet. Su primer largometraje en solitario, 'Larga distancia' (2010), se estrenó en el Lincoln Center de Nueva York y se presentó en el Festival de La Habana. En 2018 estrenó 'Club de jazz', rodada en blanco y negro y formada por tres historias en torno a la envidia.",
     activeYears: "2004-presente",
-    awards: [
-      "Premio Especial del Jurado en Festival de La Habana (por Larga Distancia)"
-    ]
+    awards: []
   },
   {
     id: "leon-ichaso",
@@ -651,12 +628,9 @@ export const directors: Director[] = [
     birthYear: 1948,
     deathYear: 2023,
     nationality: "Cubano-Americano",
-    biography: "Figura clave del cine de la diáspora. Su película 'El Súper' (1979) es un clásico sobre el exilio en Nueva York. Con 'Azúcar amarga' (1996) realizó una crítica contundente a la realidad cubana de los 90. Su obra tendió puentes entre las dos orillas.",
+    biography: "Director y guionista nacido en La Habana en 1948 y fallecido en Santa Monica (California) en 2023. Salió de Cuba en su adolescencia, primero a México y después a Estados Unidos, donde se instaló en Nueva York. Su primer largometraje, 'El Súper' (1979), codirigido con Orlando Jiménez Leal, retrata la vida de un exiliado cubano que trabaja como portero en Manhattan. 'Azúcar amarga' (1996) sigue a un joven comunista que se desencanta de la Cuba de los años noventa. Dirigió también 'Crossover Dreams' (1985), 'Piñero' (2001) y 'El cantante' (2006), y trabajó durante décadas en la televisión estadounidense, en series como 'Miami Vice' y 'Queen of the South'.",
     activeYears: "1979-2015",
-    awards: [
-      "Grand Prix en el Festival de Cine de París",
-      "Nominación al Premio de la Crítica en Venecia"
-    ]
+    awards: []
   },
   {
     id: "julian-schnabel",
@@ -664,12 +638,9 @@ export const directors: Director[] = [
     photo: julianSchnabelPhoto,
     birthYear: 1951,
     nationality: "Estadounidense",
-    biography: "Reconocido pintor y cineasta neoexpresionista. Su dirección de 'Antes de que anochezca' (2000), basada en las memorias de Reinaldo Arenas, llevó la historia de la persecución de los artistas en Cuba a una audiencia global, con una actuación icónica de Javier Bardem.",
+    biography: "Pintor y cineasta estadounidense nacido en Nueva York en 1951. Se dio a conocer en los años ochenta como pintor, con sus cuadros sobre platos de cerámica rotos, y debutó en el cine con 'Basquiat' (1996). 'Antes de que anochezca' (2000) adapta las memorias del escritor cubano Reinaldo Arenas, interpretado por Javier Bardem, que obtuvo la Copa Volpi al mejor actor en Venecia. Después dirigió 'La escafandra y la mariposa' (2007), por la que ganó el premio a la mejor dirección en Cannes, 'Miral' (2010) y 'Van Gogh, a las puertas de la eternidad' (2018).",
     activeYears: "1996-presente",
-    awards: [
-      "Gran Premio del Jurado en Festival de Venecia",
-      "Mejor Director en el Festival de Cannes (por otra obra)"
-    ]
+    awards: ["Gran Premio del Jurado del Festival de Venecia, por Antes de que anochezca (2000)", "Premio a la Mejor Dirección del Festival de Cannes, por La escafandra y la mariposa (2007)"]
   },
   {
     id: "luis-felipe-bernaza",
@@ -678,9 +649,9 @@ export const directors: Director[] = [
     birthYear: 1940,
     deathYear: 2001,
     nationality: "Cubano",
-    biography: "Documentalista y director conocido por su agudo sentido del humor y la sátira social. Su obra 'El maní es así' es un referente del documental costumbrista cubano, y 'De tal Pedro tal astilla' (1985) es su comedia de ficción, basada en su comedia musical.",
+    biography: "Documentalista, director y escritor cubano (Santiago de Cuba, 1940-Estados Unidos, 2001). Entró en el ICAIC en 1961 y estudió dirección de cine en Moscú. Hizo la mayor parte de su obra en el documental, con títulos sobre deporte, música y costumbres como '¿De dónde son los cantantes?', 'Juantorena', 'El piropo' y 'Pedro cero por ciento'. En la ficción dirigió dos comedias, 'De tal Pedro, tal astilla' (1985) y 'Vals de La Habana Vieja' (1989). También publicó novelas. En 1996 se instaló en Estados Unidos.",
     activeYears: "1960-2001",
-    awards: ["Premios en Festival de La Habana"]
+    awards: []
   },
   {
     id: "valeria-sarmiento",
