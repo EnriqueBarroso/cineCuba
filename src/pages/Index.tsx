@@ -29,11 +29,11 @@ const Index = () => {
         url="https://cine-cubano.com/"
       />
       <main>
-        {/* Lo que se dejó a medias, arriba del todo: es lo primero que se busca al volver a abrir la app */}
-        <ContinueWatching />
-
         {/* El Hero Principal (Slider grande) */}
         <HeroSection />
+
+        {/* Lo que se dejó a medias: justo debajo del hero, antes que el resto de filas */}
+        <ContinueWatching />
 
         {/* Últimas incorporaciones: primera fila, justo debajo del hero (como en las plataformas) */}
         <div className="relative pt-6 md:pt-10">

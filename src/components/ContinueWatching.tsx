@@ -54,7 +54,7 @@ export const ContinueWatching = () => {
   };
 
   return (
-    <section aria-labelledby="seguir-viendo" className="pt-24 pb-2 lg:pt-28">
+    <section aria-labelledby="seguir-viendo" className="pt-8 md:pt-12">
       <h2 id="seguir-viendo" className="container px-6 lg:px-12 mb-4 font-serif text-2xl md:text-3xl font-semibold text-foreground">
         Seguir viendo
       </h2>
