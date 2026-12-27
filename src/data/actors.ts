@@ -590,6 +590,16 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'broselianda-hernandez',
+    name: 'Broselianda Hernández',
+    birthYear: 1964,
+    deathYear: 2020,
+    nationality: 'Cubana',
+    biography:
+      "Broselianda Hernández nació en La Habana en 1964. Se graduó en actuación en el Instituto Superior de Arte en 1987 y trabajó en el teatro con los grupos Buscón y El Público. En televisión destacó en Cuando el agua regresa a la tierra y Las honradas. En el cine aparece en Bajo presión (1989), Barrio Cuba (2005), de Humberto Solás, Una rosa de Francia (2006), de Manuel Gutiérrez Aragón, La anunciación (2009) y José Martí: el ojo del canario (2010), de Fernando Pérez, en la que interpretó a la madre de Martí. Vivió sus últimos años en Miami, donde murió en noviembre de 2020, a los 56 años.",
+    awards: [],
+  },
+  {
     id: 'caleb-casas',
     name: 'Caleb Casas',
     nationality: 'Cubano',
@@ -1604,8 +1614,11 @@ export const actors: Actor[] = [
   {
     id: 'jorge-ali',
     name: 'Jorge Alí',
+    birthYear: 1959,
+    birthPlace: 'Pinar del Río, Cuba',
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Jorge Alí nació en la provincia de Pinar del Río el 12 de febrero de 1959. Se graduó en la Escuela Nacional de Arte en 1979. Debutó en el cine con Los sobrevivientes, de Tomás Gutiérrez Alea, y después trabajó en Leyenda, Cecilia, Un hombre de éxito, Cartas del parque, Lista de espera (2000), Las noches de Constantinopla (2001) y Perfecto amor equivocado. En televisión es conocido por el papel de Julio Bravo en la telenovela Tierra brava y por el de Beto en el programa humorístico Punto G. En 2009 se instaló en Estados Unidos.",
     awards: [],
   },
   {
@@ -1794,8 +1807,10 @@ export const actors: Actor[] = [
   {
     id: 'larisa-vega',
     name: 'Larisa Vega',
+    birthYear: 1963,
     nationality: 'Cubana',
-    biography: '',
+    biography:
+      "Larisa Vega nació en Camagüey en 1963 y de niña se trasladó a La Habana. Se graduó en actuación en el Instituto Superior de Arte en 1988 y entró en el grupo de teatro Zafarrancho. Debutó en el cine siendo aún estudiante con Tiempo de amar (1983), de Enrique Pineda Barnet, y más tarde trabajó en Viva Cuba, Habana Blues, Páginas del diario de Mauricio (2006), Un té en La Habana y Plantadas. En televisión participó en Punto G, Café Habana y Si me pudieras querer. Vive en Estados Unidos.",
     awards: [],
   },
   {
@@ -2265,7 +2280,8 @@ export const actors: Actor[] = [
     id: 'monica-alonso',
     name: 'Mónica Alonso',
     nationality: 'Cubana',
-    biography: '',
+    biography:
+      "Mónica Alonso estudió ballet y se formó como actriz en la Escuela Nacional de Arte. Se dio a conocer en televisión con el papel de Isabel, una adolescente rebelde, en la serie Doble juego (2002), de Rudy Mora, y después trabajó en ¡Oh, La Habana! y Polvo en el viento. En el cine aparece en Perfecto amor equivocado (2004) y Esteban (2016). En 2005 se trasladó a España, y más tarde se instaló en Europa.",
     awards: [],
   },
   {
@@ -2802,6 +2818,16 @@ export const actors: Actor[] = [
     name: 'Rolando Núñez',
     nationality: 'Cubano',
     biography: '',
+    awards: [],
+  },
+  {
+    id: 'rolando-tarajano',
+    name: 'Rolando Tarajano',
+    birthYear: 1963,
+    birthPlace: 'Matanzas, Cuba',
+    nationality: 'Cubano',
+    biography:
+      "Rolando Tarajano nació en Matanzas en 1963. Se graduó en actuación en el Instituto Superior de Arte de La Habana y en 1991 fundó la compañía Teatro en las Nubes. En el cine trabajó en Una novia para David (1985), de Orlando Rojas, y Clandestinos (1987), de Fernando Pérez, y en televisión en El eco de las piedras, Sin perder la ternura y Entre mamparas. A finales de los noventa se fue a Colombia, donde protagonizó telenovelas como A corazón abierto, y después se instaló en Miami, donde trabaja como director, productor y profesor de actuación.",
     awards: [],
   },
   {
