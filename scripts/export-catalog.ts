@@ -441,14 +441,40 @@ function validateSocialCatalog(value: unknown, webDir: string, expectedCount: nu
     throw new Error("social-catalog.json no cumple el esquema esperado o no coincide con el catálogo");
   }
   const posterPrefix = `${BASE_URL}/${SOCIAL_POSTER_DIR}/`;
-  for (const item of c.items) {
-    if (!IDENTITY_TYPES.includes(item.type) || !item.id || !item.title || !Number.isInteger(item.year) ||
-        typeof item.available !== "boolean" || !item.url.startsWith(`${BASE_URL}/${item.type}/${item.id}`) ||
-        (item.type === "saga") !== (item.subtype !== null)) {
-      throw new Error(`Entrada inválida en social-catalog.json: ${item.type}/${item.id}`);
+  const isHttpUrl = (value: unknown): value is string => {
+    if (typeof value !== "string") return false;
+    try {
+      const url = new URL(value);
+      return url.protocol === "http:" || url.protocol === "https:";
+    } catch {
+      return false;
+    }
+  };
+  for (const raw of c.items as unknown[]) {
+    if (!raw || typeof raw !== "object" || Array.isArray(raw)) {
+      throw new Error("Entrada inválida en social-catalog.json");
+    }
+    const item = raw as Partial<SocialItem>;
+    const itemLabel = `${String(item.type)}/${String(item.id)}`;
+    const validSubtype = item.subtype === null || item.subtype === "serial" || item.subtype === "corto";
+    const expectedUrl = IDENTITY_TYPES.includes(item.type as IdentityType)
+      ? `${BASE_URL}/${item.type}/${item.id}`
+      : "";
+    const validDirector = typeof item.director === "string" ||
+      (Array.isArray(item.director) && item.director.every((director) => typeof director === "string"));
+    const validPoster = item.posterUrl === null || isHttpUrl(item.posterUrl);
+    const validVideo = item.videoUrl === null || isHttpUrl(item.videoUrl);
+
+    if (!IDENTITY_TYPES.includes(item.type as IdentityType) || typeof item.id !== "string" || !item.id ||
+        typeof item.title !== "string" || !item.title || !Number.isInteger(item.year) ||
+        !validDirector || !Array.isArray(item.genre) || !item.genre.every((genre) => typeof genre === "string") ||
+        typeof item.synopsis !== "string" || typeof item.available !== "boolean" || !validSubtype ||
+        (item.type === "saga" ? item.subtype === null : item.subtype !== null) ||
+        !validPoster || !validVideo || item.url !== expectedUrl) {
+      throw new Error(`Entrada inválida en social-catalog.json: ${itemLabel}`);
     }
     if (item.posterUrl?.startsWith(posterPrefix) && !existsSync(resolve(webDir, SOCIAL_POSTER_DIR, item.posterUrl.slice(posterPrefix.length)))) {
-      throw new Error(`Falta el cartel copiado de ${item.type}/${item.id}: ${item.posterUrl}`);
+      throw new Error(`Falta el cartel copiado de ${itemLabel}: ${item.posterUrl}`);
     }
   }
 }
