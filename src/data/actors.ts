@@ -603,7 +603,8 @@ export const actors: Actor[] = [
     id: 'caleb-casas',
     name: 'Caleb Casas',
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Caleb Casas se formó como actor en la Escuela Nacional de Arte y se hizo popular en la televisión cubana con la serie Los descamisados. Desde 2006 trabajó varios años en Colombia, en telenovelas y series como Primera dama, El elegido del tiempo y La Atenea está en San Miguel. De vuelta en Cuba, se ha dedicado sobre todo al teatro, con Argos Teatro. En el cine aparece en Personal Belongings (2006), Chamaco (2010) y La emboscada, de Alejandro Gil.",
     awards: [],
   },
   {
@@ -2141,8 +2142,10 @@ export const actors: Actor[] = [
   {
     id: 'max-alvarez',
     name: 'Max Álvarez',
+    deathYear: 2020,
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Max Álvarez fue actor y director. Debutó en la televisión con la telenovela Una casa en el campo y trabajó después en El espía, Como un sol de fuego, Algo más que soñar, La frontera del deber y Rompiendo el silencio. También trabajó en la radio y el teatro. En el cine aparece en Un hombre de éxito (1986) y El siglo de las luces, de Humberto Solás, Cabinda (1988), Al filo de la navaja, Cuando la verdad despierta (2008), Bailando con Margot y Habana Selfies, de Arturo Santana. Murió en La Habana en noviembre de 2020.",
     awards: [],
   },
   {
@@ -2303,8 +2306,9 @@ export const actors: Actor[] = [
     id: 'natasha-diaz',
     name: 'Natasha Díaz',
     nationality: 'Cubana',
-    biography: '',
-    awards: [],
+    biography:
+      "Natasha Díaz, también escrita Natacha, se formó en la escuela de actuación del ICRT y debutó en el teatro en 1969 con el grupo TACYA, en obras como Las pericas, La casa de Bernarda Alba y Macbeth. En televisión trabajó en telenovelas como El año que viene, Salir de noche y Añorado encuentro, y en programas humorísticos como Detrás de la fachada y Las hormigas locas. También trabajó en la radio. En el cine aparece en Polvo rojo, Plaff o demasiado miedo a la vida (1988), Las noches de Constantinopla (2001) y Aunque estés lejos (2003).",
+    awards: ["Premio Nacional de Televisión (2023)"],
   },
   {
     id: 'nelson-villagra',
@@ -2756,8 +2760,10 @@ export const actors: Actor[] = [
   {
     id: 'roberto-perdomo',
     name: 'Roberto Perdomo',
+    birthYear: 1959,
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Roberto Perdomo nació en Santiago de Cuba en 1959. Se graduó en actuación en el Instituto Superior de Arte en 1982 y trabajó en el teatro con la compañía Irrumpe, de Roberto Blanco. En televisión es conocido por el papel del profesor Alberto en la telenovela El balcón de los helechos y por el del teniente coronel Fernando en la serie policíaca Tras la huella, y también trabajó en Café Habana y ¡Oh, La Habana! En el cine aparece en Techo de vidrio, de Sergio Giral, Cuando la verdad despierta (2008) y Molina (2010).",
     awards: [],
   },
   {
@@ -2950,9 +2956,11 @@ export const actors: Actor[] = [
   {
     id: 'saturnino-garcia',
     name: 'Saturnino García',
-    nationality: 'Cubano',
-    biography: '',
-    awards: [],
+    birthYear: 1935,
+    nationality: 'Español',
+    biography:
+      "Saturnino García nació en Bariones de la Vega (León) en 1935. Antes de dedicarse a la interpretación trabajó como metalúrgico y viajante, y empezó en el teatro universitario en 1966. En el cine trabajó en El viaje a ninguna parte (1986), de Fernando Fernán Gómez, Acción mutante (1993), de Álex de la Iglesia, Así en el cielo como en la tierra (1995), de José Luis Cuerda, y Goya en Burdeos (1999), de Carlos Saura. Su primer papel protagonista fue en Justino, un asesino de la tercera edad, por el que ganó el Goya al mejor actor revelación. En coproducciones con Cuba aparece en Lista de espera (2000) y Miel para Oshún (2001).",
+    awards: ["Goya al mejor actor revelación (1995), por Justino, un asesino de la tercera edad"],
   },
   {
     id: 'serafin-garcia',
