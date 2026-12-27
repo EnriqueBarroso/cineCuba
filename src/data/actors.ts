@@ -682,6 +682,15 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'carlos-massola',
+    name: 'Carlos Massola',
+    deathYear: 2024,
+    nationality: 'Cubano',
+    biography:
+      "Carlos Massola desarrolló su carrera en el cine, el teatro y la televisión cubanos. En televisión trabajó sobre todo en telenovelas y teleplays, y con frecuencia interpretó a personajes negativos en la serie policíaca Tras la huella. En el cine aparece en Pata negra (2001), El Benny (2006), Juan de los muertos (2011) y Omega 3 (2014). Murió en La Habana el 3 de julio de 2024, a los 62 años.",
+    awards: [],
+  },
+  {
     id: 'carlos-ruiz-de-la-tejera',
     name: 'Carlos Ruiz de la Tejera',
     deathYear: 2015,
@@ -1167,16 +1176,23 @@ export const actors: Actor[] = [
   {
     id: 'francisco-gattorno',
     name: 'Francisco Gattorno',
+    birthYear: 1964,
+    birthPlace: 'Santa Clara, Cuba',
     nationality: 'Cubano',
-    biography: '',
+    biography:
+      "Francisco Gattorno nació en Santa Clara el 12 de octubre de 1964. Estudió actuación en Cuba y en México. Debutó en el cine en 1985 con Una novia para David, de Orlando Rojas, y después trabajó en Papeles secundarios (1989), Fresa y chocolate y Antes de que anochezca (2000), de Julian Schnabel. En México, donde obtuvo la nacionalidad, protagonizó telenovelas como Cañaveral de pasiones (1996), Preciosa (1998) y Amantes del desierto (2001).",
     awards: [],
   },
   {
     id: 'francisco-rabal',
     name: 'Francisco Rabal',
+    birthYear: 1926,
+    birthPlace: 'Águilas, Murcia, España',
+    deathYear: 2001,
     nationality: 'Español',
-    biography: '',
-    awards: [],
+    biography:
+      "Francisco Rabal, Paco Rabal, nació en Águilas (Murcia) el 8 de marzo de 1926. Con Luis Buñuel rodó Nazarín (1959), Viridiana (1961) y Belle de jour (1967), y trabajó también con Mario Camus en La colmena y Los santos inocentes (1984), con Pedro Almodóvar en Átame (1990) y con Carlos Saura en Goya en Burdeos (1999). En televisión protagonizó la serie Juncal. En el cine cubano participó en Gallego (1988) y Las noches de Constantinopla (2001). Murió el 29 de agosto de 2001 durante un vuelo de regreso a España, que tuvo que aterrizar en Burdeos.",
+    awards: ["Premio a la mejor interpretación masculina — Festival de Cannes, por Los santos inocentes (compartido con Alfredo Landa)", "Goya al mejor actor, por Goya en Burdeos", "Premio Donostia — Festival de San Sebastián (2001)"],
   },
   {
     id: 'frank-gonzalez',
@@ -1254,9 +1270,12 @@ export const actors: Actor[] = [
   {
     id: 'german-pinelli',
     name: 'Germán Pinelli',
+    birthYear: 1907,
+    birthPlace: 'La Habana, Cuba',
     nationality: 'Cubano',
-    biography: '',
-    awards: [],
+    biography:
+      "Germán Pinelli nació en La Habana el 15 de diciembre de 1907. Empezó en la radio de adolescente y en los años treinta entró en CMQ, donde llegó a jefe de redacción. Con la llegada de la televisión condujo programas como Cristal, risas y dinero y El show del mediodía, y durante más de veinte años interpretó a Éufrates del Valle en San Nicolás del Peladero. En el cine aparece en Los sobrevivientes (1979), de Tomás Gutiérrez Alea, Retrato de Teresa (1979) y Maluala (1979).",
+    awards: ["Premio Nacional de Televisión"],
   },
   {
     id: 'gilberto-reyes',
@@ -1329,9 +1348,12 @@ export const actors: Actor[] = [
   {
     id: 'hilda-oates',
     name: 'Hilda Oates',
+    birthYear: 1925,
+    deathYear: 2014,
     nationality: 'Cubana',
-    biography: '',
-    awards: [],
+    biography:
+      "Hilda Oates trabajó en el teatro y el cine desde los años sesenta. En escena trabajó con directores como Vicente y Raquel Revuelta, Berta Martínez y Roberto Blanco, en obras como María Antonia, Electra Garrigó, Santa Camila de La Habana Vieja, Réquiem por Yarini, Bodas de sangre y La casa de Bernarda Alba. En el cine aparece en Rancheador (1976), Maluala (1979), Cecilia (1982), ¡Patakín! quiere decir ¡fábula! y Gallego (1988). Murió en La Habana en septiembre de 2014, a los 89 años.",
+    awards: ["Premio Nacional de Teatro (2004)"],
   },
   {
     id: 'hilda-rabilero',
@@ -1937,6 +1959,16 @@ export const actors: Actor[] = [
     awards: [],
   },
   {
+    id: 'luisa-maria-jimenez',
+    name: 'Luisa María Jiménez',
+    birthYear: 1962,
+    birthPlace: 'Trinidad, Cuba',
+    nationality: 'Cubana',
+    biography:
+      "Luisa María Jiménez nació en Trinidad el 25 de agosto de 1962. Se hizo popular en la televisión como La Tojosa en la serie Sol de batey (1985), basada en la novela de Dora Alonso, y más tarde como Lala Contreras en la telenovela Tierra brava (1997). En el cine trabajó en Se permuta, Barrio Cuba (2005), de Humberto Solás, por la que recibió varios premios, y ¿Por qué lloran mis amigas? (2018).",
+    awards: ["Mejor actriz — Festival Internacional del Nuevo Cine Latinoamericano de La Habana (2005), por Barrio Cuba", "Mejor actriz de reparto — Festival de Cine de Cartagena (2006), por Barrio Cuba"],
+  },
+  {
     id: 'luisa-perez-nieto',
     name: 'Luisa Pérez Nieto',
     nationality: 'Cubana',
@@ -1987,6 +2019,17 @@ export const actors: Actor[] = [
     nationality: 'Cubana',
     biography: '',
     awards: [],
+  },
+  {
+    id: 'maria-de-los-angeles-santana',
+    name: 'María de los Ángeles Santana',
+    birthYear: 1914,
+    birthPlace: 'La Habana, Cuba',
+    deathYear: 2011,
+    nationality: 'Cubana',
+    biography:
+      "María de los Ángeles Santana nació en La Habana en 1914. Actriz, cantante y vedette, debutó en el cine en 1938 con El romance del palmar, de Ramón Peón. Trabajó en la radio, en la revista musical y en México y España, y a su regreso a Cuba se dedicó al teatro y la televisión. Durante unos veinte años interpretó a Remigia Pérez Topete, «la Alcaldesa», en San Nicolás del Peladero. Más tarde trabajó en Una casa colonial (1984) y La vida en rosa (1989). Murió en La Habana el 7 de febrero de 2011.",
+    awards: ["Premio Nacional de Teatro (2001)", "Premio Nacional de Televisión (2003)"],
   },
   {
     id: 'maria-esther-monteluz',
@@ -2841,6 +2884,17 @@ export const actors: Actor[] = [
     nationality: 'Cubano',
     photo: '/images/actors/samuel-claxton.jpg',
     biography: "Samuel Claxton (Camagüey, 1943 — La Habana, 17 de mayo de 2025) fue uno de los rostros más familiares del cine, el teatro y la televisión cubanos durante más de seis décadas. Empezó en el Grupo Taller Dramático con la obra María Antonia y se consolidó como un actor versátil en montajes como Divinas palabras, Lumumba y Santa Camila de La Habana Vieja. Participó en más de sesenta producciones de cine y teatro, entre ellas La última cena (1976) de Tomás Gutiérrez Alea, Retrato de Teresa y Caravana. En la televisión se le recuerda sobre todo como Mantilla, en la serie Su propia guerra. Murió en La Habana a los 82 años, y el gremio actoral lo despidió como uno de sus grandes protagonistas de los últimos sesenta años.",
+    awards: [],
+  },
+  {
+    id: 'sancho-gracia',
+    name: 'Sancho Gracia',
+    birthYear: 1936,
+    birthPlace: 'Madrid, España',
+    deathYear: 2012,
+    nationality: 'Español',
+    biography:
+      "Sancho Gracia nació en Madrid el 27 de septiembre de 1936. Pasó la infancia y la juventud en Uruguay, donde estudió interpretación con Margarita Xirgu y empezó en el teatro. Volvió a España en los años sesenta y se hizo popular como protagonista de la serie Curro Jiménez (1976-1978). Trabajó en más de sesenta películas, entre ellas 800 balas (2002), de Álex de la Iglesia, por la que fue candidato al Goya al mejor actor. En coproducciones con Cuba aparece en Gallego (1988) y Perfecto amor equivocado (2004). Murió en Madrid el 8 de agosto de 2012.",
     awards: [],
   },
   {
