@@ -35,7 +35,12 @@ export default defineConfig(({ mode }) => ({
     // un valor de atributo lo convierte en U+FFFD (p. ej. aria-label="Añadir «Antes de que anochezca�»…").
     // No se pierde ningún carácter: el U+FFFD es un añadido, así que quitarlo deja el texto correcto.
     // scripts/check-dist-encoding.ts comprueba después del build que no queda ninguno en dist/.
-    onPageRendered: (route: string, html: string) => {
+    //
+    // Además se quitan los <link rel="preload" as="image">: vite-react-ssg precarga todas las imágenes que
+    // importa el módulo de la página, y en "/" eso son las del pool del hero aunque solo se vea una. La que se
+    // ve ya va con fetchPriority="high" y las demás las pide HeroSection cuando le toca a cada una.
+    onPageRendered: (route: string, rendered: string) => {
+      const html = rendered.replace(/<link rel="preload" as="image"[^>]*>/g, "");
       const count = html.split("�").length - 1;
       if (count === 0) return html;
       console.warn(`encoding: ${route} → ${count} U+FFFD eliminado${count === 1 ? "" : "s"}`);
