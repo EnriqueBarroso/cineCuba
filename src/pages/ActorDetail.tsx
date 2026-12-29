@@ -46,6 +46,7 @@ const ActorFilmCard = ({
     <article>
       <div className="relative aspect-[2/3] overflow-hidden bg-secondary rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
         <img
+          loading="lazy"
           src={movie.poster}
           alt={`Poster de ${movie.title} (${movie.year}) - Dir. ${directorLabel(movie.director)}`}
           className="w-full h-full object-cover"
@@ -89,6 +90,7 @@ const ActorSagaCard = ({ saga, role }: { saga: Saga; role: string }) => (
       <div className="relative aspect-[2/3] overflow-hidden bg-secondary rounded-xl ring-2 ring-transparent ring-offset-2 ring-offset-background transition-shadow duration-200 group-hover:ring-marfil">
         {saga.poster ? (
           <img
+            loading="lazy"
             src={saga.poster}
             alt={`Poster de ${saga.title} - ${saga.director}`}
             className="w-full h-full object-cover"
